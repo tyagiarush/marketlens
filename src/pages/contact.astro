@@ -3,6 +3,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { SITE_CONFIG } from '../config/site';
 
+const contactEmail = SITE_CONFIG.contactEmail || 'tyagiarush61@gmail.com';
+
 const breadcrumbs = [
   { name: 'Home', url: '/' },
   { name: 'Contact Us', url: '/contact' },
@@ -11,7 +13,7 @@ const breadcrumbs = [
 
 <BaseLayout
   title="Contact Us"
-  description="Contact the MarketLens editorial desk for corrections, feedback, source attribution inquiries, or general questions."
+  description="Contact the MarketLens editorial team for general inquiries, feedback and suggestions, news corrections, or business and partnership inquiries."
   canonicalPath="/contact"
 >
   <div class="container article-container">
@@ -19,24 +21,41 @@ const breadcrumbs = [
     <article class="prose">
       <h1>Contact Us</h1>
       <p>
-        We welcome reader feedback, factual corrections, press releases from official institutions, and questions about our coverage.
+        We appreciate hearing from our readers, institutions, and partners. Whether you have a question about our reporting, feedback on how we can improve MarketLens, a factual correction backed by an official source, or a business proposal, our team is happy to connect.
       </p>
 
-      <h2>Editorial &amp; Corrections</h2>
-      <p>
-        If you spot an error, broken link, or attribution issue in any article, please note the article URL and primary official source reference when reaching out:
-      </p>
+      <div class="detailed-summary" role="region" aria-labelledby="official-contact-heading">
+        <p id="official-contact-heading" class="detailed-summary-heading" style="margin-bottom:0.45rem;">
+          Official Contact Email
+        </p>
+        <p style="margin:0 0 0.5rem;">
+          <a
+            href={`mailto:${contactEmail}`}
+            style="font-size:1.15rem;font-weight:700;word-break:break-word;"
+          >
+            {contactEmail}
+          </a>
+        </p>
+        <p style="margin:0;font-size:0.9rem;color:var(--ml-text-muted);">
+          Location: {SITE_CONFIG.location}
+        </p>
+      </div>
+
+      <h2>How We Can Help</h2>
+      <p>Please write to us for any of the following inquiries:</p>
       <ul>
         <li>
-          <strong>Editorial Mailbox:</strong>{' '}
-          {SITE_CONFIG.contactEmail ? (
-            <code>{SITE_CONFIG.contactEmail}</code>
-          ) : (
-            <span>A dedicated public editorial contact address will be published here once the live custom domain mailbox is provisioned.</span>
-          )}
+          <strong>General inquiries:</strong> Questions about MarketLens, our coverage focus, or how our explainers and briefings work.
         </li>
-        <li><strong>Corrections &amp; Clarifications:</strong> Include the article URL and primary regulatory/official source link for prompt verification.</li>
-        <li><strong>Location:</strong> {SITE_CONFIG.location}</li>
+        <li>
+          <strong>Feedback and suggestions:</strong> Ideas for topics, educational guides, or reader experience improvements.
+        </li>
+        <li>
+          <strong>News corrections:</strong> If you spot an inaccuracy, broken link, or attribution issue, please share the article URL along with the primary official or regulatory source reference for prompt verification.
+        </li>
+        <li>
+          <strong>Business and partnership inquiries:</strong> Editorial collaborations, institutional outreach, or general business discussions.
+        </li>
       </ul>
 
       <h2>Important Notice</h2>
