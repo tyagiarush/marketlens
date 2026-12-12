@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="enBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1F33"/>
+      <stop offset="100%" stop-color="#10314E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#enBg)"/>
+  <!-- Wind Turbines & Solar Grid Infrastructure -->
+  <line x1="255" y1="205" x2="255" y2="362" stroke="#93C5FD" stroke-width="5"/>
+  <path d="M255 205L205 142M255 205L318 168M255 205L232 275" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="255" cy="205" r="8" fill="#16A34A"/>
+  <line x1="400" y1="168" x2="400" y2="362" stroke="#93C5FD" stroke-width="6"/>
+  <path d="M400 168L338 96M400 168L480 124M400 168L374 248" stroke="#60A5FA" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="400" cy="168" r="9" fill="#16A34A"/>
+  <!-- Solar Array -->
+  <polygon points="480,342 545,252 675,252 610,342" fill="#163554" stroke="#2563EB" stroke-width="2.5"/>
+  <line x1="512" y1="297" x2="642" y2="297" stroke="#60A5FA" stroke-width="1.5"/>
+  <line x1="560" y1="252" x2="495" y2="342" stroke="#60A5FA" stroke-width="1.5"/>
+  <line x1="615" y1="252" x2="550" y2="342" stroke="#60A5FA" stroke-width="1.5"/>
+  <line x1="120" y1="362" x2="695" y2="362" stroke="#3B82F6" stroke-width="2"/>
+  <text x="64" y="54" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#93C5FD" letter-spacing="1.5">ENERGY &amp; POWER INFRASTRUCTURE</text>
+</svg>

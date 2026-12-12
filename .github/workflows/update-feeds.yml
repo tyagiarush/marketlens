@@ -1,0 +1,91 @@
+name: Update MarketLens Feeds
+
+on:
+  schedule:
+    # Every 4 hours (max ~180 runs/month, safely below Cloudflare Pages 500 builds/month free cap)
+    - cron: '0 */4 * * *'
+  workflow_dispatch:
+
+# Minimal default permissions; write scope is granted only to the publish job
+permissions: {}
+
+concurrency:
+  group: marketlens-feed-update
+  cancel-in-progress: false
+
+jobs:
+  fetch-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    env:
+      ASTRO_TELEMETRY_DISABLED: '1'
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 1
+
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version-file: '.node-version'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Atomic RSS ingestion, research, and staged validation
+        run: npm run publish:safe
+
+      - name: Validate content, schemas, licenses, secrets, and no-price guardrails
+        run: npm run validate
+
+      - name: Build static site and run automated test suite
+        run: |
+          npm run build
+          npm test
+
+      - name: Commit and push validated updates safely
+        id: git_commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/news-raw.json src/data/published-news.json src/data/review-queue.json src/data/feed-status.json src/data/feed-health.json src/data/image-library.json public/images/articles/
+          if git diff --staged --quiet; then
+            echo "No dataset or feed-status changes detected."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "chore(data): update automated news dataset and feed health"
+            if ! git pull --rebase origin "${GITHUB_REF_NAME:-main}"; then
+              git rebase --abort || true
+              echo "Error: Remote branch advanced with conflicting changes; aborting safely without overwriting." >> "$GITHUB_STEP_SUMMARY"
+              exit 1
+            fi
+            git push origin "HEAD:${GITHUB_REF_NAME:-main}"
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Trigger Cloudflare Pages 72-hour freshness rebuild when dataset unchanged
+        if: success() && steps.git_commit.outputs.pushed != 'true'
+        env:
+          CF_DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -n "$CF_DEPLOY_HOOK" ]; then
+            if curl -fs -X POST "$CF_DEPLOY_HOOK" > /dev/null 2>&1; then
+              echo "Triggered Cloudflare Pages deploy hook to enforce 72-hour freshness expiration." >> "$GITHUB_STEP_SUMMARY"
+            else
+              echo "Error: Cloudflare Pages deploy hook request failed (details suppressed to protect secret URL)." >> "$GITHUB_STEP_SUMMARY"
+              exit 1
+            fi
+          else
+            echo "Notice: No dataset commit was pushed and CLOUDFLARE_DEPLOY_HOOK_URL secret is not configured. Add a Cloudflare Pages Deploy Hook secret to enforce 4-hour 72h-expiration rebuilds even when zero new articles arrive." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Report failure guidance
+        if: failure()
+        run: |
+          echo "### MarketLens Workflow Failure Notice" >> "$GITHUB_STEP_SUMMARY"
+          echo "Validation, ingestion, or build failed. Previous published-news.json in the repository remains untouched." >> "$GITHUB_STEP_SUMMARY"
+          echo "Check step logs above, verify failing RSS feeds in src/data/feed-status.json, and retry via workflow_dispatch once resolved." >> "$GITHUB_STEP_SUMMARY"

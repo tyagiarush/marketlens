@@ -1,0 +1,82 @@
+---
+import { getCategoryBySlug } from '../utils/categories';
+import { formatDateIST, formatDateTimeIST } from '../utils/date';
+import type { UnifiedArticle, FeedFreshnessMeta } from '../utils/content';
+
+interface Props {
+  articles: UnifiedArticle[];
+  freshness?: FeedFreshnessMeta;
+}
+
+const { articles = [], freshness } = Astro.props;
+
+const pulseStories = articles.slice(0, 4);
+
+const qualitativeThemes = [
+  {
+    label: 'Regulatory & Policy',
+    headline: 'RBI monetary policy, SEBI circulars, and macro releases',
+    href: '/category/economy',
+  },
+  {
+    label: 'Corporate Filings',
+    headline: 'Quarterly earnings commentary, capex plans, and annual reports',
+    href: '/stocks',
+  },
+  {
+    label: 'Primary Markets',
+    headline: 'DRHP filings, IPO disclosures, and listing fundamentals',
+    href: '/category/ipo-news',
+  },
+  {
+    label: 'Global Context',
+    headline: 'Central bank decisions and cross-border business developments',
+    href: '/category/global-stock-market',
+  },
+];
+---
+
+<section class="market-pulse" aria-labelledby="market-pulse-heading">
+  <div class="container">
+    <div class="market-header-row">
+      <h2 id="market-pulse-heading" class="market-title">Market Pulse</h2>
+      <span class="market-meta">
+        {freshness?.latestPublishedAt
+          ? `Latest verified report: ${formatDateIST(freshness.latestPublishedAt)}`
+          : 'Editorial news focus'}
+        {freshness?.lastSuccessfulRunAt && (
+          <> &middot; Last pipeline check: <time datetime={freshness.lastSuccessfulRunAt}>{formatDateTimeIST(freshness.lastSuccessfulRunAt)}</time></>
+        )}
+      </span>
+    </div>
+
+    <div class="pulse-grid">
+      {pulseStories.length > 0
+        ? pulseStories.map((story) => {
+            const cat = getCategoryBySlug(story.category);
+            return (
+              <article class="pulse-card">
+                <div class="pulse-card-top">
+                  <span class="pulse-kicker">{cat?.shortName || story.category}</span>
+                  <span class="pulse-date">{formatDateIST(story.publishedAt)}</span>
+                </div>
+                <h3 class="pulse-headline">
+                  <a href={`/articles/${story.slug}`}>{story.title}</a>
+                </h3>
+                <p class="pulse-source">Source: {story.sourceName}</p>
+              </article>
+            );
+          })
+        : qualitativeThemes.map((theme) => (
+            <article class="pulse-card">
+              <div class="pulse-card-top">
+                <span class="pulse-kicker">{theme.label}</span>
+              </div>
+              <h3 class="pulse-headline">
+                <a href={theme.href}>{theme.headline}</a>
+              </h3>
+            </article>
+          ))}
+    </div>
+  </div>
+</section>

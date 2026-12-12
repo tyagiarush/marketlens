@@ -1,0 +1,221 @@
+[
+  {
+    "id": "rbi-press",
+    "name": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/pressreleases_rss.xml",
+    "defaultCategory": "banking-and-finance",
+    "region": "India",
+    "officialSource": true,
+    "enabled": true,
+    "notes": "Official RBI press releases, banking regulation, and monetary policy updates."
+  },
+  {
+    "id": "rbi-notifications",
+    "name": "Reserve Bank of India (Notifications)",
+    "url": "https://www.rbi.org.in/notifications_rss.xml",
+    "defaultCategory": "banking-and-finance",
+    "region": "India",
+    "officialSource": true,
+    "enabled": true,
+    "notes": "Official RBI master directions, statutory notifications, and regulatory circulars."
+  },
+  {
+    "id": "rbi-speeches",
+    "name": "Reserve Bank of India (Speeches)",
+    "url": "https://www.rbi.org.in/speeches_rss.xml",
+    "defaultCategory": "economy",
+    "region": "India",
+    "officialSource": true,
+    "enabled": true,
+    "notes": "Official RBI Governor and Deputy Governor addresses on monetary policy and financial stability."
+  },
+  {
+    "id": "sebi-updates",
+    "name": "SEBI",
+    "url": "https://www.sebi.gov.in/sebirss.xml",
+    "defaultCategory": "indian-stock-market",
+    "region": "India",
+    "officialSource": true,
+    "enabled": true,
+    "notes": "Official Securities and Exchange Board of India circulars, press releases, and regulatory PDF orders."
+  },
+  {
+    "id": "nse-announcements",
+    "name": "NSE Corporate Announcements",
+    "url": "https://www.nseindia.com/api/corporate-announcements?index=equities",
+    "feedType": "json_nse",
+    "defaultCategory": "business-news",
+    "region": "India",
+    "officialSource": true,
+    "enabled": true,
+    "notes": "Official NSE India corporate disclosures and exchange-filed PDF announcements."
+  },
+  {
+    "id": "pib-finance",
+    "name": "Press Information Bureau (Finance)",
+    "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "defaultCategory": "economy",
+    "region": "India",
+    "officialSource": true,
+    "enabled": true,
+    "notes": "Official Government of India Ministry of Finance press releases."
+  },
+  {
+    "id": "fed-press",
+    "name": "US Federal Reserve",
+    "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+    "defaultCategory": "global-stock-market",
+    "region": "Global",
+    "officialSource": true,
+    "enabled": true,
+    "notes": "Official US Federal Reserve policy and banking supervision announcements."
+  },
+  {
+    "id": "fed-speeches",
+    "name": "US Federal Reserve (Speeches)",
+    "url": "https://www.federalreserve.gov/feeds/speeches.xml",
+    "defaultCategory": "economy",
+    "region": "Global",
+    "officialSource": true,
+    "enabled": true,
+    "notes": "Official US Federal Reserve Board remarks on banking supervision and economic conditions."
+  },
+  {
+    "id": "sec-press",
+    "name": "US SEC Press Releases",
+    "url": "https://www.sec.gov/news/pressreleases.rss",
+    "defaultCategory": "global-stock-market",
+    "region": "Global",
+    "officialSource": true,
+    "enabled": true,
+    "userAgent": "MarketLens/1.0 (editorial@marketlens.in)",
+    "notes": "Official US Securities and Exchange Commission rulemaking, IPO/market structure, and enforcement announcements."
+  },
+  {
+    "id": "sec-speeches",
+    "name": "US SEC Speeches & Statements",
+    "url": "https://www.sec.gov/news/speeches.rss",
+    "defaultCategory": "global-stock-market",
+    "region": "Global",
+    "officialSource": true,
+    "enabled": true,
+    "userAgent": "MarketLens/1.0 (editorial@marketlens.in)",
+    "notes": "Official US SEC Commission statements on capital markets regulation and corporate disclosures."
+  },
+  {
+    "id": "ecb-press",
+    "name": "European Central Bank",
+    "url": "https://www.ecb.europa.eu/rss/press.html",
+    "defaultCategory": "economy",
+    "region": "Global",
+    "officialSource": true,
+    "enabled": true,
+    "notes": "Official European Central Bank monetary policy releases and economic commentary."
+  },
+  {
+    "id": "boe-news",
+    "name": "Bank of England",
+    "url": "https://www.bankofengland.co.uk/rss/news",
+    "defaultCategory": "banking-and-finance",
+    "region": "Global",
+    "officialSource": true,
+    "enabled": true,
+    "notes": "Official Bank of England financial stability, wholesale market, and monetary policy announcements."
+  },
+  {
+    "id": "federal-register-econ",
+    "name": "US Federal Register (SEC / Fed / Treasury)",
+    "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=securities-and-exchange-commission&conditions%5Bagencies%5D%5B%5D=federal-reserve-system&conditions%5Bagencies%5D%5B%5D=treasury-department&per_page=15",
+    "feedType": "json_federal_register",
+    "defaultCategory": "economy",
+    "region": "Global",
+    "officialSource": true,
+    "enabled": true,
+    "notes": "Official US federal rulemaking and regulatory notices across SEC, Federal Reserve, and US Treasury."
+  },
+  {
+    "id": "federal-register-treasury",
+    "name": "US Federal Register (Treasury / FDIC / OCC)",
+    "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=treasury-department&conditions%5Bagencies%5D%5B%5D=federal-deposit-insurance-corporation&conditions%5Bagencies%5D%5B%5D=comptroller-of-the-currency&per_page=10",
+    "feedType": "json_federal_register",
+    "defaultCategory": "global-stock-market",
+    "region": "Global",
+    "officialSource": true,
+    "enabled": true,
+    "notes": "Official US Treasury, FDIC, and OCC banking supervision and financial regulation notices."
+  },
+  {
+    "id": "uk-fca-news",
+    "name": "UK Financial Conduct Authority",
+    "url": "https://www.fca.org.uk/news/rss.xml",
+    "defaultCategory": "global-stock-market",
+    "region": "Global",
+    "officialSource": true,
+    "enabled": true,
+    "notes": "Official UK FCA regulatory press releases, wholesale market reforms, and corporate enforcement notices."
+  },
+  {
+    "id": "au-rba-media",
+    "name": "Reserve Bank of Australia",
+    "url": "https://www.rba.gov.au/rss/rss-cb-media-releases.xml",
+    "defaultCategory": "global-stock-market",
+    "region": "Global",
+    "officialSource": true,
+    "enabled": true,
+    "notes": "Official Reserve Bank of Australia monetary policy statements and central bank releases."
+  },
+  {
+    "id": "ca-boc-press",
+    "name": "Bank of Canada",
+    "url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
+    "defaultCategory": "economy",
+    "region": "Global",
+    "officialSource": true,
+    "enabled": true,
+    "notes": "Official Bank of Canada monetary policy and financial system announcements."
+  },
+  {
+    "id": "et-markets",
+    "name": "The Economic Times Markets",
+    "url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms",
+    "defaultCategory": "indian-stock-market",
+    "region": "India",
+    "officialSource": false,
+    "discoveryOnly": true,
+    "enabled": true,
+    "notes": "Discovery signal RSS only; never scraped or published without an independently verified official primary source."
+  },
+  {
+    "id": "livemint-markets",
+    "name": "Mint Markets",
+    "url": "https://www.livemint.com/rss/markets",
+    "defaultCategory": "indian-stock-market",
+    "region": "India",
+    "officialSource": false,
+    "discoveryOnly": true,
+    "enabled": true,
+    "notes": "Discovery signal RSS only; never scraped or published without an independently verified official primary source."
+  },
+  {
+    "id": "bs-markets",
+    "name": "Business Standard Markets",
+    "url": "https://www.business-standard.com/rss/markets-106.rss",
+    "defaultCategory": "indian-stock-market",
+    "region": "India",
+    "officialSource": false,
+    "discoveryOnly": true,
+    "enabled": true,
+    "notes": "Discovery signal RSS only; price/gainer items filtered out automatically."
+  },
+  {
+    "id": "nasdaq-markets",
+    "name": "Nasdaq Markets",
+    "url": "https://www.nasdaq.com/feed/rssoutbound?category=Markets",
+    "defaultCategory": "global-stock-market",
+    "region": "Global",
+    "officialSource": false,
+    "discoveryOnly": true,
+    "enabled": true,
+    "notes": "Global discovery RSS only; never published without an official primary source."
+  }
+]

@@ -1,0 +1,58 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { SITE_CONFIG } from '../config/site';
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Terms and Conditions', url: '/terms-and-conditions' },
+];
+---
+
+<BaseLayout
+  title="Terms and Conditions"
+  description="Terms and Conditions governing use of the MarketLens financial news and educational website."
+  canonicalPath="/terms-and-conditions"
+>
+  <div class="container article-container">
+    <Breadcrumbs items={breadcrumbs} />
+    <article class="prose">
+      <h1>Terms and Conditions</h1>
+      <p><em>Last updated: December 2026</em></p>
+
+      <p>
+        By accessing or using MarketLens, you agree to be bound by these Terms and Conditions. If you do not agree with any part of these terms, please discontinue using the website.
+      </p>
+
+      <h2>1. Informational Use Only</h2>
+      <p>
+        All articles, regulatory summaries, and educational guides published on MarketLens are provided solely for general informational and educational purposes. Nothing on this site constitutes financial, investment, tax, or legal advice.
+      </p>
+
+      <h2>2. Intellectual Property &amp; Attribution</h2>
+      <p>
+        Original MarketLens text, layouts, and custom graphics belong to MarketLens. Where stories reference third-party announcements, regulatory filings, or external news reports, copyright in the underlying source material remains with its respective owner, and MarketLens provides direct attribution links.
+      </p>
+
+      <h2>3. Scope of Financial Information</h2>
+      <p>
+        MarketLens focuses strictly on financial news, business commentary, regulatory disclosures, and investor education. MarketLens does not provide live or delayed stock quotes, market index tickers, or trading execution tools.
+      </p>
+
+      <h2>4. Limitation of Liability</h2>
+      <p>
+        MarketLens and its contributors shall not be liable for any direct, indirect, or consequential financial loss arising from investment decisions or reliance on information published on this website.
+      </p>
+
+      <h2>5. Changes &amp; Contact</h2>
+      <p>
+        We may update these terms at any time by posting the revised version on this page.{' '}
+        {SITE_CONFIG.contactEmail ? (
+          <>Questions may be sent to <code>{SITE_CONFIG.contactEmail}</code>.</>
+        ) : (
+          <>See our <a href="/contact">Contact Us</a> page for inquiry details.</>
+        )}
+      </p>
+    </article>
+  </div>
+</BaseLayout>

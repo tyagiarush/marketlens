@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="g_infrastructure_6" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D233A"/>
+      <stop offset="100%" stop-color="#14395C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_infrastructure_6)"/>
+  <g stroke="#1E3A5F" stroke-width="1" stroke-opacity="0.45">
+    <line x1="0" y1="112" x2="800" y2="112"/>
+    <line x1="0" y1="225" x2="800" y2="225"/>
+    <line x1="0" y1="338" x2="800" y2="338"/>
+    <line x1="200" y1="0" x2="200" y2="450"/>
+    <line x1="400" y1="0" x2="400" y2="450"/>
+    <line x1="600" y1="0" x2="600" y2="450"/>
+  </g>
+  
+  <rect x="261" y="126" width="250" height="214" rx="16" fill="#14395C" stroke="#3B82F6" stroke-width="2.5"/>
+  <rect x="312" y="172" width="148" height="122" rx="10" fill="#0D233A" stroke="#BFDBFE" stroke-width="2"/>
+  <circle cx="386" cy="233" r="32" fill="#3B82F6" fill-opacity="0.45" stroke="#16A34A" stroke-width="3"/>
+  <g stroke="#BFDBFE" stroke-width="3" stroke-linecap="round">
+    <line x1="198" y1="175" x2="261" y2="175"/>
+    <line x1="198" y1="233" x2="261" y2="233"/>
+    <line x1="198" y1="290" x2="261" y2="290"/>
+    <line x1="511" y1="175" x2="574" y2="175"/>
+    <line x1="511" y1="233" x2="574" y2="233"/>
+    <line x1="511" y1="290" x2="574" y2="290"/>
+  </g>
+  <circle cx="198" cy="175" r="5" fill="#16A34A"/><circle cx="574" cy="233" r="5" fill="#16A34A"/>
+  <line x1="80" y1="364" x2="720" y2="364" stroke="#BFDBFE" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="64" y="54" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#93C5FD" letter-spacing="1.4">INFRASTRUCTURE &amp; TECHNOLOGY · INFLATION · FEDERAL RESERV</text>
+</svg>

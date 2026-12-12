@@ -1,0 +1,86 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { getFreshPublishedNews, paginateItems } from '../../utils/content';
+
+export async function getStaticPaths() {
+  const allArticles = await getFreshPublishedNews();
+  const pageSize = 18;
+  const totalPages = Math.ceil(allArticles.length / pageSize);
+  const paths = [];
+
+  for (let p = 2; p <= totalPages; p += 1) {
+    paths.push({
+      params: { page: String(p) },
+      props: {
+        pageData: paginateItems(allArticles, p, pageSize),
+      },
+    });
+  }
+  return paths;
+}
+
+const { pageData } = Astro.props;
+const currentPage = pageData.page;
+const prevHref = currentPage === 2 ? '/latest' : `/latest/${currentPage - 1}`;
+const nextHref = pageData.hasNext ? `/latest/${currentPage + 1}` : null;
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Latest News', url: '/latest' },
+  { name: `Page ${currentPage}`, url: `/latest/${currentPage}` },
+];
+---
+
+<BaseLayout
+  title={`Latest Financial News — Page ${currentPage}`}
+  description={`Page ${currentPage} of MarketLens financial and business news from the latest 72 hours.`}
+  canonicalPath={`/latest/${currentPage}`}
+>
+  <div class="container">
+    <Breadcrumbs items={breadcrumbs} />
+
+    <div class="section-header">
+      <div>
+        <h1 class="section-title" style="font-size:1.85rem;">Latest News — Page {currentPage}</h1>
+        <p style="margin:0.35rem 0 0;color:var(--ml-text-muted);">
+          Showing page {currentPage} of {pageData.totalPages} ({pageData.totalItems} total stories).
+        </p>
+      </div>
+      <a href="/latest" class="icon-btn">Back to Page 1</a>
+    </div>
+
+    <div class="grid-3">
+      {pageData.items.map((item, idx) => (
+        <ArticleCard
+          slug={item.slug}
+          title={item.title}
+          description={item.description}
+          category={item.category}
+          sourceName={item.sourceName}
+          publishedAt={item.publishedAt}
+          image={item.image}
+          imageFallback={item.imageFallback}
+          imageAlt={item.imageAlt}
+          breaking={item.breaking}
+          officialSource={item.officialSource}
+          editorialStatus={item.editorialStatus}
+          eager={idx < 3}
+        />
+      ))}
+    </div>
+
+    <nav class="share-bar" aria-label="Latest news pagination" style="justify-content:space-between;">
+      <a href={prevHref} class="icon-btn">&larr; Previous Page</a>
+      <span style="font-size:0.88rem;color:var(--ml-text-muted);">
+        Page {currentPage} of {pageData.totalPages}
+      </span>
+      {nextHref ? (
+        <a href={nextHref} class="icon-btn">Next Page &rarr;</a>
+      ) : (
+        <span style="font-size:0.84rem;color:var(--ml-text-muted);">End of archive</span>
+      )}
+    </nav>
+  </div>
+</BaseLayout>

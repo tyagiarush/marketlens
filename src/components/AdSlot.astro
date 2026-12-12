@@ -1,0 +1,39 @@
+---
+import { SITE_CONFIG } from '../config/site';
+
+type SlotKey = 'headerBanner' | 'inFeedBetweenSections' | 'desktopSidebar' | 'inArticle' | 'mobileBanner';
+
+interface Props {
+  slotKey: SlotKey;
+  className?: string;
+}
+
+const { slotKey, className = '' } = Astro.props;
+const { adsense } = SITE_CONFIG.monetization;
+const slot = adsense.slots[slotKey];
+const isLive = adsense.enabled && Boolean(adsense.publisherId) && Boolean(slot?.id);
+---
+
+{isLive ? (
+  <aside class={`ad-slot ${className}`} aria-label="Advertisement">
+    <span class="ad-slot-label">Advertisement</span>
+    <ins
+      class="adsbygoogle"
+      style="display:block"
+      data-ad-client={adsense.publisherId}
+      data-ad-slot={slot.id}
+      data-ad-format={slot.format === 'fluid' ? 'fluid' : 'auto'}
+      data-full-width-responsive="true"
+    ></ins>
+    <script is:inline>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </aside>
+) : (
+  adsense.showPlaceholders && (
+    <aside class={`ad-slot ${className}`} aria-label={`Advertisement placeholder: ${slot?.label || slotKey}`}>
+      <span class="ad-slot-label">Advertisement Space ({slot?.label || slotKey})</span>
+      <p class="ad-slot-desc">
+        Reserved AdSense placement — inactive until Google AdSense publisher ID is configured and approved.
+      </p>
+    </aside>
+  )
+)}

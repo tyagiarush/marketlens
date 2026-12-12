@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bsBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1F33"/>
+      <stop offset="100%" stop-color="#132D47"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bsBg)"/>
+  <!-- Modern Corporate District Skyline -->
+  <rect x="150" y="175" width="115" height="190" rx="4" fill="#122B45" stroke="#1E40AF" stroke-width="2"/>
+  <rect x="295" y="110" width="150" height="255" rx="4" fill="#163554" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="475" y="155" width="120" height="210" rx="4" fill="#122B45" stroke="#1E40AF" stroke-width="2"/>
+  <rect x="615" y="215" width="75" height="150" rx="4" fill="#0F263D" stroke="#1E3A5F" stroke-width="2"/>
+  <!-- Architectural Windows -->
+  <rect x="320" y="138" width="42" height="14" rx="2" fill="#60A5FA" fill-opacity="0.65"/>
+  <rect x="380" y="138" width="42" height="14" rx="2" fill="#60A5FA" fill-opacity="0.65"/>
+  <rect x="320" y="168" width="42" height="14" rx="2" fill="#60A5FA" fill-opacity="0.5"/>
+  <rect x="380" y="168" width="42" height="14" rx="2" fill="#16A34A" fill-opacity="0.7"/>
+  <rect x="320" y="198" width="42" height="14" rx="2" fill="#60A5FA" fill-opacity="0.5"/>
+  <rect x="380" y="198" width="42" height="14" rx="2" fill="#60A5FA" fill-opacity="0.5"/>
+  <rect x="500" y="182" width="70" height="12" rx="2" fill="#60A5FA" fill-opacity="0.5"/>
+  <rect x="500" y="210" width="70" height="12" rx="2" fill="#60A5FA" fill-opacity="0.35"/>
+  <rect x="172" y="202" width="70" height="12" rx="2" fill="#60A5FA" fill-opacity="0.5"/>
+  <line x1="100" y1="365" x2="710" y2="365" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="2"/>
+  <text x="64" y="54" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#93C5FD" letter-spacing="1.5">CORPORATE &amp; BUSINESS NEWS</text>
+</svg>

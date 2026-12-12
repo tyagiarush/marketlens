@@ -1,0 +1,51 @@
+name: MarketLens CI
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'src/data/news-raw.json'
+      - 'src/data/published-news.json'
+      - 'src/data/review-queue.json'
+      - 'src/data/feed-status.json'
+      - 'src/data/feed-health.json'
+      - 'src/data/image-library.json'
+      - 'public/images/articles/**'
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: marketlens-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      ASTRO_TELEMETRY_DISABLED: '1'
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version-file: '.node-version'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Validate content and schemas
+        run: npm run validate
+
+      - name: Build static website
+        run: npm run build
+
+      - name: Run automated tests
+        run: npm test

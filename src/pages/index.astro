@@ -1,0 +1,490 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import MarketPulse from '../components/MarketPulse.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { SITE_CONFIG } from '../config/site';
+import { CATEGORIES, getCategoryBySlug } from '../utils/categories';
+import {
+  getFreshPublishedNews,
+  getLearnGuides,
+  getFeedFreshnessMeta,
+  filterArticlesByCategoryDef,
+  getLearnGuidesForCategory,
+  type UnifiedArticle,
+} from '../utils/content';
+import { formatDateIST, formatDateTimeIST } from '../utils/date';
+
+const [allArticles, learnGuides, freshness] = await Promise.all([
+  getFreshPublishedNews(),
+  getLearnGuides(),
+  getFeedFreshnessMeta(),
+]);
+
+const referenceUtcMs = Date.now();
+const latestPubTime = allArticles[0]?.publishedAt ? new Date(allArticles[0].publishedAt).getTime() : 0;
+const isTodayOrYesterday = latestPubTime > 0 && referenceUtcMs - latestPubTime <= 24 * 3600 * 1000;
+
+const breakingArticles = allArticles.filter((a) => a.breaking || a.officialSource).slice(0, 3);
+const explicitFeatured = allArticles.filter((a) => a.featured);
+const leadStory = explicitFeatured[0] || allArticles[0] || null;
+
+// Diversify secondary featured stories across distinct primary categories cleanly while keeping chronological order
+const secondaryPool = (explicitFeatured.length > 1 ? explicitFeatured : allArticles).filter(
+  (a) => a.slug !== leadStory?.slug
+);
+const secondaryFeatured: UnifiedArticle[] = [];
+const featuredCatsSeen = new Set(leadStory ? [leadStory.category] : []);
+for (const item of secondaryPool) {
+  if (secondaryFeatured.length >= 3) break;
+  if (!featuredCatsSeen.has(item.category)) {
+    secondaryFeatured.push(item);
+    featuredCatsSeen.add(item.category);
+  }
+}
+for (const item of secondaryPool) {
+  if (secondaryFeatured.length >= 3) break;
+  if (!secondaryFeatured.some((s) => s.slug === item.slug)) {
+    secondaryFeatured.push(item);
+  }
+}
+
+const latestArticles = allArticles.slice(0, 6);
+const editorPicks = allArticles.filter((a) => a.editorPick || a.officialSource).slice(0, 5);
+
+const activeCategories =
+  allArticles.length > 0
+    ? CATEGORIES.map((cat) => {
+        const stories = filterArticlesByCategoryDef(allArticles, cat).slice(0, 3);
+        const guides = stories.length === 0 ? getLearnGuidesForCategory(learnGuides, cat).slice(0, 3) : [];
+        return { cat, stories, guides };
+      }).filter((group) => group.stories.length > 0 || group.guides.length > 0)
+    : [];
+
+const ipoEconomyPool = filterArticlesByCategoryDef(allArticles, {
+  slug: 'ipo-economy-corporate',
+  filterCategories: ['ipo-news', 'company-results', 'business-news', 'economy'],
+});
+const ipoEconomyCorporate: UnifiedArticle[] = [];
+const ipoWatchCatsSeen = new Set<string>();
+for (const item of ipoEconomyPool) {
+  if (ipoEconomyCorporate.length >= 3) break;
+  if (!ipoWatchCatsSeen.has(item.category)) {
+    ipoEconomyCorporate.push(item);
+    ipoWatchCatsSeen.add(item.category);
+  }
+}
+for (const item of ipoEconomyPool) {
+  if (ipoEconomyCorporate.length >= 3) break;
+  if (!ipoEconomyCorporate.some((s) => s.slug === item.slug)) {
+    ipoEconomyCorporate.push(item);
+  }
+}
+
+const excludeFeatured = new Set([
+  leadStory?.slug,
+  ...secondaryFeatured.map((item) => item.slug),
+]);
+const bankingGlobalTechPool = filterArticlesByCategoryDef(allArticles, {
+  slug: 'banking-global-tech',
+  filterCategories: ['indian-stock-market', 'global-stock-market', 'banking-and-finance', 'technology-stocks'],
+});
+const bankingTechFresh = bankingGlobalTechPool.filter((a) => !excludeFeatured.has(a.slug));
+const bankingTechWatchSource = bankingTechFresh.length >= 3 ? bankingTechFresh : bankingGlobalTechPool;
+const bankingTechWatch: UnifiedArticle[] = [];
+const btCatsSeen = new Set<string>();
+for (const item of bankingTechWatchSource) {
+  if (bankingTechWatch.length >= 3) break;
+  if (!btCatsSeen.has(item.category)) {
+    bankingTechWatch.push(item);
+    btCatsSeen.add(item.category);
+  }
+}
+for (const item of bankingTechWatchSource) {
+  if (bankingTechWatch.length >= 3) break;
+  if (!bankingTechWatch.some((s) => s.slug === item.slug)) {
+    bankingTechWatch.push(item);
+  }
+}
+---
+
+<BaseLayout
+  title={`${SITE_CONFIG.name} — ${SITE_CONFIG.tagline}`}
+  description={SITE_CONFIG.description}
+  canonicalPath="/"
+>
+  <MarketPulse articles={allArticles} freshness={freshness} />
+
+  <section class="breaking-strip" aria-label="Official and latest highlights">
+    <div class="container breaking-inner">
+      <span class="badge badge-breaking">Key Updates</span>
+      <div class="breaking-items">
+        {breakingArticles.length > 0 ? (
+          breakingArticles.map((item) => (
+            <a href={`/articles/${item.slug}`} class="breaking-link">
+              {item.title}
+            </a>
+          ))
+        ) : (
+          <span class="breaking-empty">
+            Automated RSS feeds update periodically via GitHub Actions. Explore our beginner guides below while new verified updates arrive.
+          </span>
+        )}
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <section class="hero-editorial" aria-labelledby="hero-heading">
+      <div>
+        <span class="hero-kicker">India &amp; Global Financial Journalism</span>
+        <h1 id="hero-heading" class="hero-headline">
+          Clear, Source-Verified Market &amp; Business News
+        </h1>
+        <p class="hero-subcopy">
+          Original reporting and factual briefings on RBI monetary policy, SEBI circulars, banking, economy, IPO filings, corporate results, technology, and investor education.
+        </p>
+        <div class="hero-topics" aria-label="Explore core topics">
+          <a href="/category/banking-and-finance" class="hero-topic-link">Banking &amp; RBI</a>
+          <a href="/category/economy" class="hero-topic-link">Economy &amp; Policy</a>
+          <a href="/category/technology-stocks" class="hero-topic-link">Technology &amp; AI</a>
+          <a href="/category/ipo-news" class="hero-topic-link">IPO &amp; Filings</a>
+          <a href="/stocks" class="hero-topic-link">Companies Hub</a>
+          <a href="/learn" class="hero-topic-link">Investor Guides</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img
+          src="/images/hero-editorial.svg"
+          alt="MarketLens editorial illustration representing financial institutions, global trade, and policy coverage"
+          width="800"
+          height="450"
+          loading="eager"
+          fetchpriority="high"
+          decoding="async"
+        />
+      </div>
+    </section>
+
+    <AdSlot slotKey="headerBanner" />
+
+    <!-- Featured Latest News -->
+    <section class="section-block" aria-labelledby="featured-heading">
+      <div class="section-header">
+        <div>
+          <h2 id="featured-heading" class="section-title">Featured Financial Stories</h2>
+          {allArticles[0]?.publishedAt && (
+            <p style="margin:0.25rem 0 0;font-size:0.86rem;color:var(--ml-text-muted);">
+              Newest verified publication: <time datetime={allArticles[0].publishedAt}>{formatDateTimeIST(allArticles[0].publishedAt)}</time>
+              {!isTodayOrYesterday && ' · Showing verified stories within the latest 72 hours'}
+            </p>
+          )}
+        </div>
+        <a href="/latest" class="section-link">All Latest News &rarr;</a>
+      </div>
+
+      {leadStory ? (
+        <>
+          <ArticleCard
+            slug={leadStory.slug}
+            title={leadStory.title}
+            description={leadStory.description}
+            category={leadStory.category}
+            sourceName={leadStory.sourceName}
+            publishedAt={leadStory.publishedAt}
+            image={leadStory.image}
+            imageFallback={leadStory.imageFallback}
+            imageAlt={leadStory.imageAlt}
+            breaking={leadStory.breaking}
+            officialSource={leadStory.officialSource}
+            editorialStatus={leadStory.editorialStatus}
+            featuredLead={true}
+            eager={true}
+          />
+          {secondaryFeatured.length > 0 && (
+            <div class="grid-3">
+              {secondaryFeatured.map((item) => (
+                <ArticleCard
+                  slug={item.slug}
+                  title={item.title}
+                  description={item.description}
+                  category={item.category}
+                  sourceName={item.sourceName}
+                  publishedAt={item.publishedAt}
+                  image={item.image}
+                  imageFallback={item.imageFallback}
+                  imageAlt={item.imageAlt}
+                  breaking={item.breaking}
+                  officialSource={item.officialSource}
+                />
+              ))}
+            </div>
+          )}
+        </>
+      ) : (
+        <div class="empty-state">
+          <p style="margin:0 0 0.5rem;font-weight:600;color:var(--ml-text);">
+            No qualifying news published within the last 72 hours. Please check back later.
+          </p>
+          <p style="margin:0 0 0.85rem;">
+            MarketLens displays only source-verified stories published within the latest 72-hour rolling window and never fills empty sections with stale or fabricated news.
+          </p>
+          <a href="/learn" class="read-more">Explore Beginner Guides &rarr;</a>
+        </div>
+      )}
+    </section>
+
+    <AdSlot slotKey="inFeedBetweenSections" />
+
+    <!-- Latest Published Stories + Institutional Highlights Sidebar -->
+    <section class="section-block" aria-labelledby="latest-heading">
+      <div class="grid-sidebar">
+        <div>
+          <div class="section-header">
+            <h2 id="latest-heading" class="section-title">Latest Published News</h2>
+            <a href="/latest" class="section-link">View All Latest News &rarr;</a>
+          </div>
+
+          {latestArticles.length > 0 ? (
+            <div class="grid-2">
+              {latestArticles.map((item) => (
+                <ArticleCard
+                  slug={item.slug}
+                  title={item.title}
+                  description={item.description}
+                  category={item.category}
+                  sourceName={item.sourceName}
+                  publishedAt={item.publishedAt}
+                  image={item.image}
+                  imageFallback={item.imageFallback}
+                  imageAlt={item.imageAlt}
+                  breaking={item.breaking}
+                  officialSource={item.officialSource}
+                />
+              ))}
+            </div>
+          ) : (
+            <div class="empty-state">
+              No qualifying news published within the last 72 hours. Please check back later or explore <a href="/stocks">Companies &amp; Official Disclosures</a> and <a href="/learn">MarketLens Learn</a>.
+            </div>
+          )}
+        </div>
+
+        <aside aria-label="Regulatory highlights and sidebar">
+          <div class="sidebar-panel">
+            <h2>Institutional &amp; Policy Highlights</h2>
+            {editorPicks.length > 0 ? (
+              <ol class="numbered-list">
+                {editorPicks.map((item) => {
+                  const cat = getCategoryBySlug(item.category);
+                  return (
+                    <li>
+                      <div>
+                        <a href={`/articles/${item.slug}`} style="font-weight:600;color:var(--ml-text);font-size:0.92rem;">
+                          {item.title}
+                        </a>
+                        <div style="font-size:0.75rem;color:var(--ml-text-muted);margin-top:0.2rem;">
+                          {cat?.shortName || item.category} &middot; {formatDateIST(item.publishedAt)}
+                        </div>
+                      </div>
+                    </li>
+                  );
+                })}
+              </ol>
+            ) : (
+              <p style="font-size:0.88rem;color:var(--ml-text-muted);margin:0;">
+                Official RBI, SEBI, PIB, and Federal Reserve releases appear here automatically as feeds update.
+              </p>
+            )}
+          </div>
+
+          <AdSlot slotKey="desktopSidebar" />
+        </aside>
+      </div>
+    </section>
+
+    <!-- Corporate, IPO & Economic Developments -->
+    {ipoEconomyCorporate.length > 0 && (
+      <section class="section-block" aria-labelledby="corporate-ipo-heading">
+        <div class="section-header">
+          <h2 id="corporate-ipo-heading" class="section-title">Companies, IPO &amp; Economy Watch</h2>
+          <a href="/stocks" class="section-link">Companies Hub &rarr;</a>
+        </div>
+        <div class="grid-3">
+          {ipoEconomyCorporate.map((item) => (
+            <ArticleCard
+              slug={item.slug}
+              title={item.title}
+              description={item.description}
+              category={item.category}
+              sourceName={item.sourceName}
+              publishedAt={item.publishedAt}
+              image={item.image}
+              imageFallback={item.imageFallback}
+              imageAlt={item.imageAlt}
+              officialSource={item.officialSource}
+              editorialStatus={item.editorialStatus}
+            />
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- Banking, Policy & Technology Focus -->
+    {bankingTechWatch.length > 0 && (
+      <section class="section-block" aria-labelledby="banking-tech-heading">
+        <div class="section-header">
+          <h2 id="banking-tech-heading" class="section-title">Banking, Policy &amp; Technology Focus</h2>
+          <a href="/category/banking-and-finance" class="section-link">Banking &amp; RBI &rarr;</a>
+        </div>
+        <div class="grid-3">
+          {bankingTechWatch.map((item) => (
+            <ArticleCard
+              slug={item.slug}
+              title={item.title}
+              description={item.description}
+              category={item.category}
+              sourceName={item.sourceName}
+              publishedAt={item.publishedAt}
+              image={item.image}
+              imageFallback={item.imageFallback}
+              imageAlt={item.imageAlt}
+              officialSource={item.officialSource}
+              editorialStatus={item.editorialStatus}
+            />
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- Category Sections (Only categories with eligible published content, or visual hub fallback) -->
+    <section class="section-block" aria-labelledby="categories-heading">
+      <div class="section-header">
+        <h2 id="categories-heading" class="section-title">News by Category</h2>
+        <a href="/search" class="section-link">Filter &amp; Search &rarr;</a>
+      </div>
+
+      {activeCategories.length > 0 ? (
+        <div class="category-hub-grid">
+          {activeCategories.map(({ cat, stories, guides }) => {
+            const boxImage = cat.image;
+            const boxAlt = cat.imageAlt;
+            return (
+              <div class="category-box">
+                <a href={`/category/${cat.slug}`} class="category-box-media" tabindex="-1" aria-hidden="true">
+                  <img
+                    src={boxImage}
+                    data-fallback={cat.image}
+                    alt={boxAlt}
+                    width="800"
+                    height="450"
+                    loading="lazy"
+                    decoding="async"
+                    onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src=this.dataset.fallback;}"
+                  />
+                </a>
+                <div class="category-box-head">
+                  <h3>
+                    <a href={`/category/${cat.slug}`} style="color:inherit;">{cat.name}</a>
+                  </h3>
+                  <a href={`/category/${cat.slug}`} class="section-link" style="font-size:0.8rem;">
+                    View All &rarr;
+                  </a>
+                </div>
+                <ul class="category-story-list">
+                  {stories.length > 0
+                    ? stories.map((story) => (
+                        <li class="category-story-item">
+                          <a href={`/articles/${story.slug}`}>{story.title}</a>
+                          <div class="category-story-meta">
+                            {story.sourceName} &middot; {formatDateIST(story.publishedAt)}
+                          </div>
+                        </li>
+                      ))
+                    : guides.map((guide) => (
+                        <li class="category-story-item">
+                          <a href={`/learn/${guide.id}`}>{guide.data.title}</a>
+                          <div class="category-story-meta">
+                            <span class="pulse-kicker">Explainer</span> &middot; {guide.data.topic}
+                          </div>
+                        </li>
+                      ))}
+                </ul>
+              </div>
+            );
+          })}
+        </div>
+      ) : (
+        <div class="grid-3">
+          {CATEGORIES.slice(0, 6).map((cat) => (
+            <article class="card">
+              <a href={`/category/${cat.slug}`} class="card-media" tabindex="-1" aria-hidden="true">
+                <img
+                  src={cat.image}
+                  alt={cat.imageAlt}
+                  width="800"
+                  height="450"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <div class="card-body">
+                <h3 class="card-title">
+                  <a href={`/category/${cat.slug}`}>{cat.name}</a>
+                </h3>
+                <p class="card-desc">{cat.description}</p>
+                <div class="card-footer">
+                  <span>Topic Hub</span>
+                  <a href={`/category/${cat.slug}`} class="read-more">Explore &rarr;</a>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      )}
+    </section>
+
+    <AdSlot slotKey="mobileBanner" />
+
+    <!-- Educational Section -->
+    <section class="section-block" aria-labelledby="learn-heading">
+      <div class="section-header">
+        <h2 id="learn-heading" class="section-title">MarketLens Learn: Financial Explainers</h2>
+        <a href="/learn" class="section-link">All Guides &rarr;</a>
+      </div>
+
+      <div class="grid-2">
+        {learnGuides.slice(0, 4).map((guide) => (
+          <article class="card">
+            <a href={`/learn/${guide.id}`} class="card-media" tabindex="-1" aria-hidden="true">
+              <img
+                src={guide.data.image}
+                data-fallback="/images/category-learn.svg"
+                alt={guide.data.imageAlt}
+                width="800"
+                height="450"
+                loading="lazy"
+                decoding="async"
+                onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src=this.dataset.fallback;}"
+              />
+            </a>
+            <div class="card-body">
+              <div class="card-meta-top">
+                <span class="badge badge-category">{guide.data.level}</span>
+                <span style="font-size:0.78rem;color:var(--ml-text-muted);">{guide.data.topic}</span>
+              </div>
+              <h3 class="card-title">
+                <a href={`/learn/${guide.id}`}>{guide.data.title}</a>
+              </h3>
+              <p class="card-desc">{guide.data.description}</p>
+              <div class="card-footer">
+                <span>{guide.data.author}</span>
+                <a href={`/learn/${guide.id}`} class="read-more">Read Explainer &rarr;</a>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  </div>
+</BaseLayout>

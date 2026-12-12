@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="mnBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1F33"/>
+      <stop offset="100%" stop-color="#132D47"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#mnBg)"/>
+  <!-- Sawtooth Industrial Plant & Precision Gear -->
+  <path d="M165 355V205L255 155V205L345 155V205L435 155V355H165Z" fill="#132F4C" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="200" y="245" width="46" height="36" rx="3" fill="#2563EB" fill-opacity="0.65"/>
+  <rect x="275" y="245" width="46" height="36" rx="3" fill="#60A5FA" fill-opacity="0.5"/>
+  <rect x="350" y="245" width="46" height="36" rx="3" fill="#2563EB" fill-opacity="0.65"/>
+  <circle cx="565" cy="245" r="78" fill="#112A42" stroke="#60A5FA" stroke-width="3" stroke-dasharray="16 10"/>
+  <circle cx="565" cy="245" r="34" fill="#16A34A" fill-opacity="0.85"/>
+  <line x1="120" y1="355" x2="680" y2="355" stroke="#3B82F6" stroke-width="2"/>
+  <text x="64" y="54" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#93C5FD" letter-spacing="1.5">MANUFACTURING &amp; INDUSTRY</text>
+</svg>

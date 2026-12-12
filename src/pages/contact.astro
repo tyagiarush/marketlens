@@ -1,0 +1,48 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { SITE_CONFIG } from '../config/site';
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Contact Us', url: '/contact' },
+];
+---
+
+<BaseLayout
+  title="Contact Us"
+  description="Contact the MarketLens editorial desk for corrections, feedback, source attribution inquiries, or general questions."
+  canonicalPath="/contact"
+>
+  <div class="container article-container">
+    <Breadcrumbs items={breadcrumbs} />
+    <article class="prose">
+      <h1>Contact Us</h1>
+      <p>
+        We welcome reader feedback, factual corrections, press releases from official institutions, and questions about our coverage.
+      </p>
+
+      <h2>Editorial &amp; Corrections</h2>
+      <p>
+        If you spot an error, broken link, or attribution issue in any article, please note the article URL and primary official source reference when reaching out:
+      </p>
+      <ul>
+        <li>
+          <strong>Editorial Mailbox:</strong>{' '}
+          {SITE_CONFIG.contactEmail ? (
+            <code>{SITE_CONFIG.contactEmail}</code>
+          ) : (
+            <span>A dedicated public editorial contact address will be published here once the live custom domain mailbox is provisioned.</span>
+          )}
+        </li>
+        <li><strong>Corrections &amp; Clarifications:</strong> Include the article URL and primary regulatory/official source link for prompt verification.</li>
+        <li><strong>Location:</strong> {SITE_CONFIG.location}</li>
+      </ul>
+
+      <h2>Important Notice</h2>
+      <p>
+        MarketLens does <strong>not</strong> provide personal stock tips, portfolio reviews, or individualized investment advice by email or social media. Please consult a SEBI-registered investment adviser for personal financial planning.
+      </p>
+    </article>
+  </div>
+</BaseLayout>

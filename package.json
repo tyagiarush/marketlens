@@ -1,0 +1,29 @@
+{
+  "name": "marketlens",
+  "version": "1.0.0",
+  "description": "MarketLens — Markets, Explained Clearly. Free Indian financial news and educational publication built with Astro.",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "npm run validate && astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "fetch:news": "node scripts/fetch-news/fetch-feeds.mjs",
+    "publish:safe": "node scripts/fetch-news/atomic-publish.mjs",
+    "fetch:disclosures": "node scripts/disclosures/fetch-disclosures.mjs",
+    "fetch:all": "node scripts/fetch-news/fetch-feeds.mjs && node scripts/disclosures/fetch-disclosures.mjs",
+    "review": "node scripts/fetch-news/review.mjs",
+    "review:disclosures": "node scripts/disclosures/review-disclosures.mjs",
+    "validate": "node scripts/validate-content/validate.mjs",
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@astrojs/rss": "^4.0.9",
+    "@astrojs/sitemap": "^3.2.1",
+    "@fontsource/inter": "^5.1.0",
+    "astro": "^5.1.1",
+    "fast-xml-parser": "^4.5.0",
+    "unpdf": "^3.0.0"
+  }
+}

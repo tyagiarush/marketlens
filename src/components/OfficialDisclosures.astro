@@ -1,0 +1,62 @@
+---
+import disclosuresData from '../data/company-disclosures.json';
+import { formatDateIST } from '../utils/date';
+
+const verifiedDisclosures = (disclosuresData.items || []).filter(
+  (item) => item.editorialVerificationStatus === 'verified'
+);
+const officialPortals = disclosuresData.officialPortals || [];
+---
+
+<section class="section-block" aria-labelledby="official-disclosures-heading">
+  <div class="section-header">
+    <div>
+      <h2 id="official-disclosures-heading" class="section-title">Official Company &amp; Regulatory Disclosures</h2>
+      <p style="margin:0.3rem 0 0;font-size:0.88rem;color:var(--ml-text-muted);">
+        Verified factual summaries linking directly to primary exchange, investor relations, RBI, and SEBI filings.
+      </p>
+    </div>
+  </div>
+
+  {verifiedDisclosures.length > 0 ? (
+    <div class="grid-2">
+      {verifiedDisclosures.slice(0, 6).map((item) => (
+        <article class="card">
+          <div class="card-body">
+            <div class="card-meta-top">
+              <span class="badge badge-category">{item.officialSourceName}</span>
+              {item.reportingPeriod && (
+                <span style="font-size:0.75rem;color:var(--ml-text-muted);">{item.reportingPeriod}</span>
+              )}
+            </div>
+            <h3 class="card-title" style="font-size:1.02rem;">
+              <a href={item.originalDocumentUrl} target="_blank" rel="noopener noreferrer">
+                {item.companyName}: {item.announcementTitle}
+              </a>
+            </h3>
+            <p class="card-desc">{item.shortFactualDescription}</p>
+            <div class="card-footer">
+              <span>Filed: {formatDateIST(item.filingDate)}</span>
+              <a href={item.originalDocumentUrl} target="_blank" rel="noopener noreferrer" class="read-more">
+                Official Filing &nearr;
+              </a>
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+  ) : (
+    <div class="notice-box">
+      <p style="margin:0 0 0.65rem;">
+        <strong>No editorially verified corporate disclosures are queued yet.</strong> MarketLens never publishes unverified financial figures automatically. Check primary official portals directly:
+      </p>
+      <div class="tag-list" style="margin-top:0.5rem;">
+        {officialPortals.map((portal) => (
+          <a href={portal.url} target="_blank" rel="noopener noreferrer" class="tag-chip">
+            {portal.name} &nearr;
+          </a>
+        ))}
+      </div>
+    </div>
+  )}
+</section>

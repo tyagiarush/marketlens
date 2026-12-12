@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="resBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1F33"/>
+      <stop offset="100%" stop-color="#122E4A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#resBg)"/>
+  <!-- Quarterly Financial Filing Ledger & Seal (No performance bar charts) -->
+  <rect x="175" y="110" width="450" height="260" rx="10" fill="#122B45" stroke="#2563EB" stroke-width="2"/>
+  <rect x="215" y="146" width="160" height="16" rx="4" fill="#60A5FA"/>
+  <rect x="215" y="182" width="235" height="10" rx="3" fill="#476685"/>
+  <rect x="215" y="206" width="215" height="10" rx="3" fill="#476685"/>
+  <rect x="215" y="230" width="230" height="10" rx="3" fill="#476685"/>
+  <rect x="215" y="268" width="110" height="64" rx="6" fill="#173A5E" stroke="#3B82F6" stroke-width="1.5"/>
+  <rect x="342" y="268" width="110" height="64" rx="6" fill="#173A5E" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="247" y="305" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#93C5FD">Q1–Q4</text>
+  <text x="372" y="305" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#4ADE80">FILING</text>
+  <circle cx="538" cy="240" r="46" fill="#0F263D" stroke="#60A5FA" stroke-width="3"/>
+  <path d="M518 240L532 254L560 222" stroke="#16A34A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="64" y="54" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#93C5FD" letter-spacing="1.5">CORPORATE RESULTS &amp; FILINGS</text>
+</svg>

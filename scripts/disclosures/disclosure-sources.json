@@ -1,0 +1,22 @@
+[
+  {
+    "id": "nse-corporate-filings",
+    "officialSourceName": "NSE Corporate Announcements",
+    "entityName": "Listed Companies (NSE)",
+    "feedType": "manual_portal",
+    "url": null,
+    "portalUrl": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+    "enabled": false,
+    "notes": "Official corporate announcements portal. RSS institutional feeds (RBI, SEBI, PIB) are managed in scripts/fetch-news/sources.json without duplication."
+  },
+  {
+    "id": "bse-corporate-filings",
+    "officialSourceName": "BSE Corporate Announcements",
+    "entityName": "Listed Companies (BSE)",
+    "feedType": "manual_portal",
+    "url": null,
+    "portalUrl": "https://www.bseindia.com/corporates/ann.html",
+    "enabled": false,
+    "notes": "Official corporate announcements portal. Add verified corporate announcement links manually via `npm run review:disclosures -- --add`."
+  }
+]

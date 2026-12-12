@@ -1,0 +1,57 @@
+---
+import { render } from 'astro:content';
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import {
+  getAllRenderableArticles,
+  getFreshPublishedNews,
+  getRelatedArticles,
+} from '../../utils/content';
+
+export async function getStaticPaths() {
+  const [renderable, realPool] = await Promise.all([
+    getAllRenderableArticles(),
+    getFreshPublishedNews(),
+  ]);
+
+  return renderable.map((article) => ({
+    params: { slug: article.slug },
+    props: { article, realPool },
+  }));
+}
+
+const { article, realPool } = Astro.props;
+const rendered =
+  article.kind === 'editorial' && article.markdownEntry
+    ? await render(article.markdownEntry)
+    : null;
+const Content = rendered?.Content;
+const related = getRelatedArticles(article, realPool, 3);
+---
+
+<ArticleLayout article={article} related={related}>
+  {Content ? (
+    <Content />
+  ) : article.editorialStatus === 'enriched' && article.articleSections && article.articleSections.length > 0 ? (
+    <>
+      {article.articleSections.map((section) => (
+        <section>
+          {section.heading && <h2>{section.heading}</h2>}
+          {section.paragraphs.map((paragraph) => (
+            <p>{paragraph}</p>
+          ))}
+        </section>
+      ))}
+    </>
+  ) : article.detailedSummary && article.detailedSummary.length > 0 ? (
+    <>
+      {article.detailedSummary.map((paragraph) => (
+        <p>{paragraph}</p>
+      ))}
+    </>
+  ) : (
+    <p>
+      This automated MarketLens briefing references the original report published by{' '}
+      <strong>{article.sourceName}</strong>. No permitted feed summary was provided by the publisher for this item.
+    </p>
+  )}
+</ArticleLayout>

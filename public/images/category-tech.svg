@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="tcBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1F33"/>
+      <stop offset="100%" stop-color="#112E4B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#tcBg)"/>
+  <!-- Silicon Microchip & Circuit Architecture -->
+  <rect x="275" y="120" width="250" height="220" rx="18" fill="#122B45" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="328" y="168" width="144" height="124" rx="10" fill="#183A5E" stroke="#60A5FA" stroke-width="2"/>
+  <rect x="364" y="200" width="72" height="60" rx="6" fill="#2563EB" fill-opacity="0.45" stroke="#93C5FD" stroke-width="1.5"/>
+  <g stroke="#60A5FA" stroke-width="3" stroke-linecap="round">
+    <line x1="210" y1="168" x2="275" y2="168"/><line x1="210" y1="208" x2="275" y2="208"/><line x1="210" y1="248" x2="275" y2="248"/><line x1="210" y1="288" x2="275" y2="288"/>
+    <line x1="525" y1="168" x2="590" y2="168"/><line x1="525" y1="208" x2="590" y2="208"/><line x1="525" y1="248" x2="590" y2="248"/><line x1="525" y1="288" x2="590" y2="288"/>
+  </g>
+  <circle cx="210" cy="168" r="5" fill="#16A34A"/><circle cx="590" cy="208" r="5" fill="#16A34A"/>
+  <circle cx="210" cy="288" r="5" fill="#60A5FA"/><circle cx="590" cy="288" r="5" fill="#60A5FA"/>
+  <text x="64" y="54" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#93C5FD" letter-spacing="1.5">TECHNOLOGY &amp; SEMICONDUCTORS</text>
+</svg>

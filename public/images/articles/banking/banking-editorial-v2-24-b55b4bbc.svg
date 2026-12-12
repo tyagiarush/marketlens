@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" fill="none" data-marketlens-style="editorial-v2">
+  <rect width="800" height="450" fill="#F0F9FF"/>
+  <rect width="800" height="74" fill="#0C2D48"/>
+  <rect x="40" y="22" width="8" height="30" rx="3" fill="#16A34A"/>
+  <text x="60" y="42" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" letter-spacing="1.2">CENTRAL BANK &amp; SUPERVISION BRIEF</text>
+  <text x="760" y="42" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#93C5FD">ORIGINAL EDITORIAL ILLUSTRATION</text>
+  <rect x="40" y="96" width="720" height="314" rx="14" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2"/>
+  
+  <rect x="86" y="156" width="166" height="170" rx="12" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="2"/>
+  <path d="M104 206L169 166L234 206H104Z" fill="#0C2D48"/>
+  <rect x="114" y="210" width="18" height="82" rx="2" fill="#0369A1"/>
+  <rect x="142" y="210" width="18" height="82" rx="2" fill="#0C2D48"/>
+  <rect x="170" y="210" width="18" height="82" rx="2" fill="#16A34A"/>
+  <rect x="198" y="210" width="18" height="82" rx="2" fill="#0369A1"/>
+  <rect x="102" y="294" width="134" height="14" rx="3" fill="#0C2D48"/>
+  <line x1="286" y1="130" x2="286" y2="376" stroke="#BAE6FD" stroke-width="1.5"/>
+  <rect x="314" y="132" width="16" height="4" rx="2" fill="#16A34A"/>
+  <text x="338" y="138" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#0369A1" letter-spacing="0.8">US FEDERAL RESERVE</text>
+  <text x="314" y="196" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" fill="#0F172A">Federal Reserve Board finalizes</text>
+  <text x="314" y="228" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" fill="#0F172A">rule that will allow U.S. banks</text>
+  <rect x="314" y="260" width="412" height="58" rx="8" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1.2"/>
+  <text x="332" y="285" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">VERIFIED SUBJECT FOCUS</text>
+  <text x="332" y="305" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#0369A1">CORPORATE GOVERNANCE · FEDERAL RESERVE</text>
+  <rect x="314" y="338" width="170" height="28" rx="14" fill="#0C2D48"/>
+  <text x="399" y="356" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">MARKETLENS BRIEF</text>
+  <text x="726" y="356" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" fill="#334155">Source-Verified Editorial Graphic</text>
+</svg>

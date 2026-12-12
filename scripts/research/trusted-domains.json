@@ -1,0 +1,160 @@
+{
+  "userAgent": "MarketLensResearchBot/1.0 (+https://marketlens.in)",
+  "defaultTimeoutMs": 7000,
+  "defaultMinDelayMs": 350,
+  "domains": {
+    "www.rbi.org.in": {
+      "label": "Reserve Bank of India",
+      "role": "primary_official",
+      "primaryFetchAllowed": true,
+      "pdfFetchAllowed": true,
+      "respectRobotsTxt": true,
+      "minDelayMs": 500
+    },
+    "rbi.org.in": {
+      "label": "Reserve Bank of India",
+      "role": "primary_official",
+      "primaryFetchAllowed": true,
+      "pdfFetchAllowed": true,
+      "respectRobotsTxt": true,
+      "minDelayMs": 500
+    },
+    "www.sebi.gov.in": {
+      "label": "SEBI",
+      "role": "primary_official",
+      "primaryFetchAllowed": true,
+      "pdfFetchAllowed": true,
+      "respectRobotsTxt": true,
+      "minDelayMs": 450
+    },
+    "sebi.gov.in": {
+      "label": "SEBI",
+      "role": "primary_official",
+      "primaryFetchAllowed": true,
+      "pdfFetchAllowed": true,
+      "respectRobotsTxt": true,
+      "minDelayMs": 450
+    },
+    "www.federalreserve.gov": {
+      "label": "US Federal Reserve",
+      "role": "primary_official",
+      "primaryFetchAllowed": true,
+      "pdfFetchAllowed": true,
+      "respectRobotsTxt": true,
+      "minDelayMs": 350
+    },
+    "www.sec.gov": {
+      "label": "US Securities and Exchange Commission",
+      "role": "primary_official",
+      "primaryFetchAllowed": true,
+      "pdfFetchAllowed": true,
+      "respectRobotsTxt": true,
+      "userAgent": "MarketLens/1.0 (editorial@marketlens.in)",
+      "minDelayMs": 300
+    },
+    "www.ecb.europa.eu": {
+      "label": "European Central Bank",
+      "role": "primary_official",
+      "primaryFetchAllowed": true,
+      "pdfFetchAllowed": true,
+      "respectRobotsTxt": true,
+      "minDelayMs": 350
+    },
+    "www.bankofengland.co.uk": {
+      "label": "Bank of England",
+      "role": "primary_official",
+      "primaryFetchAllowed": true,
+      "pdfFetchAllowed": true,
+      "respectRobotsTxt": true,
+      "minDelayMs": 350
+    },
+    "www.fca.org.uk": {
+      "label": "UK Financial Conduct Authority",
+      "role": "primary_official",
+      "primaryFetchAllowed": true,
+      "pdfFetchAllowed": true,
+      "respectRobotsTxt": true,
+      "minDelayMs": 350
+    },
+    "www.rba.gov.au": {
+      "label": "Reserve Bank of Australia",
+      "role": "primary_official",
+      "primaryFetchAllowed": true,
+      "pdfFetchAllowed": true,
+      "respectRobotsTxt": true,
+      "minDelayMs": 400
+    },
+    "www.bankofcanada.ca": {
+      "label": "Bank of Canada",
+      "role": "primary_official",
+      "primaryFetchAllowed": true,
+      "pdfFetchAllowed": true,
+      "respectRobotsTxt": true,
+      "minDelayMs": 350
+    },
+    "www.federalregister.gov": {
+      "label": "US Federal Register",
+      "role": "primary_official",
+      "primaryFetchAllowed": true,
+      "pdfFetchAllowed": true,
+      "respectRobotsTxt": true,
+      "minDelayMs": 350
+    },
+    "www.govinfo.gov": {
+      "label": "US Government Publishing Office (GovInfo)",
+      "role": "primary_official",
+      "primaryFetchAllowed": false,
+      "pdfFetchAllowed": true,
+      "respectRobotsTxt": true,
+      "minDelayMs": 350
+    },
+    "nsearchives.nseindia.com": {
+      "label": "NSE Corporate Archives",
+      "role": "primary_official",
+      "primaryFetchAllowed": false,
+      "pdfFetchAllowed": true,
+      "respectRobotsTxt": false,
+      "minDelayMs": 450
+    },
+    "nsearchives.nseindia.in": {
+      "label": "NSE Corporate Archives",
+      "role": "primary_official",
+      "primaryFetchAllowed": false,
+      "pdfFetchAllowed": true,
+      "respectRobotsTxt": false,
+      "minDelayMs": 450
+    },
+    "pib.gov.in": {
+      "label": "Press Information Bureau (Government of India)",
+      "role": "primary_official",
+      "primaryFetchAllowed": true,
+      "pdfFetchAllowed": true,
+      "respectRobotsTxt": true,
+      "minDelayMs": 500
+    },
+    "www.bseindia.com": {
+      "label": "BSE Corporate Disclosures",
+      "role": "primary_official",
+      "primaryFetchAllowed": false,
+      "pdfFetchAllowed": false,
+      "respectRobotsTxt": true,
+      "notes": "Portal links cited without automated scraping"
+    },
+    "www.nseindia.com": {
+      "label": "NSE Corporate Filings",
+      "role": "primary_official",
+      "primaryFetchAllowed": false,
+      "pdfFetchAllowed": false,
+      "respectRobotsTxt": true,
+      "notes": "Official corporate announcements JSON + archive PDFs used without HTML scraping"
+    },
+    "en.wikipedia.org": {
+      "label": "Wikipedia REST Reference API",
+      "role": "reference",
+      "primaryFetchAllowed": false,
+      "respectRobotsTxt": true,
+      "minDelayMs": 250,
+      "license": "CC BY-SA 4.0"
+    }
+  }
+}

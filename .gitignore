@@ -1,0 +1,30 @@
+# Build output and Astro generated files
+dist/
+.astro/
+
+# Dependencies
+node_modules/
+
+# Environment variables and local secrets (keep .env.example tracked)
+.env
+.env.local
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+
+# Wrangler, caches, coverage, and temporary files
+.wrangler/
+.cache/
+coverage/
+tmp/
+*.tmp
+*.bak
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+.vscode/
+.idea/

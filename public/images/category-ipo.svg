@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="ipoBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1F33"/>
+      <stop offset="100%" stop-color="#143252"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#ipoBg)"/>
+  <!-- Prospectus Document & Listing Bell Archway (No charts) -->
+  <rect x="190" y="120" width="195" height="240" rx="8" fill="#132F4C" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="220" y="155" width="90" height="12" rx="4" fill="#60A5FA"/>
+  <rect x="220" y="185" width="135" height="9" rx="3" fill="#476685"/>
+  <rect x="220" y="207" width="120" height="9" rx="3" fill="#476685"/>
+  <rect x="220" y="229" width="135" height="9" rx="3" fill="#476685"/>
+  <rect x="220" y="265" width="108" height="32" rx="6" fill="#16A34A" fill-opacity="0.2" stroke="#16A34A" stroke-width="2"/>
+  <text x="241" y="286" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#4ADE80">DRHP / IPO</text>
+  <!-- Corporate Tower & Listing Arch -->
+  <rect x="435" y="135" width="175" height="225" rx="6" fill="#153556" stroke="#60A5FA" stroke-width="2"/>
+  <path d="M472 360V245C472 218 573 218 573 245V360" stroke="#60A5FA" stroke-width="2.5" fill="#0F2640"/>
+  <circle cx="522" cy="195" r="22" fill="#2563EB" stroke="#93C5FD" stroke-width="2"/>
+  <line x1="140" y1="360" x2="660" y2="360" stroke="#3B82F6" stroke-width="2"/>
+  <text x="64" y="54" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#93C5FD" letter-spacing="1.5">IPO FILINGS &amp; LISTINGS</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="glBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1F33"/>
+      <stop offset="100%" stop-color="#112E4B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#glBg)"/>
+  <!-- World Economy & Trade Globe (No price trendlines) -->
+  <circle cx="400" cy="240" r="140" fill="#122C47" stroke="#2563EB" stroke-width="2.5"/>
+  <ellipse cx="400" cy="240" rx="68" ry="140" stroke="#60A5FA" stroke-opacity="0.55" stroke-width="1.8"/>
+  <ellipse cx="400" cy="240" rx="140" ry="54" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1.8"/>
+  <line x1="260" y1="240" x2="540" y2="240" stroke="#60A5FA" stroke-opacity="0.6" stroke-width="1.8"/>
+  <line x1="400" y1="100" x2="400" y2="380" stroke="#60A5FA" stroke-opacity="0.6" stroke-width="1.8"/>
+  <!-- Trade Hub Nodes -->
+  <path d="M210 190C290 135 510 135 590 190" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="6 6"/>
+  <circle cx="210" cy="190" r="7" fill="#60A5FA"/>
+  <circle cx="400" cy="150" r="7" fill="#16A34A"/>
+  <circle cx="590" cy="190" r="7" fill="#60A5FA"/>
+  <circle cx="332" cy="240" r="6" fill="#93C5FD"/>
+  <circle cx="468" cy="240" r="6" fill="#16A34A"/>
+  <text x="64" y="54" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#93C5FD" letter-spacing="1.5">GLOBAL BUSINESS &amp; ECONOMY</text>
+</svg>

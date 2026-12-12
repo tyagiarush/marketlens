@@ -1,0 +1,59 @@
+---
+interface Props {
+  title: string;
+  url: string;
+}
+
+const { title, url } = Astro.props;
+const encodedUrl = encodeURIComponent(url);
+const encodedTitle = encodeURIComponent(title);
+---
+
+<div class="share-bar" aria-label="Share this article">
+  <span style="font-size:0.85rem;font-weight:600;color:var(--ml-text-muted);margin-right:0.25rem;">Share:</span>
+  <a
+    class="icon-btn"
+    href={`https://api.whatsapp.com/send?text=${encodedTitle}%20${encodedUrl}`}
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    WhatsApp
+  </a>
+  <a
+    class="icon-btn"
+    href={`https://twitter.com/intent/tweet?text=${encodedTitle}&url=${encodedUrl}`}
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    X / Twitter
+  </a>
+  <a
+    class="icon-btn"
+    href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`}
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    LinkedIn
+  </a>
+  <button type="button" class="icon-btn" data-copy-url={url}>
+    Copy Link
+  </button>
+</div>
+
+<script is:inline>
+  (() => {
+    document.querySelectorAll('[data-copy-url]').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const target = btn.getAttribute('data-copy-url') || window.location.href;
+        try {
+          await navigator.clipboard.writeText(target);
+          const prev = btn.textContent;
+          btn.textContent = 'Copied!';
+          setTimeout(() => {
+            btn.textContent = prev;
+          }, 1800);
+        } catch (_) {}
+      });
+    });
+  })();
+</script>

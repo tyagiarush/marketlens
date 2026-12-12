@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="crBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1F33"/>
+      <stop offset="100%" stop-color="#122B45"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#crBg)"/>
+  <!-- Distributed Ledger Cryptographic Nodes -->
+  <polygon points="400,112 520,178 520,308 400,374 280,308 280,178" fill="#132F4C" stroke="#2563EB" stroke-width="3"/>
+  <polygon points="400,160 478,203 478,283 400,326 322,283 322,203" fill="#0F243A" stroke="#60A5FA" stroke-width="2"/>
+  <circle cx="400" cy="243" r="24" fill="#2563EB" stroke="#93C5FD" stroke-width="2"/>
+  <circle cx="400" cy="112" r="7" fill="#16A34A"/>
+  <circle cx="520" cy="178" r="7" fill="#60A5FA"/>
+  <circle cx="520" cy="308" r="7" fill="#60A5FA"/>
+  <circle cx="400" cy="374" r="7" fill="#16A34A"/>
+  <circle cx="280" cy="308" r="7" fill="#60A5FA"/>
+  <circle cx="280" cy="178" r="7" fill="#60A5FA"/>
+  <text x="64" y="54" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#93C5FD" letter-spacing="1.5">DIGITAL ASSETS &amp; REGULATION</text>
+</svg>

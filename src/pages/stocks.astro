@@ -1,0 +1,122 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import OfficialDisclosures from '../components/OfficialDisclosures.astro';
+import { getFreshPublishedNews, getLearnGuides, filterArticlesByCategoryDef, getLearnGuidesForCategory } from '../utils/content';
+
+const [allArticles, learnGuides] = await Promise.all([getFreshPublishedNews(), getLearnGuides()]);
+const companyDef = {
+  slug: 'companies',
+  filterCategories: ['business-news', 'company-results', 'banking-and-finance', 'technology-stocks', 'ipo-news'],
+};
+const companyStories = filterArticlesByCategoryDef(allArticles, companyDef).slice(0, 18);
+const companyGuides = getLearnGuidesForCategory(learnGuides, {
+  slug: 'companies',
+  filterCategories: ['business-news', 'company-results', 'ipo-news'],
+});
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Companies', url: '/stocks' },
+];
+---
+
+<BaseLayout
+  title="Companies — Corporate Announcements, Quarterly Results & Filings"
+  description="Company announcements, corporate developments, quarterly results commentary, annual reports, M&A, IPO updates, and official regulatory disclosures on MarketLens."
+  canonicalPath="/stocks"
+>
+  <div class="container">
+    <Breadcrumbs items={breadcrumbs} />
+
+    <div class="section-header">
+      <div>
+        <h1 class="section-title" style="font-size:1.85rem;">Companies</h1>
+        <p style="margin:0.35rem 0 0;color:var(--ml-text-muted);max-width:72ch;">
+          Company announcements, corporate developments, mergers and acquisitions, quarterly results commentary, annual report highlights, IPO filings, and verified links to official disclosures.
+        </p>
+      </div>
+      <a href="/search" class="icon-btn">Search Companies &rarr;</a>
+    </div>
+
+    <div class="tag-list" style="margin-bottom:1.5rem;">
+      <a href="/category/business-news" class="tag-chip">Business News</a>
+      <a href="/category/company-results" class="tag-chip">Corporate Results</a>
+      <a href="/category/ipo-news" class="tag-chip">IPO Filings</a>
+      <a href="/category/banking-and-finance" class="tag-chip">Banking &amp; Finance</a>
+      <a href="/category/technology-stocks" class="tag-chip">Technology</a>
+    </div>
+
+    <OfficialDisclosures />
+
+    <section class="section-block" aria-labelledby="company-coverage-heading">
+      <div class="section-header">
+        <h2 id="company-coverage-heading" class="section-title">Corporate News &amp; Earnings Commentary</h2>
+        <a href="/latest" class="section-link">All Latest News &rarr;</a>
+      </div>
+
+      {companyStories.length > 0 ? (
+        <div class="grid-3">
+          {companyStories.map((item, idx) => (
+            <ArticleCard
+              slug={item.slug}
+              title={item.title}
+              description={item.description}
+              category={item.category}
+              sourceName={item.sourceName}
+              publishedAt={item.publishedAt}
+              image={item.image}
+              imageFallback={item.imageFallback}
+              imageAlt={item.imageAlt}
+              breaking={item.breaking}
+              officialSource={item.officialSource}
+              editorialStatus={item.editorialStatus}
+              eager={idx < 3}
+            />
+          ))}
+        </div>
+      ) : companyGuides.length > 0 ? (
+        <>
+          <div class="notice-box" style="margin-bottom:1.25rem;">
+            No qualifying corporate news published within the last 72 hours. Please check back later, or explore our evergreen corporate educational guides below.
+          </div>
+          <div class="grid-3">
+            {companyGuides.map((guide, idx) => (
+              <article class="card">
+                <a href={`/learn/${guide.id}`} class="card-media" tabindex="-1" aria-hidden="true">
+                  <img
+                    src={guide.data.image}
+                    data-fallback="/images/category-learn.svg"
+                    alt={guide.data.imageAlt}
+                    width="800"
+                    height="450"
+                    loading={idx < 3 ? 'eager' : 'lazy'}
+                    decoding="async"
+                    onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src=this.dataset.fallback;}"
+                  />
+                </a>
+                <div class="card-body">
+                  <div class="card-meta-top">
+                    <span class="badge badge-category">Educational Guide</span>
+                    <span class="badge badge-enriched">Explainer</span>
+                  </div>
+                  <h3 class="card-title"><a href={`/learn/${guide.id}`}>{guide.data.title}</a></h3>
+                  <p class="card-desc">{guide.data.description}</p>
+                  <div class="card-footer">
+                    <span>{guide.data.topic}</span>
+                    <a href={`/learn/${guide.id}`} class="read-more">Read Explainer &rarr;</a>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </>
+      ) : (
+        <div class="empty-state">
+          No qualifying corporate news published within the last 72 hours. Please check back later or explore <a href="/learn">MarketLens Learn</a>.
+        </div>
+      )}
+    </section>
+  </div>
+</BaseLayout>

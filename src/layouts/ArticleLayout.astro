@@ -1,0 +1,309 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import ShareButtons from '../components/ShareButtons.astro';
+import AdSlot from '../components/AdSlot.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import { getCategoryBySlug } from '../utils/categories';
+import { formatDateTimeIST, estimateReadingTime } from '../utils/date';
+import { buildArticleJsonLd, buildBreadcrumbJsonLd } from '../utils/seo';
+import { isWithinRolling72Hours, type UnifiedArticle } from '../utils/content';
+
+interface Props {
+  article: UnifiedArticle;
+  related: UnifiedArticle[];
+}
+
+const { article, related } = Astro.props;
+const isArchivedReport = !article.isSample && !isWithinRolling72Hours(article.publishedAt);
+const category = getCategoryBySlug(article.category);
+const siteBase = (Astro.site?.toString() || 'https://marketlens.in').replace(/\/$/, '');
+const articleUrl = `/articles/${article.slug}`;
+const fullArticleUrl = new URL(articleUrl, siteBase).toString();
+const readMins =
+  article.kind === 'editorial' && article.markdownEntry?.body
+    ? estimateReadingTime(article.markdownEntry.body)
+    : 1;
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: category?.name || article.category, url: `/category/${article.category}` },
+  { name: article.title, url: articleUrl },
+];
+
+const schemas = [
+  buildBreadcrumbJsonLd(breadcrumbs, siteBase),
+  buildArticleJsonLd({
+    type: 'NewsArticle',
+    headline: article.title,
+    description: article.description || article.title,
+    url: articleUrl,
+    image: article.image,
+    datePublished: article.publishedAt,
+    dateModified: article.updatedAt || article.publishedAt,
+    authorName: article.sourceName,
+    section: category?.name || article.category,
+    siteUrl: siteBase,
+    sourceUrl: article.sourceUrl || undefined,
+    sourceName: article.sourceName,
+  }),
+];
+---
+
+<BaseLayout
+  title={article.title}
+  description={article.description || `${article.title} — Reported via ${article.sourceName} on MarketLens.`}
+  canonicalPath={articleUrl}
+  ogImage={article.image || undefined}
+  ogType="article"
+  jsonLd={schemas}
+  noindex={article.isSample}
+>
+  <div class="container">
+    <Breadcrumbs items={breadcrumbs} />
+
+    <div class="grid-sidebar">
+      <article class="article-container">
+        <header class="article-header">
+          <div class="card-meta-top">
+            {article.breaking && <span class="badge badge-breaking">Breaking</span>}
+            <a href={`/category/${article.category}`} class="badge badge-category">
+              {category?.name || article.category}
+            </a>
+            {article.officialSource && <span class="badge badge-category">Official Release</span>}
+            {article.publishedAutomatically && (
+              article.editorialStatus === 'enriched' ? (
+                <span class="badge badge-enriched">In-Depth Editorial</span>
+              ) : (
+                <span class="badge badge-category">News Brief</span>
+              )
+            )}
+            {article.isSample && <span class="badge badge-sample">Sample Template Article</span>}
+          </div>
+
+          <h1>{article.title}</h1>
+          {article.kind === 'editorial' && article.description && (
+            <p class="article-summary">{article.description}</p>
+          )}
+
+          <div class="article-byline">
+            <span>Source: <strong>{article.sourceName}</strong></span>
+            <span>
+              Published: <time datetime={article.publishedAt}>{formatDateTimeIST(article.publishedAt)}</time>
+            </span>
+            {article.updatedAt && (
+              <span>
+                Updated: <time datetime={article.updatedAt}>{formatDateTimeIST(article.updatedAt)}</time>
+              </span>
+            )}
+            <span>
+              {article.kind === 'editorial'
+                ? `${readMins} min read`
+                : `${article.readingTimeMinutes || 1} min read`}
+            </span>
+            {article.editorialStatus === 'enriched' && article.wordCount && (
+              <span>{article.wordCount} words</span>
+            )}
+          </div>
+        </header>
+
+        {article.isSample && (
+          <div class="notice-box is-warning">
+            <strong>Editorial Preview Template:</strong> This page is a sample template only and is excluded from real news feeds and search results.
+          </div>
+        )}
+
+        {isArchivedReport && (
+          <div class="notice-box">
+            <strong>Archived Report:</strong> Originally published on{' '}
+            <time datetime={article.publishedAt}>{formatDateTimeIST(article.publishedAt)}</time> (more than 72 hours ago). Preserved as a permanent reference link and excluded from current-news listings and search results.
+          </div>
+        )}
+
+        <figure class="article-figure">
+          <img
+            src={article.image || category?.image || '/images/category-business.svg'}
+            data-fallback={article.imageFallback || category?.image || '/images/category-business.svg'}
+            alt={article.imageAlt || `MarketLens editorial illustration: ${article.title}`}
+            width="800"
+            height="450"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+            onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src=this.dataset.fallback;}"
+          />
+          <figcaption>
+            {article.imageAlt || article.title} &middot; {`${article.imageType === 'photograph' || !String(article.image || '').toLowerCase().endsWith('.svg') ? 'Photo credit' : 'Editorial illustration credit'}: ${article.imageCredit || 'MarketLens Editorial Illustration (Original SVG)'} (${article.imageLicense || 'Original MarketLens Asset'})`}
+          </figcaption>
+        </figure>
+
+        {article.kind === 'automated' ? (
+          article.editorialStatus === 'enriched' ? (
+            <article class="prose article-editorial-body" aria-label="Full editorial article">
+              <slot />
+            </article>
+          ) : (
+            <section class="detailed-summary" aria-labelledby="detailed-summary-heading">
+              <h2 id="detailed-summary-heading" class="detailed-summary-heading">
+                Detailed Summary
+              </h2>
+              <div class="prose">
+                <slot />
+              </div>
+            </section>
+          )
+        ) : (
+          <div class="prose">
+            <slot />
+          </div>
+        )}
+
+        {article.keyTakeaways && article.keyTakeaways.length > 0 && (
+          <section class="key-takeaways-box" aria-labelledby="key-takeaways-heading">
+            <h2 id="key-takeaways-heading" class="key-takeaways-heading">
+              Summary: Key Takeaways
+            </h2>
+            <ul class="key-takeaways-list">
+              {article.keyTakeaways.map((point) => (
+                <li>{point}</li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {article.supportingSources && article.supportingSources.length > 0 && (
+          <section class="supporting-sources" aria-labelledby="supporting-sources-heading">
+            <h2 id="supporting-sources-heading" class="supporting-sources-heading">
+              Primary &amp; Supporting Public Sources
+            </h2>
+            <ul class="supporting-sources-list">
+              {article.supportingSources.map((src) => (
+                <li>
+                  <a href={src.url} target="_blank" rel="noopener noreferrer nofollow">
+                    {src.title}
+                  </a>
+                  <span class="supporting-sources-meta">
+                    {src.sourceName}
+                    {src.role === 'primary' ? ' · Primary Filing' : ' · Related Official Release'}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        <div class="notice-box">
+          <strong>Source Attribution &amp; Excerpt Notice:</strong>{' '}
+          {article.publishedAutomatically
+            ? article.editorialStatus === 'enriched'
+              ? `This MarketLens editorial report synthesizes confirmed facts from ${article.sourceName} and cited public primary sources—never verbatim third-party commercial articles.`
+              : `MarketLens displays only original headline metadata and a factual summary based on permitted RSS information from ${article.sourceName}—never the complete third-party article.`
+            : `Reported with attribution to ${article.sourceName}.`}{' '}
+          {article.sourceUrl ? (
+            <a href={article.sourceUrl} target="_blank" rel="noopener noreferrer nofollow">
+              Read Original Story on {article.sourceName} &rarr;
+            </a>
+          ) : (
+            <span>Original publisher link unavailable.</span>
+          )}
+        </div>
+
+        {article.sourceUrl && (
+          <p style="margin:1.5rem 0;">
+            <a
+              href={article.sourceUrl}
+              target="_blank"
+              rel="noopener noreferrer nofollow"
+              class="btn-primary"
+              style="display:inline-block;"
+            >
+              Read Full Story at {article.sourceName} &nearr;
+            </a>
+          </p>
+        )}
+
+        <AdSlot slotKey="inArticle" />
+
+        {article.tags.length > 0 && (
+          <div class="tag-list" aria-label="Topics">
+            {article.tags.map((tag) => (
+              <a href={`/search?q=${encodeURIComponent(tag)}`} class="tag-chip">
+                {tag}
+              </a>
+            ))}
+          </div>
+        )}
+
+        <ShareButtons title={article.title} url={fullArticleUrl} />
+
+        <div class="notice-box">
+          <strong>Editorial &amp; Financial Disclaimer:</strong> MarketLens provides financial news aggregation and educational information only. Nothing on this page is personalized investment advice or a buy/sell recommendation. See our <a href="/disclaimer">full disclaimer</a>.
+        </div>
+      </article>
+
+      <aside aria-label="Article sidebar">
+        <AdSlot slotKey="desktopSidebar" />
+
+        <div class="sidebar-panel">
+          <h2>Source Details</h2>
+          <p style="font-size:0.88rem;color:var(--ml-text-muted);margin:0 0 0.75rem;">
+            Original publisher cited: <strong>{article.sourceName}</strong>.
+          </p>
+          {article.sourceUrl ? (
+            <a
+              href={article.sourceUrl}
+              target="_blank"
+              rel="noopener noreferrer nofollow"
+              class="icon-btn"
+              style="width:100%;justify-content:center;"
+            >
+              Visit Original Publisher &nearr;
+            </a>
+          ) : (
+            <span style="font-size:0.84rem;color:var(--ml-text-muted);">
+              Original publisher URL unavailable.
+            </span>
+          )}
+        </div>
+
+        <div class="sidebar-panel">
+          <h2>New to Financial Markets?</h2>
+          <p style="font-size:0.88rem;color:var(--ml-text-muted);margin:0 0 0.75rem;">
+            Explore our jargon-free beginner guides covering market structure, IPOs, and quarterly financial statements.
+          </p>
+          <a href="/learn" class="read-more">Browse MarketLens Learn &rarr;</a>
+        </div>
+      </aside>
+    </div>
+
+    {related.length > 0 && (
+      <section class="section-block" aria-labelledby="related-heading">
+        <div class="section-header">
+          <h2 id="related-heading" class="section-title">Related Stories</h2>
+          <a href={`/category/${article.category}`} class="section-link">
+            More in {category?.shortName || article.category} &rarr;
+          </a>
+        </div>
+        <div class="grid-3">
+          {related.map((item) => (
+            <ArticleCard
+              slug={item.slug}
+              title={item.title}
+              description={item.description}
+              category={item.category}
+              sourceName={item.sourceName}
+              publishedAt={item.publishedAt}
+              image={item.image}
+              imageFallback={item.imageFallback}
+              imageAlt={item.imageAlt}
+              breaking={item.breaking}
+              officialSource={item.officialSource}
+              editorialStatus={item.editorialStatus}
+              isSample={item.isSample}
+            />
+          ))}
+        </div>
+      </section>
+    )}
+  </div>
+</BaseLayout>

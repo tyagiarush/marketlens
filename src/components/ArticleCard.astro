@@ -1,0 +1,91 @@
+---
+import { getCategoryBySlug } from '../utils/categories';
+import { formatDateTimeIST } from '../utils/date';
+
+interface Props {
+  slug: string;
+  title: string;
+  description?: string;
+  category: string;
+  sourceName: string;
+  publishedAt: string;
+  image: string;
+  imageFallback?: string;
+  imageAlt: string;
+  breaking?: boolean;
+  officialSource?: boolean;
+  editorialStatus?: 'enriched' | 'brief';
+  isSample?: boolean;
+  featuredLead?: boolean;
+  eager?: boolean;
+}
+
+const {
+  slug,
+  title,
+  description = '',
+  category,
+  sourceName,
+  publishedAt,
+  image,
+  imageFallback,
+  imageAlt,
+  breaking = false,
+  officialSource = false,
+  editorialStatus,
+  isSample = false,
+  featuredLead = false,
+  eager = false,
+} = Astro.props;
+
+const catInfo = getCategoryBySlug(category);
+const href = `/articles/${slug}`;
+const resolvedFallback = imageFallback || catInfo?.image || '/images/category-business.svg';
+---
+
+<article class={featuredLead ? 'featured-lead' : 'card'}>
+  <a href={href} class="card-media" tabindex="-1" aria-hidden="true">
+    <img
+      src={image || resolvedFallback}
+      data-fallback={resolvedFallback}
+      alt={imageAlt || `MarketLens editorial illustration: ${title}`}
+      width="800"
+      height="450"
+      loading={eager ? 'eager' : 'lazy'}
+      fetchpriority={eager ? 'high' : undefined}
+      decoding="async"
+      onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src=this.dataset.fallback;}"
+    />
+  </a>
+
+  <div class="card-body">
+    <div class="card-meta-top">
+      {breaking && <span class="badge badge-breaking">Breaking</span>}
+      <a href={`/category/${category}`} class="badge badge-category">
+        {catInfo?.shortName || category}
+      </a>
+      {officialSource && <span class="badge badge-category">Official Release</span>}
+      {editorialStatus === 'enriched' && (
+        <span class="badge badge-enriched">In-Depth Report</span>
+      )}
+      {editorialStatus === 'brief' && <span class="badge badge-category">News Brief</span>}
+      {isSample && <span class="badge badge-sample">Sample Template</span>}
+    </div>
+
+    <h3 class="card-title">
+      <a href={href}>{title}</a>
+    </h3>
+
+    {description && <p class="card-desc">{description}</p>}
+
+    <div class="card-footer">
+      <span>
+        Source: <strong>{sourceName}</strong> &middot;{' '}
+        <time datetime={publishedAt}>{formatDateTimeIST(publishedAt)}</time>
+      </span>
+      <a href={href} class="read-more" aria-label={`Read more: ${title}`}>
+        Read More &rarr;
+      </a>
+    </div>
+  </div>
+</article>

@@ -1,0 +1,49 @@
+---
+import { SITE_CONFIG } from '../config/site';
+import { CATEGORIES } from '../utils/categories';
+
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p style="font-size:1.2rem;font-weight:700;margin:0 0 0.4rem;color:#FFFFFF;">
+          Market<span style="color:#60A5FA;">Lens</span>
+        </p>
+        <p style="font-size:0.88rem;color:#CBD5E1;margin:0 0 0.85rem;">
+          {SITE_CONFIG.tagline} Independent, free-to-read Indian and global financial news, IPO tracking, and investor education.
+        </p>
+        <p style="font-size:0.8rem;color:#94A3B8;margin:0;">
+          Disclaimer: MarketLens provides financial news and educational content only and is not a SEBI-registered investment adviser.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="footer-heading">Coverage</h2>
+        <ul class="footer-links">
+          {CATEGORIES.slice(0, 6).map((cat) => (
+            <li><a href={`/category/${cat.slug}`}>{cat.name}</a></li>
+          ))}
+          <li><a href="/learn">Beginner Explainers</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="footer-heading">Publication &amp; Legal</h2>
+        <ul class="footer-links">
+          {SITE_CONFIG.footerTrustLinks.map((link) => (
+            <li><a href={link.href}>{link.label}</a></li>
+          ))}
+          <li><a href="/rss.xml">RSS Feed</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; {currentYear} {SITE_CONFIG.name}. All rights reserved.</span>
+      <span>Built for Indian retail investors &amp; market learners.</span>
+    </div>
+  </div>
+</footer>

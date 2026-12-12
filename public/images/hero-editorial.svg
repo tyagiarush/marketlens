@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1F33"/>
+      <stop offset="55%" stop-color="#102B47"/>
+      <stop offset="100%" stop-color="#081728"/>
+    </linearGradient>
+    <radialGradient id="heroGlow" cx="560" cy="185" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#heroBg)"/>
+  <rect width="800" height="450" fill="url(#heroGlow)"/>
+  <g stroke="#1E3A5F" stroke-width="1" stroke-opacity="0.55">
+    <line x1="0" y1="90" x2="800" y2="90"/>
+    <line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="270" x2="800" y2="270"/>
+    <line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="160" y1="0" x2="160" y2="450"/>
+    <line x1="320" y1="0" x2="320" y2="450"/>
+    <line x1="480" y1="0" x2="480" y2="450"/>
+    <line x1="640" y1="0" x2="640" y2="450"/>
+  </g>
+  <!-- Global Network Globe -->
+  <circle cx="555" cy="195" r="128" fill="#0F2640" fill-opacity="0.7" stroke="#2563EB" stroke-opacity="0.65" stroke-width="2"/>
+  <ellipse cx="555" cy="195" rx="64" ry="128" stroke="#60A5FA" stroke-opacity="0.4" stroke-width="1.5"/>
+  <ellipse cx="555" cy="195" rx="128" ry="48" stroke="#60A5FA" stroke-opacity="0.35" stroke-width="1.5"/>
+  <line x1="427" y1="195" x2="683" y2="195" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="496" cy="158" r="5" fill="#16A34A"/>
+  <circle cx="585" cy="142" r="5" fill="#60A5FA"/>
+  <circle cx="614" cy="215" r="5" fill="#16A34A"/>
+  <circle cx="520" cy="238" r="4.5" fill="#93C5FD"/>
+  <!-- Institutional Architecture & Skyline -->
+  <rect x="82" y="210" width="96" height="162" rx="4" fill="#132F4C" stroke="#2563EB" stroke-opacity="0.55" stroke-width="2"/>
+  <path d="M72 210L130 164L188 210H72Z" fill="#173A5E" stroke="#60A5FA" stroke-width="2"/>
+  <rect x="97" y="226" width="14" height="122" rx="2" fill="#2563EB" fill-opacity="0.75"/>
+  <rect x="123" y="226" width="14" height="122" rx="2" fill="#60A5FA" fill-opacity="0.75"/>
+  <rect x="149" y="226" width="14" height="122" rx="2" fill="#2563EB" fill-opacity="0.75"/>
+  <rect x="206" y="156" width="76" height="216" rx="4" fill="#163554" stroke="#3B82F6" stroke-width="2"/>
+  <rect x="220" y="178" width="18" height="14" rx="2" fill="#60A5FA" fill-opacity="0.55"/>
+  <rect x="248" y="178" width="18" height="14" rx="2" fill="#60A5FA" fill-opacity="0.55"/>
+  <rect x="220" y="206" width="18" height="14" rx="2" fill="#60A5FA" fill-opacity="0.55"/>
+  <rect x="248" y="206" width="18" height="14" rx="2" fill="#16A34A" fill-opacity="0.65"/>
+  <rect x="220" y="234" width="18" height="14" rx="2" fill="#60A5FA" fill-opacity="0.55"/>
+  <rect x="248" y="234" width="18" height="14" rx="2" fill="#60A5FA" fill-opacity="0.55"/>
+  <rect x="302" y="240" width="84" height="132" rx="4" fill="#122B45" stroke="#1E40AF" stroke-width="2"/>
+  <rect x="318" y="260" width="52" height="8" rx="2" fill="#60A5FA" fill-opacity="0.55"/>
+  <rect x="318" y="280" width="52" height="8" rx="2" fill="#60A5FA" fill-opacity="0.4"/>
+  <rect x="318" y="300" width="38" height="8" rx="2" fill="#16A34A" fill-opacity="0.7"/>
+  <!-- Editorial Policy Document Card -->
+  <rect x="440" y="260" width="276" height="112" rx="8" fill="#0D2238" stroke="#2563EB" stroke-width="2"/>
+  <rect x="462" y="284" width="118" height="10" rx="4" fill="#60A5FA"/>
+  <rect x="462" y="306" width="218" height="8" rx="3" fill="#476685"/>
+  <rect x="462" y="324" width="194" height="8" rx="3" fill="#476685"/>
+  <rect x="462" y="342" width="142" height="8" rx="3" fill="#16A34A"/>
+  <rect x="646" y="284" width="46" height="46" rx="8" fill="#15375A" stroke="#60A5FA" stroke-width="1.5"/>
+  <path d="M659 308L667 316L681 298" stroke="#16A34A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="60" y1="372" x2="740" y2="372" stroke="#3B82F6" stroke-opacity="0.5" stroke-width="2"/>
+  <text x="64" y="54" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#93C5FD" letter-spacing="1.6">MARKETLENS EDITORIAL BRIEFING</text>
+</svg>

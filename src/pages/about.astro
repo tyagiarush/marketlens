@@ -1,0 +1,48 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'About Us', url: '/about' },
+];
+---
+
+<BaseLayout
+  title="About Us"
+  description="Learn about MarketLens — our mission to explain Indian and global financial markets clearly, independently, and for free."
+  canonicalPath="/about"
+>
+  <div class="container article-container">
+    <Breadcrumbs items={breadcrumbs} />
+    <article class="prose">
+      <h1>About MarketLens</h1>
+      <p>
+        <strong>MarketLens</strong> (<em>Markets, Explained Clearly.</em>) is an independent, free-to-read Indian financial news and investor education publication.
+      </p>
+
+      <h2>Why We Built MarketLens</h2>
+      <p>
+        Financial news can often feel overwhelming, filled with jargon, loud alerts, or speculative noise. Our goal is to help both first-time learners and experienced Indian retail investors understand what is happening across NSE, BSE, IPOs, corporate earnings, banking, and the global economy—without paywalls, login gates, or hype.
+      </p>
+
+      <h2>What We Cover</h2>
+      <ul>
+        <li>Qualitative Indian market context, regulatory policy updates, and institutional news</li>
+        <li>Global macroeconomic developments and central bank policy that influence Indian businesses</li>
+        <li>Neutral IPO filing breakdowns based on SEBI DRHP/RHP disclosures</li>
+        <li>Company news, quarterly financial results commentary, banking updates, mutual funds, and macro indicators</li>
+        <li>Beginner-friendly explainers in <a href="/learn">MarketLens Learn</a></li>
+      </ul>
+
+      <h2>Editorial Independence &amp; Transparency</h2>
+      <p>
+        Every news report published on MarketLens is checked against verified primary-source records—such as Reserve Bank of India (RBI), SEBI, US Federal Reserve, SEC, European Central Bank, Bank of England, and official government releases—and includes direct attribution links alongside structured Key Takeaways. MarketLens is designed to operate transparently without paywalls, stock tips, or undisclosed promotions.
+      </p>
+
+      <div class="notice-box">
+        <strong>Editorial Scope:</strong> MarketLens is an independent financial-news and investor-education publication based in India and is not a SEBI-registered investment adviser or research analyst.
+      </div>
+    </article>
+  </div>
+</BaseLayout>

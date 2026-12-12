@@ -1,0 +1,43 @@
+{
+  "adsense": {
+    "enabled": false,
+    "showPlaceholders": true,
+    "publisherId": "",
+    "note": "Set enabled to true and add your ca-pub-XXXXXXXXXXXXXXXX publisherId and slot IDs ONLY after Google AdSense approves your domain.",
+    "slots": {
+      "headerBanner": {
+        "id": "",
+        "label": "Header Leaderboard",
+        "format": "horizontal"
+      },
+      "inFeedBetweenSections": {
+        "id": "",
+        "label": "In-Feed Mid Section",
+        "format": "fluid"
+      },
+      "desktopSidebar": {
+        "id": "",
+        "label": "Sidebar Display",
+        "format": "rectangle"
+      },
+      "inArticle": {
+        "id": "",
+        "label": "In-Article",
+        "format": "fluid"
+      },
+      "mobileBanner": {
+        "id": "",
+        "label": "Mobile Banner",
+        "format": "horizontal"
+      }
+    }
+  },
+  "analytics": {
+    "gaMeasurementId": "",
+    "note": "Set your GA4 Measurement ID (G-XXXXXXXXXX) via PUBLIC_GA_MEASUREMENT_ID or here to activate Google Analytics."
+  },
+  "searchConsole": {
+    "verificationToken": "",
+    "note": "Set your Google Search Console verification meta content token via PUBLIC_GSC_VERIFICATION or here."
+  }
+}

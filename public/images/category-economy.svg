@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="ecBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1F33"/>
+      <stop offset="100%" stop-color="#132F4C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#ecBg)"/>
+  <!-- Macroeconomic Equilibrium Scales & Fiscal Dome (No price curves) -->
+  <line x1="400" y1="115" x2="400" y2="345" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+  <rect x="315" y="345" width="170" height="18" rx="5" fill="#2563EB"/>
+  <line x1="230" y1="155" x2="570" y2="155" stroke="#93C5FD" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="400" cy="155" r="10" fill="#16A34A"/>
+  <path d="M230 155L185 245H275L230 155Z" stroke="#60A5FA" stroke-width="2.5" fill="#153454"/>
+  <path d="M570 155L525 245H615L570 155Z" stroke="#60A5FA" stroke-width="2.5" fill="#153454"/>
+  <path d="M175 245C175 268 285 268 285 245H175Z" fill="#2563EB"/>
+  <path d="M515 245C515 268 625 268 625 245H515Z" fill="#16A34A"/>
+  <text x="64" y="54" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#93C5FD" letter-spacing="1.5">MACROECONOMY &amp; FISCAL POLICY</text>
+</svg>

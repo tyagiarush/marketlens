@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="g_banking_81" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#091A2B"/>
+      <stop offset="100%" stop-color="#163554"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_banking_81)"/>
+  <g stroke="#1E3A5F" stroke-width="1" stroke-opacity="0.45">
+    <line x1="0" y1="112" x2="800" y2="112"/>
+    <line x1="0" y1="225" x2="800" y2="225"/>
+    <line x1="0" y1="338" x2="800" y2="338"/>
+    <line x1="200" y1="0" x2="200" y2="450"/>
+    <line x1="400" y1="0" x2="400" y2="450"/>
+    <line x1="600" y1="0" x2="600" y2="450"/>
+  </g>
+  
+  <path d="M176 175L386 98L596 175H176Z" fill="#163554" stroke="#93C5FD" stroke-width="2.5"/>
+  <rect x="201" y="180" width="370" height="162" fill="#091A2B" stroke="#1D4ED8" stroke-width="2"/>
+  <rect x="230" y="196" width="34" height="130" rx="3" fill="#1D4ED8"/>
+  <rect x="302" y="196" width="34" height="130" rx="3" fill="#93C5FD"/>
+  <rect x="374" y="196" width="34" height="130" rx="3" fill="#22C55E" fill-opacity="0.85"/>
+  <rect x="446" y="196" width="34" height="130" rx="3" fill="#93C5FD"/>
+  <rect x="518" y="196" width="34" height="130" rx="3" fill="#1D4ED8"/>
+  <rect x="161" y="344" width="450" height="16" rx="4" fill="#1D4ED8"/>
+  <line x1="80" y1="364" x2="720" y2="364" stroke="#93C5FD" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="64" y="54" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#93C5FD" letter-spacing="1.4">BANKING &amp; CREDIT POLICY · CORPORATE RESULTS · ECONOMY</text>
+</svg>

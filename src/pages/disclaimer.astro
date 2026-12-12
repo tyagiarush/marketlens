@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Financial Disclaimer', url: '/disclaimer' },
+];
+---
+
+<BaseLayout
+  title="Financial Disclaimer"
+  description="Important regulatory and financial risk disclaimer for MarketLens readers."
+  canonicalPath="/disclaimer"
+>
+  <div class="container article-container">
+    <Breadcrumbs items={breadcrumbs} />
+    <article class="prose">
+      <h1>Financial Disclaimer</h1>
+
+      <div class="notice-box is-warning">
+        <strong>Important Notice:</strong> MarketLens is a financial news and educational publication. We are <strong>not</strong> registered with the Securities and Exchange Board of India (SEBI) as an Investment Adviser or Research Analyst.
+      </div>
+
+      <h2>No Personalized Investment Advice</h2>
+      <p>
+        All content on MarketLens—including market summaries, IPO breakdowns, company earnings coverage, mutual fund explainers, and macroeconomic articles—is intended strictly for general informational and educational purposes. Nothing published on MarketLens should be interpreted as a personalized recommendation to buy, sell, or hold any equity, derivative, mutual fund, bond, or virtual digital asset.
+      </p>
+
+      <h2>Investment Risks</h2>
+      <p>
+        Investments in securities markets are subject to market risks. Past performance of any index, company, IPO, or mutual fund does not guarantee future results. Readers should evaluate their own financial objectives, risk tolerance, and tax position, and consult a SEBI-registered investment adviser before making financial decisions.
+      </p>
+
+      <h2>Accuracy &amp; Primary Sources</h2>
+      <p>
+        While we strive for accuracy and cite primary sources (such as NSE, BSE, SEBI, RBI, and official company filings), errors or upstream delays in third-party announcements can occur. MarketLens does not publish live or delayed share prices or index quotes and is never intended for trading execution.
+      </p>
+    </article>
+  </div>
+</BaseLayout>

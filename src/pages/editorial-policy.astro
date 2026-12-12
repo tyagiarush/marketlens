@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Editorial Policy', url: '/editorial-policy' },
+];
+---
+
+<BaseLayout
+  title="Editorial Policy"
+  description="How MarketLens sources, verifies, attributes, and corrects financial news and educational articles."
+  canonicalPath="/editorial-policy"
+>
+  <div class="container article-container">
+    <Breadcrumbs items={breadcrumbs} />
+    <article class="prose">
+      <h1>Editorial Policy</h1>
+      <p>
+        Credibility is the foundation of financial journalism. This Editorial Policy explains how MarketLens selects, writes, attributes, and updates stories.
+      </p>
+
+      <h2>1. Automated Primary Sourcing &amp; Freshness Standards</h2>
+      <p>
+        MarketLens runs scheduled automated collection across official regulatory and central-bank releases (such as RBI, SEBI, PIB, US Federal Reserve, US SEC, ECB, Bank of England, and Federal Register) and uses commercial RSS headlines strictly as discovery leads when a primary official filing can be independently verified. Articles must pass a 300-word meaningful-body quality gate with at least five verified facts and structured Key Takeaways; incomplete items are held in review rather than padded. Current-news listings strictly enforce a rolling 72-hour publication window.
+      </p>
+
+      <h2>2. Primary Source &amp; Visual Attribution</h2>
+      <p>
+        Every news report clearly cites its primary source and links directly to the original announcement or official PDF. Visuals use locally verified open-licensed editorial photographs (with full creator and license attribution) or original MarketLens editorial SVG illustrations. We never republish complete commercial articles, unverified personal tax identifiers, or stock-price tickers.
+      </p>
+
+      <h2>3. Separation of Advertising &amp; Editorial</h2>
+      <p>
+        When Google AdSense is active, advertisements are always clearly labelled as <strong>Advertisement</strong> and visually separated from news content. Advertisers have zero influence over our news selection or commentary. We do not accept undisclosed paid promotions or stock-tip sponsorships.
+      </p>
+
+      <h2>4. Corrections &amp; Updates</h2>
+      <p>
+        If a factual error is identified after publication, we correct the article promptly and update its <code>Updated</code> timestamp so readers can see when the revision occurred.
+      </p>
+    </article>
+  </div>
+</BaseLayout>

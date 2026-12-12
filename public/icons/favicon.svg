@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" role="img" aria-label="MarketLens emblem">
+  <rect width="40" height="40" rx="8" fill="#0B1F33"/>
+  <circle cx="20" cy="20" r="14" stroke="#2563EB" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M10.5 28V13.5L16.5 21.5L22.5 14L29.5 11" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M29.5 28V16" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="29.5" cy="11" r="2.2" fill="#16A34A"/>
+</svg>

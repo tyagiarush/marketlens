@@ -1,0 +1,96 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { getFreshPublishedNews, getFeedFreshnessMeta, paginateItems } from '../utils/content';
+import { formatDateTimeIST } from '../utils/date';
+import { CATEGORIES } from '../utils/categories';
+
+const [allArticles, freshness] = await Promise.all([
+  getFreshPublishedNews(),
+  getFeedFreshnessMeta(),
+]);
+const pageData = paginateItems(allArticles, 1, 18);
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Latest News', url: '/latest' },
+];
+---
+
+<BaseLayout
+  title="Latest Financial & Business News"
+  description="Newest Indian financial news, regulatory announcements, IPO filings, corporate developments, and macroeconomy coverage on MarketLens."
+  canonicalPath="/latest"
+>
+  <div class="container">
+    <Breadcrumbs items={breadcrumbs} />
+
+    <div class="section-header">
+      <div>
+        <h1 class="section-title" style="font-size:1.85rem;">Latest News</h1>
+        <p style="margin:0.35rem 0 0;color:var(--ml-text-muted);">
+          Newest verified reports sorted chronologically in Indian Standard Time (IST).
+          {pageData.totalItems > 0 && (
+            <span> Showing {pageData.items.length} of {pageData.totalItems} stories.</span>
+          )}
+          {freshness.lastSuccessfulRunAt && (
+            <span> Last updated: <time datetime={freshness.lastSuccessfulRunAt}>{formatDateTimeIST(freshness.lastSuccessfulRunAt)}</time>.</span>
+          )}
+        </p>
+      </div>
+      <a href="/search" class="icon-btn">Filter &amp; Search</a>
+    </div>
+
+    <div class="tag-list" style="margin-bottom:1.5rem;">
+      {CATEGORIES.map((cat) => (
+        <a href={`/category/${cat.slug}`} class="tag-chip">{cat.shortName}</a>
+      ))}
+    </div>
+
+    <AdSlot slotKey="headerBanner" />
+
+    {pageData.items.length > 0 ? (
+      <>
+        <div class="grid-3">
+          {pageData.items.map((item, idx) => (
+            <ArticleCard
+              slug={item.slug}
+              title={item.title}
+              description={item.description}
+              category={item.category}
+              sourceName={item.sourceName}
+              publishedAt={item.publishedAt}
+              image={item.image}
+              imageFallback={item.imageFallback}
+              imageAlt={item.imageAlt}
+              breaking={item.breaking}
+              officialSource={item.officialSource}
+              editorialStatus={item.editorialStatus}
+              eager={idx < 3}
+            />
+          ))}
+        </div>
+
+        {pageData.totalPages > 1 && (
+          <nav class="share-bar" aria-label="Latest news pagination" style="justify-content:space-between;">
+            <span style="font-size:0.88rem;color:var(--ml-text-muted);">
+              Page 1 of {pageData.totalPages}
+            </span>
+            <a href="/latest/2" class="icon-btn">Next Page &rarr;</a>
+          </nav>
+        )}
+      </>
+    ) : (
+      <div class="empty-state">
+        <p style="margin:0 0 0.65rem;font-weight:600;color:var(--ml-text);">
+          No qualifying news published within the last 72 hours. Please check back later.
+        </p>
+        <p style="margin:0 0 0.85rem;">
+          MarketLens displays only source-verified stories published within the latest 72-hour window. Meanwhile, explore our <a href="/learn">educational guides</a> or <a href="/stocks">Companies &amp; Disclosures</a>.
+        </p>
+      </div>
+    )}
+  </div>
+</BaseLayout>

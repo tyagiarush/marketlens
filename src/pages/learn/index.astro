@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { getLearnGuides } from '../../utils/content';
+import { formatDateIST } from '../../utils/date';
+import { buildBreadcrumbJsonLd } from '../../utils/seo';
+
+const guides = await getLearnGuides();
+const siteBase = (Astro.site?.toString() || 'https://marketlens.in').replace(/\/$/, '');
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Learn', url: '/learn' },
+];
+---
+
+<BaseLayout
+  title="MarketLens Learn — Stock Market Explainers for Beginners"
+  description="Clear, jargon-free guides explaining NSE, BSE, NIFTY 50, SENSEX, IPOs, ASBA, P/E ratios, and financial statements for Indian investors."
+  canonicalPath="/learn"
+  jsonLd={buildBreadcrumbJsonLd(breadcrumbs, siteBase)}
+>
+  <div class="container">
+    <Breadcrumbs items={breadcrumbs} />
+
+    <header style="margin-bottom:1.75rem;">
+      <h1 class="section-title" style="font-size:1.9rem;">MarketLens Learn</h1>
+      <p style="margin:0.45rem 0 0;color:var(--ml-text-muted);max-width:72ch;">
+        Free, beginner-friendly guides built to help Indian investors understand how stock markets, indices, IPOs, and company financials work.
+      </p>
+    </header>
+
+    <div class="grid-2">
+      {guides.map((guide) => (
+        <article class="card">
+          <a href={`/learn/${guide.id}`} class="card-media" tabindex="-1" aria-hidden="true">
+            <img
+              src={guide.data.image}
+              data-fallback="/images/category-learn.svg"
+              alt={guide.data.imageAlt}
+              width="800"
+              height="450"
+              loading="lazy"
+              decoding="async"
+              onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src=this.dataset.fallback;}"
+            />
+          </a>
+          <div class="card-body">
+            <div class="card-meta-top">
+              <span class="badge badge-category">{guide.data.level}</span>
+              <span style="font-size:0.78rem;color:var(--ml-text-muted);">{guide.data.topic}</span>
+            </div>
+            <h2 class="card-title">
+              <a href={`/learn/${guide.id}`}>{guide.data.title}</a>
+            </h2>
+            <p class="card-desc">{guide.data.description}</p>
+            <div class="card-footer">
+              <span>{formatDateIST(guide.data.publishedAt)}</span>
+              <a href={`/learn/${guide.id}`} class="read-more">Read Guide &rarr;</a>
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</BaseLayout>

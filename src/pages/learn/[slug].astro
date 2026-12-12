@@ -1,0 +1,130 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import ShareButtons from '../../components/ShareButtons.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import { getLearnGuides } from '../../utils/content';
+import { formatDateIST, estimateReadingTime } from '../../utils/date';
+import { buildArticleJsonLd, buildBreadcrumbJsonLd } from '../../utils/seo';
+
+export async function getStaticPaths() {
+  const guides = await getLearnGuides();
+  return guides.map((guide) => ({
+    params: { slug: guide.id },
+    props: { guide, allGuides: guides },
+  }));
+}
+
+const { guide, allGuides } = Astro.props;
+const { Content } = await render(guide);
+const { data } = guide;
+const urlPath = `/learn/${guide.id}`;
+const siteBase = (Astro.site?.toString() || 'https://marketlens.in').replace(/\/$/, '');
+const fullUrl = new URL(urlPath, siteBase).toString();
+const readMins = estimateReadingTime(guide.body || '');
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Learn', url: '/learn' },
+  { name: data.title, url: urlPath },
+];
+
+const schemas = [
+  buildBreadcrumbJsonLd(breadcrumbs, siteBase),
+  buildArticleJsonLd({
+    type: 'Article',
+    headline: data.title,
+    description: data.description,
+    url: urlPath,
+    image: data.image,
+    datePublished: data.publishedAt,
+    dateModified: data.updatedAt || data.publishedAt,
+    authorName: data.author,
+    section: data.topic,
+    siteUrl: siteBase,
+  }),
+];
+
+const otherGuides = allGuides.filter((g) => g.id !== guide.id).slice(0, 3);
+---
+
+<BaseLayout
+  title={data.title}
+  description={data.description}
+  canonicalPath={urlPath}
+  ogImage={data.image}
+  ogType="article"
+  jsonLd={schemas}
+>
+  <div class="container">
+    <Breadcrumbs items={breadcrumbs} />
+
+    <div class="grid-sidebar">
+      <article class="article-container">
+        <header class="article-header">
+          <div class="card-meta-top">
+            <span class="badge badge-category">{data.level}</span>
+            <span style="font-size:0.82rem;color:var(--ml-text-muted);">{data.topic}</span>
+          </div>
+          <h1>{data.title}</h1>
+          <p class="article-summary">{data.description}</p>
+          <div class="article-byline">
+            <span>By <strong>{data.author}</strong></span>
+            <span>Updated: <time datetime={data.publishedAt}>{formatDateIST(data.publishedAt)}</time></span>
+            <span>{readMins} min read</span>
+          </div>
+        </header>
+
+        <figure class="article-figure">
+          <img
+            src={data.image}
+            data-fallback="/images/category-learn.svg"
+            alt={data.imageAlt}
+            width="800"
+            height="450"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+            onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src=this.dataset.fallback;}"
+          />
+        </figure>
+
+        <div class="prose">
+          <Content />
+        </div>
+
+        <AdSlot slotKey="inArticle" />
+
+        {data.tags.length > 0 && (
+          <div class="tag-list">
+            {data.tags.map((tag) => (
+              <a href={`/search?q=${encodeURIComponent(tag)}`} class="tag-chip">{tag}</a>
+            ))}
+          </div>
+        )}
+
+        <ShareButtons title={data.title} url={fullUrl} />
+
+        <div class="notice-box">
+          <strong>Educational Disclaimer:</strong> This explainer is for financial education only and does not constitute personalized investment advice.
+        </div>
+      </article>
+
+      <aside aria-label="More learning guides">
+        <div class="sidebar-panel">
+          <h2>More Explainers</h2>
+          <ul class="category-story-list">
+            {otherGuides.map((g) => (
+              <li class="category-story-item">
+                <a href={`/learn/${g.id}`}>{g.data.title}</a>
+                <div class="category-story-meta">{g.data.level} &middot; {g.data.topic}</div>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <AdSlot slotKey="desktopSidebar" />
+      </aside>
+    </div>
+  </div>
+</BaseLayout>

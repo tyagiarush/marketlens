@@ -1,0 +1,3928 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-12-10T16:24:02.437Z",
+  "totalImages": 75,
+  "images": [
+    {
+      "id": "img-rbi-mumbai",
+      "filename": "/images/photos/rbi-mumbai.webp",
+      "fallbackFilename": "/images/topic-rbi.svg",
+      "category": "banking",
+      "siteCategories": [
+        "banking-and-finance",
+        "economy",
+        "indian-stock-market"
+      ],
+      "keywords": [
+        "rbi",
+        "reserve bank of india",
+        "central bank",
+        "monetary policy",
+        "repo",
+        "liquidity",
+        "ltb",
+        "banking",
+        "credit"
+      ],
+      "description": "Reserve Bank of India headquarters building in Mumbai",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Anurag Vijay 03 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_Of_India_-_RBI_Mumbai.jpg",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T19:17:23.633Z",
+      "usageCount": 9,
+      "usedInArticles": [
+        {
+          "articleId": "fa7a4592600d",
+          "slug": "2026-11-27-msmes-as-catalysts-for-building-a-resilient-and-inclusive-ec-fa7a45",
+          "batchId": "batch-2026-12-08T191723-d89161",
+          "assignedAt": "2026-12-08T19:17:23.633Z"
+        },
+        {
+          "articleId": "40704bc22d3c",
+          "slug": "2026-12-08-rbi-issues-draft-amendment-directions-for-disclosure-of-inte-40704b",
+          "batchId": "batch-2026-12-08T181421-27e447",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "1582e9fd32be",
+          "slug": "2026-12-08-foreign-exchange-management-debt-instruments-fifth-amendment-1582e9",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "69563037013b",
+          "slug": "2026-12-02-india-s-debt-markets-shaping-the-next-chapter-address-by-shr-695630",
+          "batchId": "batch-2026-12-08T181421-27e447",
+          "assignedAt": "2026-12-08T18:14:21.736Z"
+        },
+        {
+          "articleId": "80ccec58a54c",
+          "slug": "2026-12-08-federal-scholarship-tax-credit-hearing-80ccec",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "14239d817f03",
+          "slug": "2026-12-07-money-market-operations-as-on-december-04-2026-14239d",
+          "batchId": "batch-2026-12-07T091238-3a6a4c",
+          "assignedAt": "2026-12-07T09:12:38.971Z"
+        },
+        {
+          "articleId": "293e91018f2f",
+          "slug": "2026-12-07-23-hour-us-stock-trading-begins-opportunities-and-risks-for-293e91",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "5565f932e457",
+          "slug": "2026-12-02-exemption-order-in-the-matter-of-centum-electronics-limited-5565f9",
+          "batchId": "2026-12-06T20:09",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "e028dbe40547",
+          "slug": "2026-12-05-coal-india-and-infosys-among-5-stocks-with-highest-dividend-e028db",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "India",
+      "exclusiveInstitution": "rbi",
+      "strictKeywordMatch": false,
+      "imageType": "photograph",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-fed-eccles",
+      "filename": "/images/photos/fed-eccles.webp",
+      "fallbackFilename": "/images/topic-rbi.svg",
+      "category": "economy",
+      "siteCategories": [
+        "global-stock-market",
+        "banking-and-finance",
+        "economy"
+      ],
+      "keywords": [
+        "federal reserve",
+        "fed",
+        "fomc",
+        "central bank",
+        "interest rate",
+        "inflation",
+        "us dollar",
+        "monetary policy",
+        "wall street"
+      ],
+      "description": "Marriner S. Eccles Federal Reserve Board Building in Washington, D.C.",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "Public domain",
+      "attribution": "Federalreserve (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 6,
+      "usedInArticles": [
+        {
+          "articleId": "84294d07e48c",
+          "slug": "2026-12-04-federal-reserve-board-announces-approval-of-application-by-f-84294d",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "d2aafeba62ff",
+          "slug": "2026-12-08-statement-by-the-monetary-policy-board-monetary-policy-decis-d2aafe",
+          "batchId": "batch-2026-12-08T184738-bdd39b",
+          "assignedAt": "2026-12-08T18:47:38.319Z"
+        },
+        {
+          "articleId": "568e07b7130c",
+          "slug": "2026-12-03-opening-remarks-at-the-investor-advisory-committee-meeting-568e07",
+          "batchId": "batch-2026-12-08T181421-27e447",
+          "assignedAt": "2026-12-08T18:14:21.736Z"
+        },
+        {
+          "articleId": "9e9e053f72a8",
+          "slug": "2026-12-08-self-regulatory-organizations-the-nasdaq-stock-market-llc-no-9e9e05",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "f053505a6a7e",
+          "slug": "2026-12-07-global-markets-5-key-triggers-investors-will-track-this-week-f05350",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "2a7655e4368f",
+          "slug": "2026-12-06-us-markets-week-ahead-federal-reserve-rate-decision-november-2a7655",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "Global",
+      "exclusiveInstitution": "fed",
+      "strictKeywordMatch": false,
+      "imageType": "photograph",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-bse-mumbai",
+      "filename": "/images/photos/bse-mumbai.webp",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "ipo",
+      "siteCategories": [
+        "indian-stock-market",
+        "ipo-news",
+        "company-results"
+      ],
+      "keywords": [
+        "bse",
+        "nse",
+        "sebi",
+        "ipo",
+        "drhp",
+        "listing",
+        "exchange",
+        "dalal street",
+        "equity",
+        "fii",
+        "indian market"
+      ],
+      "description": "Bombay Stock Exchange (Phiroze Jeejeebhoy Towers) in Dalal Street, Mumbai",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "CC BY 2.0",
+      "attribution": "Niyantha Shekhar (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-10T16:24:02.415Z",
+      "usageCount": 7,
+      "usedInArticles": [
+        {
+          "articleId": "5ecf740f6771",
+          "slug": "2026-12-02-review-of-framework-related-to-exit-offer-in-case-of-change-5ecf74",
+          "batchId": "batch-2026-12-08T191223-790038",
+          "assignedAt": "2026-12-10T16:24:02.415Z"
+        },
+        {
+          "articleId": "ac464892624c",
+          "slug": "2026-12-02-exemption-order-in-the-matter-of-kirloskar-industries-limite-ac4648",
+          "batchId": "batch-2026-12-08T191723-d89161",
+          "assignedAt": "2026-12-08T19:17:23.633Z"
+        },
+        {
+          "articleId": "51fa3063475e",
+          "slug": "2026-12-03-appeal-no-7171-of-2026-filed-by-varun-chikhale-51fa30",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "1f0f1e52ec53",
+          "slug": "2026-11-25-sec-investor-advisory-committee-to-host-dec-3-virtual-meetin-1f0f1e",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "b986d5a26300",
+          "slug": "2026-12-07-oyo-parent-seeks-2-5-billion-valuation-in-ipo-steep-cut-from-b986d5",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "6212ad9c4827",
+          "slug": "2026-12-02-settlement-order-in-the-matter-of-irregularities-in-the-ipo-6212ad",
+          "batchId": "2026-12-06T20:09",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "83d299f724b2",
+          "slug": "2026-12-06-stock-market-outlook-us-fed-meeting-to-fii-flows-5-factors-t-83d299",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "India",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "photograph",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-wall-street-nyse",
+      "filename": "/images/photos/wall-street-nyse.webp",
+      "fallbackFilename": "/images/category-global-markets.svg",
+      "category": "economy",
+      "siteCategories": [
+        "global-stock-market",
+        "business-news",
+        "technology-stocks"
+      ],
+      "keywords": [
+        "wall street",
+        "nyse",
+        "nasdaq",
+        "us market",
+        "global market",
+        "23-hour trading",
+        "asian equities",
+        "global investors",
+        "investor",
+        "fund"
+      ],
+      "description": "Wall Street financial district architecture in New York City",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Dietmar Rabich (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Wall_Street_--_2012_--_6614.jpg",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 6,
+      "usedInArticles": [
+        {
+          "articleId": "532379640a8d",
+          "slug": "2026-12-01-appeal-no-7170-of-2026-filed-by-ashok-kumar-jain-532379",
+          "batchId": "batch-2026-12-08T191223-790038",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "519fa86f4f99",
+          "slug": "2026-12-04-publication-of-a-cuba-related-determination-519fa8",
+          "batchId": "batch-2026-12-08T184738-bdd39b",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "dee895c6edee",
+          "slug": "2026-12-08-self-regulatory-organizations-the-nasdaq-stock-market-llc-no-dee895",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "dee895c6edee",
+          "slug": "2026-12-08-self-regulatory-organizations-the-nasdaq-stock-market-llc-no-dee895",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "573554601f28",
+          "slug": "2026-12-07-us-stocks-begin-23-hour-trading-in-new-era-for-wall-street-573554",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "a8737046e45f",
+          "slug": "2026-12-06-wall-street-s-23-hour-trading-shift-opportunity-or-a-risky-b-a87370",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "Global",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "photograph",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-banking-institution",
+      "filename": "/images/photos/banking-institution.webp",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "siteCategories": [
+        "banking-and-finance",
+        "business-news"
+      ],
+      "keywords": [
+        "bank",
+        "banks",
+        "banking",
+        "nbfc",
+        "sbi",
+        "hdfc",
+        "icici",
+        "axis",
+        "credit",
+        "loan",
+        "deposit",
+        "bond",
+        "financial"
+      ],
+      "description": "Classical carved columns inside a major banking hall",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "Public domain",
+      "attribution": "Anne and David (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HSBC_Bank_Interior_Carved_Columns.jpg",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 8,
+      "usedInArticles": [
+        {
+          "articleId": "599213272dae",
+          "slug": "2026-12-04-proposal-of-special-measure-regarding-united-bank-limited-ua-599213",
+          "batchId": "batch-2026-12-08T184738-bdd39b",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "04ba0d08ca8f",
+          "slug": "2026-12-07-reserve-bank-of-india-imposes-monetary-penalty-on-himachal-p-04ba0d",
+          "batchId": "batch-2026-12-08T181421-27e447",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "80ccec58a54c",
+          "slug": "2026-12-08-federal-scholarship-tax-credit-hearing-80ccec",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "ee64a2d5e52b",
+          "slug": "2026-12-03-update-to-notice-of-financial-institutions-for-which-the-fed-ee64a2",
+          "batchId": "batch-2026-12-08T184738-bdd39b",
+          "assignedAt": "2026-12-08T18:47:38.319Z"
+        },
+        {
+          "articleId": "92ff0d8a2d3f",
+          "slug": "2026-11-26-payments-systems-memorandum-of-understanding-92ff0d",
+          "batchId": "batch-2026-12-08T181421-27e447",
+          "assignedAt": "2026-12-08T18:14:21.736Z"
+        },
+        {
+          "articleId": "92a448b3b213",
+          "slug": "2026-11-26-financial-policy-committee-record-november-2026-92a448",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "f3caf8e41ec9",
+          "slug": "2026-12-07-india-bonds-seen-rising-as-treasury-yields-dip-on-weak-us-da-f3caf8",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "fcc8fd71e1f0",
+          "slug": "2026-12-05-gold-price-fall-banks-seek-sudden-margin-payments-from-gold-fcc8fd",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "Neutral",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "photograph",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-north-block-delhi",
+      "filename": "/images/photos/north-block-delhi.webp",
+      "fallbackFilename": "/images/category-economy.svg",
+      "category": "economy",
+      "siteCategories": [
+        "economy",
+        "indian-stock-market"
+      ],
+      "keywords": [
+        "economy",
+        "gdp",
+        "inflation",
+        "cpi",
+        "gst",
+        "fiscal",
+        "budget",
+        "government",
+        "treasury",
+        "ministry of finance",
+        "rupee"
+      ],
+      "description": "North Block Secretariat and Ministry of Finance complex in New Delhi",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Ronakshah1990 (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_Block,_Secretariat_Building,_New_Delhi_-_1.jpg",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 7,
+      "usedInArticles": [
+        {
+          "articleId": "20f3b399d8cc",
+          "slug": "2026-12-03-settlement-order-in-the-matter-of-trafiksol-its-technologies-20f3b3",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "519fa86f4f99",
+          "slug": "2026-12-04-publication-of-a-cuba-related-determination-519fa8",
+          "batchId": "batch-2026-12-08T184738-bdd39b",
+          "assignedAt": "2026-12-08T18:47:38.319Z"
+        },
+        {
+          "articleId": "c564467c0fc6",
+          "slug": "2026-12-08-axonic-alternative-income-fund-et-al-c56446",
+          "batchId": "batch-2026-12-08T182056-3f6a9a",
+          "assignedAt": "2026-12-08T18:20:56.508Z"
+        },
+        {
+          "articleId": "c7c5cd7fb140",
+          "slug": "2026-12-08-self-regulatory-organizations-miax-sapphire-llc-notice-of-fi-c7c5cd",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "8221f3d7dac9",
+          "slug": "2026-12-07-gold-retreats-from-over-two-week-high-fed-decision-in-focus-8221f3",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "61903d537151",
+          "slug": "2026-12-01-notice-of-attachment-of-demt-account-dated-december-02-2026-61903d",
+          "batchId": "2026-12-06T20:09",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "8ab5c5aa663d",
+          "slug": "2026-12-06-how-fed-rate-hike-will-affect-indian-stock-market-impact-on-8ab5c5",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "India",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "photograph",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-business-bkc",
+      "filename": "/images/photos/business-bkc.webp",
+      "fallbackFilename": "/images/category-business.svg",
+      "category": "business",
+      "siteCategories": [
+        "business-news",
+        "indian-stock-market",
+        "mergers"
+      ],
+      "keywords": [
+        "corporate",
+        "company",
+        "business",
+        "mumbai",
+        "bkc",
+        "real estate",
+        "housing",
+        "expansion",
+        "office"
+      ],
+      "description": "Corporate towers in the Bandra Kurla Complex business district, Mumbai",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Rakesh from Bangalore (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bandra_Kurla_Complex_2006.jpg",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-10T16:24:02.437Z",
+      "usageCount": 8,
+      "usedInArticles": [
+        {
+          "articleId": "76394bd45a86",
+          "slug": "2026-12-02-exemption-order-in-the-matter-of-kirloskar-pneumatic-company-76394b",
+          "batchId": "batch-2026-12-08T191723-d89161",
+          "assignedAt": "2026-12-10T16:24:02.437Z"
+        },
+        {
+          "articleId": "d840a3aef6a8",
+          "slug": "2026-12-02-review-of-threshold-for-unitholder-approval-for-conversion-o-d840a3",
+          "batchId": "batch-2026-12-08T191223-790038",
+          "assignedAt": "2026-12-10T16:24:02.415Z"
+        },
+        {
+          "articleId": "845e461b67b2",
+          "slug": "2026-12-03-appeal-no-7173-of-2026-filed-by-amit-jain-845e46",
+          "batchId": "batch-2026-12-08T184738-bdd39b",
+          "assignedAt": "2026-12-10T16:24:02.408Z"
+        },
+        {
+          "articleId": "4f107b4ea453",
+          "slug": "2026-12-03-appeal-no-7174-of-2026-filed-by-jyoti-purbey-4f107b",
+          "batchId": "batch-2026-12-08T181421-27e447",
+          "assignedAt": "2026-12-10T16:24:02.392Z"
+        },
+        {
+          "articleId": "2e087c9c2f54",
+          "slug": "2026-12-03-appeal-no-7175-of-2026-filed-by-narendran-k-2e087c",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "cf8185934477",
+          "slug": "2026-12-04-sec-charges-freedom-holding-corp-and-ceo-timur-turlov-with-f-cf8185",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "008035a2aff4",
+          "slug": "2026-12-02-additional-measures-to-strengthen-business-continuity-plan-b-008035",
+          "batchId": "2026-12-06T20:09",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "dd8371ad7b3a",
+          "slug": "2026-12-06-uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-w-dd8371",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "India",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "photograph",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-tech-semiconductor",
+      "filename": "/images/photos/tech-semiconductor.webp",
+      "fallbackFilename": "/images/category-tech.svg",
+      "category": "infrastructure",
+      "siteCategories": [
+        "technology-stocks",
+        "global-stock-market"
+      ],
+      "keywords": [
+        "chip",
+        "semiconductor",
+        "silicon",
+        "nvidia",
+        "broadcom",
+        "foundry",
+        "hardware",
+        "microchip"
+      ],
+      "description": "Silicon wafer microchip closeup representing semiconductor technology",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "Public domain",
+      "attribution": "NASA/JPL-Caltech/Lockheed Martin (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PIA20164insightnamechip.jpg",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T17:57:51.830Z",
+      "usageCount": 3,
+      "usedInArticles": [
+        {
+          "articleId": "76f2afa667f2",
+          "slug": "2026-12-02-remarks-at-the-2026-fia-asia-derivatives-conference-76f2af",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "b7886738ab7a",
+          "slug": "2026-12-07-ringgit-seen-extending-slide-as-chip-curbs-fed-worries-mount-b78867",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "fbe8d543bd24",
+          "slug": "2026-12-06-china-s-top-fund-managers-pivot-beyond-ai-after-painful-reve-fbe8d5",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "Neutral",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": true,
+      "imageType": "photograph",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-tech-datacenter",
+      "filename": "/images/photos/tech-datacenter.webp",
+      "fallbackFilename": "/images/category-tech.svg",
+      "category": "infrastructure",
+      "siteCategories": [
+        "technology-stocks",
+        "business-news"
+      ],
+      "keywords": [
+        "ai",
+        "artificial intelligence",
+        "data center",
+        "cloud",
+        "software",
+        "cyberattack",
+        "it sector",
+        "digital",
+        "saas"
+      ],
+      "description": "Enterprise data center server racks representing cloud and technology infrastructure",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "CC BY-SA 3.0",
+      "attribution": "BalticServers.com (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 5,
+      "usedInArticles": [
+        {
+          "articleId": "d45a4ce84f47",
+          "slug": "2026-12-02-ecb-publishes-new-digital-euro-progress-report-d45a4c",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "d45a4ce84f47",
+          "slug": "2026-12-02-ecb-publishes-new-digital-euro-progress-report-d45a4c",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "fcd89d5db18e",
+          "slug": "2026-12-07-cyberattack-disrupts-bain-backed-software-firm-whi-s-ipo-pla-fcd89d",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "532379640a8d",
+          "slug": "2026-12-01-appeal-no-7170-of-2026-filed-by-ashok-kumar-jain-532379",
+          "batchId": "2026-12-06T20:09",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "dd99fc4ff413",
+          "slug": "2026-12-06-bitcoin-prices-plunge-below-42-000-for-first-time-in-3-yrs-o-dd99fc",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "Neutral",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": true,
+      "imageType": "photograph",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-energy-solar",
+      "filename": "/images/photos/energy-solar.webp",
+      "fallbackFilename": "/images/topic-energy.svg",
+      "category": "infrastructure",
+      "siteCategories": [
+        "business-news",
+        "economy",
+        "indian-stock-market"
+      ],
+      "keywords": [
+        "solar",
+        "renewable",
+        "energy",
+        "oil",
+        "crude",
+        "natural gas",
+        "power",
+        "ireda",
+        "electricity",
+        "opec",
+        "battery"
+      ],
+      "description": "Utility-scale solar photovoltaic power plant infrastructure",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "CC0",
+      "attribution": "B.Grimm Group (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B.Grimm_Yanhee_Solar_Power_Plant.jpg",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T17:57:51.830Z",
+      "usageCount": 4,
+      "usedInArticles": [
+        {
+          "articleId": "fa969a55a8df",
+          "slug": "2026-11-30-christine-lagarde-hearing-of-the-committee-on-economic-and-m-fa969a",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "a26439767889",
+          "slug": "2026-12-07-oil-slips-for-third-session-on-concerns-about-rising-supplie-a26439",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "b0c1fd5da867",
+          "slug": "2026-12-02-exemption-order-in-the-matter-of-kirloskar-oil-engines-limit-b0c1fd",
+          "batchId": "2026-12-06T20:09",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "51f5d7d6aec1",
+          "slug": "2026-12-05-jensen-huang-grilled-by-us-senators-confessions-chip-smuggli-51f5d7",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "Neutral",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": true,
+      "imageType": "photograph",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-trade-shipping",
+      "filename": "/images/photos/trade-shipping.webp",
+      "fallbackFilename": "/images/category-global-markets.svg",
+      "category": "economy",
+      "siteCategories": [
+        "economy",
+        "global-stock-market",
+        "business-news"
+      ],
+      "keywords": [
+        "trade",
+        "export",
+        "import",
+        "tariff",
+        "fta",
+        "shipping",
+        "cargo",
+        "freight",
+        "supply chain",
+        "customs",
+        "port"
+      ],
+      "description": "International container ship docked under port cranes representing global trade",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Bertrand SOUBEYRAND (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porte-conteneurs_Maersk_Congo_Tanger_med.jpg",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 6,
+      "usedInArticles": [
+        {
+          "articleId": "417992022ab5",
+          "slug": "2026-12-07-establishment-of-the-conneaut-creek-viticultural-area-417992",
+          "batchId": "batch-2026-12-08T184738-bdd39b",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "bb4f309cb8f1",
+          "slug": "2026-12-07-renaming-of-the-mendocino-ridge-viticultural-area-bb4f30",
+          "batchId": "batch-2026-12-08T184738-bdd39b",
+          "assignedAt": "2026-12-08T18:47:38.319Z"
+        },
+        {
+          "articleId": "43d0093b88bf",
+          "slug": "2026-12-08-self-regulatory-organizations-new-york-stock-exchange-llc-no-43d009",
+          "batchId": "batch-2026-12-08T182056-3f6a9a",
+          "assignedAt": "2026-12-08T18:20:56.508Z"
+        },
+        {
+          "articleId": "401fc8c3b79a",
+          "slug": "2026-12-08-self-regulatory-organizations-nyse-american-llc-notice-of-fi-401fc8",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "05bcb38848c1",
+          "slug": "2026-12-07-dollar-stands-tall-as-traders-turn-to-the-fed-05bcb3",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "f2788787244f",
+          "slug": "2026-12-06-emerging-market-investors-are-getting-less-afraid-of-the-dol-f27887",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "Neutral",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": true,
+      "imageType": "photograph",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-manufacturing-plant",
+      "filename": "/images/photos/manufacturing-plant.webp",
+      "fallbackFilename": "/images/topic-manufacturing.svg",
+      "category": "infrastructure",
+      "siteCategories": [
+        "business-news",
+        "indian-stock-market",
+        "company-results"
+      ],
+      "keywords": [
+        "manufacturing",
+        "factory",
+        "industrial",
+        "airline",
+        "aviation",
+        "cement",
+        "steel",
+        "auto",
+        "appliance",
+        "homebuilder",
+        "construction"
+      ],
+      "description": "Industrial manufacturing facility and production complex",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "CC BY-SA 3.0",
+      "attribution": "i_am_jim (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Myers-Spalti_Manufacturing_Plant_--_Houston,_Texas.jpg",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T17:57:51.830Z",
+      "usageCount": 4,
+      "usedInArticles": [
+        {
+          "articleId": "cd836b9c4874",
+          "slug": "2026-12-07-sebi-and-whatsapp-strengthen-collaboration-on-investment-sca-cd836b",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "9e2347b0f1f1",
+          "slug": "2026-12-07-weak-pricing-power-remains-cement-sector-s-achilles-heel-9e2347",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "4968a6954059",
+          "slug": "2026-12-01-advisory-regarding-investment-in-unregulated-products-includ-4968a6",
+          "batchId": "2026-12-06T20:09",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "e63473918974",
+          "slug": "2026-12-05-saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027-e63473",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "Neutral",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": true,
+      "imageType": "photograph",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-sebi-regulation",
+      "filename": "/images/topic-sebi.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "siteCategories": [
+        "indian-stock-market",
+        "ipo-news"
+      ],
+      "keywords": [
+        "sebi",
+        "circular",
+        "regulation",
+        "enforcement",
+        "recovery",
+        "disclosure",
+        "cas",
+        "compliance",
+        "governance"
+      ],
+      "description": "Original MarketLens illustration for SEBI and capital-market regulation",
+      "source": "MarketLens Original",
+      "generationMethod": "local_svg_asset",
+      "license": "Original MarketLens Asset",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T19:17:23.633Z",
+      "usageCount": 11,
+      "usedInArticles": [
+        {
+          "articleId": "76394bd45a86",
+          "slug": "2026-12-02-exemption-order-in-the-matter-of-kirloskar-pneumatic-company-76394b",
+          "batchId": "batch-2026-12-08T191723-d89161",
+          "assignedAt": "2026-12-08T19:17:23.633Z"
+        },
+        {
+          "articleId": "845e461b67b2",
+          "slug": "2026-12-03-appeal-no-7173-of-2026-filed-by-amit-jain-845e46",
+          "batchId": "batch-2026-12-08T184738-bdd39b",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "4f107b4ea453",
+          "slug": "2026-12-03-appeal-no-7174-of-2026-filed-by-jyoti-purbey-4f107b",
+          "batchId": "batch-2026-12-08T181421-27e447",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "395a40ca8e77",
+          "slug": "2026-12-06-ex-parte-interim-order-cum-show-cause-notice-in-the-matter-o-395a40",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "845e461b67b2",
+          "slug": "2026-12-03-appeal-no-7173-of-2026-filed-by-amit-jain-845e46",
+          "batchId": "batch-2026-12-08T184738-bdd39b",
+          "assignedAt": "2026-12-08T18:47:38.319Z"
+        },
+        {
+          "articleId": "617d5c478e9d",
+          "slug": "2026-11-30-settlement-order-in-the-matter-of-augusta-investments-i-pte-617d5c",
+          "batchId": "batch-2026-12-08T182056-3f6a9a",
+          "assignedAt": "2026-12-08T18:20:56.508Z"
+        },
+        {
+          "articleId": "4f107b4ea453",
+          "slug": "2026-12-03-appeal-no-7174-of-2026-filed-by-jyoti-purbey-4f107b",
+          "batchId": "batch-2026-12-08T181421-27e447",
+          "assignedAt": "2026-12-08T18:14:21.736Z"
+        },
+        {
+          "articleId": "49318a1171dc",
+          "slug": "2026-12-08-sec-charges-26-individuals-and-8-foreign-and-u-s-based-entit-49318a",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "0e2e4e96b402",
+          "slug": "2026-12-07-stock-market-losses-how-tv-channels-whatsapp-and-telegram-ti-0e2e4e",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "0b22cd27830d",
+          "slug": "2026-12-03-notice-of-demand-issued-under-rc-no-9330-of-2026-drawn-again-0b22cd",
+          "batchId": "2026-12-06T20:09",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "India",
+      "exclusiveInstitution": "sebi",
+      "strictKeywordMatch": false,
+      "imageType": "illustration",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-ipo-filings",
+      "filename": "/images/category-ipo.svg",
+      "fallbackFilename": "/images/category-ipo.svg",
+      "category": "ipo",
+      "siteCategories": [
+        "ipo-news",
+        "indian-stock-market"
+      ],
+      "keywords": [
+        "ipo",
+        "drhp",
+        "listing",
+        "public issue",
+        "allotment",
+        "sme"
+      ],
+      "description": "Original MarketLens illustration representing IPO filings and public listings",
+      "source": "MarketLens Original",
+      "generationMethod": "local_svg_asset",
+      "license": "Original MarketLens Asset",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 6,
+      "usedInArticles": [
+        {
+          "articleId": "6212ad9c4827",
+          "slug": "2026-12-02-settlement-order-in-the-matter-of-irregularities-in-the-ipo-6212ad",
+          "batchId": "batch-2026-12-08T191223-790038",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "7d09cdd09b0a",
+          "slug": "2026-12-04-sec-charges-nasdaq-for-failure-to-comply-with-listing-rule-i-7d09cd",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "7d09cdd09b0a",
+          "slug": "2026-12-04-sec-charges-nasdaq-for-failure-to-comply-with-listing-rule-i-7d09cd",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "b35d77174f7e",
+          "slug": "2026-12-07-indian-appliance-maker-atomberg-to-launch-ipo-on-december-11-b35d77",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "9a31375fb9c0",
+          "slug": "2026-11-30-sebi-order-for-compliance-general-remittance-order-dated-01-9a3137",
+          "batchId": "2026-12-06T20:09",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "63970eb0ffbf",
+          "slug": "2026-12-05-sebi-shares-details-of-revised-market-framework-cas-f-o-trad-63970e",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "Neutral",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "illustration",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-company-results",
+      "filename": "/images/category-results.svg",
+      "fallbackFilename": "/images/category-results.svg",
+      "category": "earnings",
+      "siteCategories": [
+        "company-results",
+        "business-news"
+      ],
+      "keywords": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "results",
+        "earnings",
+        "net profit",
+        "net loss",
+        "revenue",
+        "fundraise",
+        "dividend"
+      ],
+      "description": "Original MarketLens illustration representing quarterly corporate financial filings",
+      "source": "MarketLens Original",
+      "generationMethod": "local_svg_asset",
+      "license": "Original MarketLens Asset",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T17:57:51.830Z",
+      "usageCount": 3,
+      "usedInArticles": [
+        {
+          "articleId": "80285b055143",
+          "slug": "2026-12-08-agency-information-collection-activities-submission-for-omb-80285b",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "23b099955443",
+          "slug": "2026-12-07-gold-and-silver-volatility-fuelled-mcx-s-rally-what-happens-23b099",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "a80f3d52717e",
+          "slug": "2026-12-06-spicejet-q4-results-net-loss-widens-to-rs-705-crore-fundrais-a80f3d",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "Neutral",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "illustration",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-personal-finance",
+      "filename": "/images/category-funds.svg",
+      "fallbackFilename": "/images/category-funds.svg",
+      "category": "business",
+      "siteCategories": [
+        "mutual-funds-and-etfs",
+        "indian-stock-market"
+      ],
+      "keywords": [
+        "mutual fund",
+        "etf",
+        "sip",
+        "dividend",
+        "amfi",
+        "household",
+        "retail",
+        "savings"
+      ],
+      "description": "Original MarketLens illustration representing mutual funds and personal finance",
+      "source": "MarketLens Original",
+      "generationMethod": "local_svg_asset",
+      "license": "Original MarketLens Asset",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T17:57:51.830Z",
+      "usageCount": 3,
+      "usedInArticles": [
+        {
+          "articleId": "8804a244ad68",
+          "slug": "2026-12-08-self-regulatory-organizations-cboe-edgx-exchange-inc-notice-8804a2",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "8860341e07ec",
+          "slug": "2026-11-30-settlement-order-in-the-matter-of-varun-beverages-limited-886034",
+          "batchId": "2026-12-06T20:09",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "3799c3903231",
+          "slug": "2026-12-05-berkshire-s-stock-after-buffett-3799c3",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "Neutral",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "illustration",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-digital-assets",
+      "filename": "/images/category-crypto.svg",
+      "fallbackFilename": "/images/category-crypto.svg",
+      "category": "regulation",
+      "siteCategories": [
+        "cryptocurrency",
+        "global-stock-market"
+      ],
+      "keywords": [
+        "bitcoin",
+        "crypto",
+        "cryptocurrency",
+        "blockchain",
+        "tokenised",
+        "vda",
+        "digital asset",
+        "ethereum"
+      ],
+      "description": "Original MarketLens illustration representing digital assets and blockchain regulation",
+      "source": "MarketLens Original",
+      "generationMethod": "local_svg_asset",
+      "license": "Original MarketLens Asset",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 6,
+      "usedInArticles": [
+        {
+          "articleId": "9e9e053f72a8",
+          "slug": "2026-12-08-self-regulatory-organizations-the-nasdaq-stock-market-llc-no-9e9e05",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "202cb80795f2",
+          "slug": "2026-12-08-sec-proposes-amendments-to-broker-dealer-financial-responsib-202cb8",
+          "batchId": "batch-2026-12-08T181421-27e447",
+          "assignedAt": "2026-12-08T18:14:21.736Z"
+        },
+        {
+          "articleId": "ef07a3889342",
+          "slug": "2026-12-03-remarks-at-the-investor-advisory-committee-meeting-ef07a3",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "99c7e8eb4983",
+          "slug": "2026-12-07-bitcoin-price-rebounds-7-5-to-47-000-after-sharp-sell-off-st-99c7e8",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "d840a3aef6a8",
+          "slug": "2026-12-02-review-of-threshold-for-unitholder-approval-for-conversion-o-d840a3",
+          "batchId": "2026-12-06T20:09",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "5d309d8696f9",
+          "slug": "2026-12-06-2026-in-crypto-what-changed-what-held-up-and-the-road-ahead-5d309d",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "Neutral",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "illustration",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-topic-rbi-seal",
+      "filename": "/images/topic-rbi.svg",
+      "fallbackFilename": "/images/topic-rbi.svg",
+      "category": "banking",
+      "siteCategories": [
+        "banking-and-finance",
+        "economy"
+      ],
+      "keywords": [
+        "rbi",
+        "central bank",
+        "monetary policy",
+        "cooperative bank",
+        "supervision",
+        "directions"
+      ],
+      "description": "Original MarketLens architectural dome illustration for central banking and monetary policy",
+      "source": "MarketLens Original",
+      "generationMethod": "local_svg_asset",
+      "license": "Original MarketLens Asset",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 6,
+      "usedInArticles": [
+        {
+          "articleId": "fabb1979bf93",
+          "slug": "2026-12-07-rbi-imposes-monetary-penalty-on-the-karnatak-central-co-oper-fabb19",
+          "batchId": "batch-2026-12-08T181421-27e447",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "6630173a359f",
+          "slug": "2026-12-07-a-supervisory-perspective-on-innovation-resilience-and-publi-663017",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "0af31522a087",
+          "slug": "2026-12-08-money-market-operations-as-on-december-07-2026-0af315",
+          "batchId": "batch-2026-12-08T181421-27e447",
+          "assignedAt": "2026-12-08T18:14:21.736Z"
+        },
+        {
+          "articleId": "60627b7a4e99",
+          "slug": "2026-12-01-statistical-notice-2026-10-confidentiality-permission-review-60627b",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "79a906de54b8",
+          "slug": "2026-12-07-why-sbi-cards-stands-exposed-in-a-high-interest-rate-environ-79a906",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "fb3754472f6a",
+          "slug": "2026-12-05-5-world-market-themes-for-the-week-ahead-fb3754",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "India",
+      "exclusiveInstitution": "rbi",
+      "strictKeywordMatch": false,
+      "imageType": "illustration",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-cat-banking",
+      "filename": "/images/category-banking.svg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "siteCategories": [
+        "banking-and-finance"
+      ],
+      "keywords": [
+        "banking",
+        "lender",
+        "credit",
+        "treasury",
+        "bond",
+        "deposit",
+        "nbfc"
+      ],
+      "description": "Original MarketLens colonnade illustration for banking and credit sector developments",
+      "source": "MarketLens Original",
+      "generationMethod": "local_svg_asset",
+      "license": "Original MarketLens Asset",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 4,
+      "usedInArticles": [
+        {
+          "articleId": "62fb35644b3c",
+          "slug": "2026-12-03-reserve-bank-of-india-universal-banks-licensing-amendment-gu-62fb35",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "653338e27135",
+          "slug": "2026-11-26-statistical-notice-2026-09-update-to-the-classification-of-a-653338",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "c787969742cc",
+          "slug": "2026-12-07-fiis-unlikely-to-deepen-underweight-stance-on-india-as-crude-c78796",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "05782cea029d",
+          "slug": "2026-12-04-crypto-rout-unlikely-to-fuel-unwind-of-stablecoin-treasury-h-05782c",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "Neutral",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "illustration",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-cat-indian-markets",
+      "filename": "/images/category-indian-markets.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "siteCategories": [
+        "indian-stock-market"
+      ],
+      "keywords": [
+        "india",
+        "exchange",
+        "sebi",
+        "capital market",
+        "closing auction",
+        "derivatives",
+        "clearing"
+      ],
+      "description": "Original MarketLens exchange facade illustration for Indian capital market news",
+      "source": "MarketLens Original",
+      "generationMethod": "local_svg_asset",
+      "license": "Original MarketLens Asset",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 8,
+      "usedInArticles": [
+        {
+          "articleId": "a0152083b159",
+          "slug": "2026-12-03-risk-management-and-inter-bank-dealings-foreign-exchange-ris-a01520",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "9440e3470eb5",
+          "slug": "2026-12-06-adjudication-order-in-the-matter-of-trading-activities-of-ja-9440e3",
+          "batchId": "batch-2026-12-08T184738-bdd39b",
+          "assignedAt": "2026-12-08T18:47:38.319Z"
+        },
+        {
+          "articleId": "8860341e07ec",
+          "slug": "2026-11-30-settlement-order-in-the-matter-of-varun-beverages-limited-886034",
+          "batchId": "batch-2026-12-08T182056-3f6a9a",
+          "assignedAt": "2026-12-08T18:20:56.508Z"
+        },
+        {
+          "articleId": "cb9eed08edfe",
+          "slug": "2026-12-07-sebi-holds-interaction-with-csr-heads-to-promote-participati-cb9eed",
+          "batchId": "batch-2026-12-08T181421-27e447",
+          "assignedAt": "2026-12-08T18:14:21.736Z"
+        },
+        {
+          "articleId": "2e4967c5883a",
+          "slug": "2026-12-02-order-in-respect-of-ms-manju-shivkrishna-damani-in-the-matte-2e4967",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "30897ed3e50c",
+          "slug": "2026-12-07-foreign-investors-shun-textile-stocks-can-ftas-revive-sentim-30897e",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "951ad89dbe2d",
+          "slug": "2026-12-03-initiation-of-prosecution-and-cognizance-of-offence-punishab-951ad8",
+          "batchId": "2026-12-06T20:09",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "231dfc861c64",
+          "slug": "2026-12-06-stock-market-changes-from-december-7-closing-auction-timings-231dfc",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "India",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "illustration",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-cat-global-markets",
+      "filename": "/images/category-global-markets.svg",
+      "fallbackFilename": "/images/category-global-markets.svg",
+      "category": "economy",
+      "siteCategories": [
+        "global-stock-market",
+        "economy"
+      ],
+      "keywords": [
+        "global",
+        "international",
+        "trade",
+        "dollar",
+        "asian",
+        "european",
+        "uk",
+        "japan",
+        "china"
+      ],
+      "description": "Original MarketLens global trade network illustration for international business news",
+      "source": "MarketLens Original",
+      "generationMethod": "local_svg_asset",
+      "license": "Original MarketLens Asset",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T18:47:38.319Z",
+      "usageCount": 4,
+      "usedInArticles": [
+        {
+          "articleId": "417992022ab5",
+          "slug": "2026-12-07-establishment-of-the-conneaut-creek-viticultural-area-417992",
+          "batchId": "batch-2026-12-08T184738-bdd39b",
+          "assignedAt": "2026-12-08T18:47:38.319Z"
+        },
+        {
+          "articleId": "d0aeeb3cffbf",
+          "slug": "2026-12-08-self-regulatory-organizations-nyse-texas-inc-notice-of-filin-d0aeeb",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "28d6c49fd5f5",
+          "slug": "2026-12-06-offshore-yuan-traders-boost-hedges-as-rally-faces-reversal-r-28d6c4",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "c677f481047f",
+          "slug": "2026-12-05-gold-rallies-352-in-eight-days-as-bitcoin-tumbles-towards-50-c677f4",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "Neutral",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "illustration",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-cat-economy",
+      "filename": "/images/category-economy.svg",
+      "fallbackFilename": "/images/category-economy.svg",
+      "category": "economy",
+      "siteCategories": [
+        "economy",
+        "banking-and-finance"
+      ],
+      "keywords": [
+        "macroeconomy",
+        "fiscal",
+        "inflation",
+        "gdp",
+        "bond",
+        "yield",
+        "policy",
+        "rupee"
+      ],
+      "description": "Original MarketLens fiscal equilibrium illustration for macroeconomic updates",
+      "source": "MarketLens Original",
+      "generationMethod": "local_svg_asset",
+      "license": "Original MarketLens Asset",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 5,
+      "usedInArticles": [
+        {
+          "articleId": "fa969a55a8df",
+          "slug": "2026-11-30-christine-lagarde-hearing-of-the-committee-on-economic-and-m-fa969a",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "c7c5cd7fb140",
+          "slug": "2026-12-08-self-regulatory-organizations-miax-sapphire-llc-notice-of-fi-c7c5cd",
+          "batchId": "batch-2026-12-08T182056-3f6a9a",
+          "assignedAt": "2026-12-08T18:20:56.508Z"
+        },
+        {
+          "articleId": "43d0093b88bf",
+          "slug": "2026-12-08-self-regulatory-organizations-new-york-stock-exchange-llc-no-43d009",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "fafdcf47d627",
+          "slug": "2026-12-07-rupee-inches-higher-as-fed-rate-hike-bets-cool-traders-cite-fafdcf",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "abffa71b3407",
+          "slug": "2026-12-05-gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-abffa7",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "Neutral",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "illustration",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-cat-business",
+      "filename": "/images/category-business.svg",
+      "fallbackFilename": "/images/category-business.svg",
+      "category": "business",
+      "siteCategories": [
+        "business-news",
+        "indian-stock-market"
+      ],
+      "keywords": [
+        "corporate",
+        "company",
+        "business",
+        "sector",
+        "revenue",
+        "leadership",
+        "mergers"
+      ],
+      "description": "Original MarketLens corporate district skyline illustration for business news",
+      "source": "MarketLens Original",
+      "generationMethod": "local_svg_asset",
+      "license": "Original MarketLens Asset",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 4,
+      "usedInArticles": [
+        {
+          "articleId": "edbf4642c7b4",
+          "slug": "2026-12-07-sec-charges-co-founders-former-cfo-and-tennessee-based-whisk-edbf46",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "edbf4642c7b4",
+          "slug": "2026-12-07-sec-charges-co-founders-former-cfo-and-tennessee-based-whisk-edbf46",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "bf68040fe24d",
+          "slug": "2026-12-02-exemption-order-in-the-matter-of-kirloskar-pneumatic-company-bf6804",
+          "batchId": "2026-12-06T20:09",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "ce97a15d4b96",
+          "slug": "2026-12-05-ireda-board-approves-up-to-2-994-crore-fundraising-through-q-ce97a1",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "Neutral",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "illustration",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-cat-tech",
+      "filename": "/images/category-tech.svg",
+      "fallbackFilename": "/images/category-tech.svg",
+      "category": "infrastructure",
+      "siteCategories": [
+        "technology-stocks",
+        "global-stock-market"
+      ],
+      "keywords": [
+        "technology",
+        "ai",
+        "semiconductor",
+        "chip",
+        "software",
+        "cloud",
+        "digital"
+      ],
+      "description": "Original MarketLens microchip circuit illustration for technology sector coverage",
+      "source": "MarketLens Original",
+      "generationMethod": "local_svg_asset",
+      "license": "Original MarketLens Asset",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T17:57:51.830Z",
+      "usageCount": 3,
+      "usedInArticles": [
+        {
+          "articleId": "278a49da23bc",
+          "slug": "2026-12-04-boris-vuj-i-the-ai-opportunity-for-the-euro-area-and-the-ecb-278a49",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "b6708dbb4d8d",
+          "slug": "2026-12-07-asian-equities-are-priced-for-disaster-manishi-raychaudhuri-b6708d",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "a006b59d8368",
+          "slug": "2026-12-06-bitcoin-plunges-below-42-000-for-the-first-time-in-3-years-o-a006b5",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "Neutral",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "illustration",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-topic-energy",
+      "filename": "/images/topic-energy.svg",
+      "fallbackFilename": "/images/topic-energy.svg",
+      "category": "infrastructure",
+      "siteCategories": [
+        "business-news",
+        "economy"
+      ],
+      "keywords": [
+        "energy",
+        "solar",
+        "wind",
+        "renewable",
+        "oil",
+        "gas",
+        "power"
+      ],
+      "description": "Original MarketLens renewable power grid illustration for energy and infrastructure stories",
+      "source": "MarketLens Original",
+      "generationMethod": "local_svg_asset",
+      "license": "Original MarketLens Asset",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-08T17:57:51.830Z",
+      "usageCount": 2,
+      "usedInArticles": [
+        {
+          "articleId": "8be8418e4936",
+          "slug": "2026-11-28-boris-vuj-i-interview-with-kurier-8be841",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T17:57:51.830Z"
+        },
+        {
+          "articleId": "5ad5ee57d2b6",
+          "slug": "2026-12-05-in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-b-5ad5ee",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "Neutral",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "illustration",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-topic-manufacturing",
+      "filename": "/images/topic-manufacturing.svg",
+      "fallbackFilename": "/images/topic-manufacturing.svg",
+      "category": "infrastructure",
+      "siteCategories": [
+        "business-news",
+        "indian-stock-market"
+      ],
+      "keywords": [
+        "manufacturing",
+        "industrial",
+        "factory",
+        "plant",
+        "aviation",
+        "airline",
+        "steel"
+      ],
+      "description": "Original MarketLens industrial plant illustration for manufacturing and production updates",
+      "source": "MarketLens Original",
+      "generationMethod": "local_svg_asset",
+      "license": "Original MarketLens Asset",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "createdAt": "2026-12-07T08:44:21.465Z",
+      "lastUsedAt": "2026-12-07T08:44:21.468Z",
+      "usageCount": 3,
+      "usedInArticles": [
+        {
+          "articleId": "6815262e4621",
+          "slug": "2026-12-06-oil-steady-after-two-day-drop-as-middle-east-hostilities-per-681526",
+          "batchId": "2026-12-07T08:35",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "b16033785bb4",
+          "slug": "2026-11-30-shri-santosh-kumar-shukla-takes-charge-as-executive-director-b16033",
+          "batchId": "2026-12-06T20:09",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        },
+        {
+          "articleId": "47a9d326ad2b",
+          "slug": "2026-12-05-natural-gas-remains-range-bound-despite-seasonal-demand-surg-47a9d3",
+          "batchId": "2026-12-06T19:59",
+          "assignedAt": "2026-12-07T08:44:21.468Z"
+        }
+      ],
+      "region": "Neutral",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "illustration",
+      "width": 800,
+      "height": 450,
+      "licenseUrl": "",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "img-ecb-frankfurt",
+      "filename": "/images/photos/ecb-frankfurt.jpg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "economy",
+      "siteCategories": [
+        "global-stock-market",
+        "banking-and-finance",
+        "economy"
+      ],
+      "region": "Global",
+      "exclusiveInstitution": "ecb",
+      "strictKeywordMatch": false,
+      "imageType": "photograph",
+      "width": 960,
+      "height": 504,
+      "keywords": [
+        "ecb",
+        "european central bank",
+        "eurozone",
+        "euro",
+        "frankfurt",
+        "lagarde",
+        "interest rate",
+        "monetary policy"
+      ],
+      "description": "Seat of the European Central Bank and Frankfurt financial district skyline at dawn, Germany",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: DXR / Wikimedia Commons (CC BY-SA 4.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg",
+      "verificationStatus": "verified",
+      "retrievedAt": "2026-12-08T18:30:00.000Z",
+      "createdAt": "2026-12-08T19:12:23.092Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "278a49da23bc",
+          "slug": "2026-12-04-boris-vuj-i-the-ai-opportunity-for-the-euro-area-and-the-ecb-278a49",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        }
+      ]
+    },
+    {
+      "id": "img-ecb-tower",
+      "filename": "/images/photos/ecb-tower.jpg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "siteCategories": [
+        "global-stock-market",
+        "banking-and-finance",
+        "economy"
+      ],
+      "region": "Global",
+      "exclusiveInstitution": "ecb",
+      "strictKeywordMatch": false,
+      "imageType": "photograph",
+      "width": 960,
+      "height": 956,
+      "keywords": [
+        "ecb",
+        "european central bank",
+        "eurozone",
+        "bank supervision",
+        "euro",
+        "frankfurt",
+        "monetary policy"
+      ],
+      "description": "European Central Bank headquarters twin towers in Frankfurt am Main, Germany",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: DXR / Daniel Vorndran / Wikimedia Commons (CC BY-SA 4.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ECB_headquarters,_Frankfurt_140827_1.jpg",
+      "verificationStatus": "verified",
+      "retrievedAt": "2026-12-08T18:30:00.000Z",
+      "createdAt": "2026-12-08T19:12:23.092Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "ab6fcfeda3ee",
+          "slug": "2026-12-08-philip-r-lane-interview-with-le-monde-ab6fcf",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        }
+      ]
+    },
+    {
+      "id": "img-boe-london",
+      "filename": "/images/photos/boe-london.jpg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "siteCategories": [
+        "global-stock-market",
+        "banking-and-finance",
+        "economy"
+      ],
+      "region": "Global",
+      "exclusiveInstitution": "boe",
+      "strictKeywordMatch": false,
+      "imageType": "photograph",
+      "width": 960,
+      "height": 639,
+      "keywords": [
+        "bank of england",
+        "boe",
+        "mpc",
+        "uk",
+        "sterling",
+        "london",
+        "bailey",
+        "uk monetary policy",
+        "bank rate"
+      ],
+      "description": "Bank of England headquarters facade on Threadneedle Street in London, United Kingdom",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "attribution": "Photo: Steve Daniels / Geograph / Wikimedia Commons (CC BY-SA 2.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Bank_of_England_on_Threadneedle_Street_-_geograph.org.uk_-_3898549.jpg",
+      "verificationStatus": "verified",
+      "retrievedAt": "2026-12-08T18:30:00.000Z",
+      "createdAt": "2026-12-08T19:12:23.092Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 2,
+      "usedInArticles": [
+        {
+          "articleId": "92ff0d8a2d3f",
+          "slug": "2026-11-26-payments-systems-memorandum-of-understanding-92ff0d",
+          "batchId": "batch-2026-12-08T181421-27e447",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "3e8918db442e",
+          "slug": "2026-12-07-fca-and-bank-of-england-set-out-path-to-transform-uk-wholesa-3e8918",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        }
+      ]
+    },
+    {
+      "id": "img-canary-wharf",
+      "filename": "/images/photos/canary-wharf.jpg",
+      "fallbackFilename": "/images/category-global-markets.svg",
+      "category": "business",
+      "siteCategories": [
+        "global-stock-market",
+        "banking-and-finance",
+        "business-news"
+      ],
+      "region": "Global",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "photograph",
+      "width": 960,
+      "height": 657,
+      "keywords": [
+        "london",
+        "uk",
+        "europe",
+        "financial",
+        "banking",
+        "fund",
+        "asset manager",
+        "capital market",
+        "exchange"
+      ],
+      "description": "Canary Wharf financial district skyline in London, United Kingdom",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "attribution": "Photo: Diliff / Wikimedia Commons (CC BY-SA 3.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canary_Wharf_Skyline_2,_London_UK_-_Oct_2012.jpg",
+      "verificationStatus": "verified",
+      "retrievedAt": "2026-12-08T18:30:00.000Z",
+      "createdAt": "2026-12-08T19:12:23.092Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 4,
+      "usedInArticles": [
+        {
+          "articleId": "d840a3aef6a8",
+          "slug": "2026-12-02-review-of-threshold-for-unitholder-approval-for-conversion-o-d840a3",
+          "batchId": "batch-2026-12-08T191223-790038",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "ee64a2d5e52b",
+          "slug": "2026-12-03-update-to-notice-of-financial-institutions-for-which-the-fed-ee64a2",
+          "batchId": "batch-2026-12-08T184738-bdd39b",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "617d5c478e9d",
+          "slug": "2026-11-30-settlement-order-in-the-matter-of-augusta-investments-i-pte-617d5c",
+          "batchId": "batch-2026-12-08T182056-3f6a9a",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "da66a8f7bf4a",
+          "slug": "2026-12-08-statement-on-proposed-amendments-to-financial-responsibility-da66a8",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        }
+      ]
+    },
+    {
+      "id": "img-us-treasury",
+      "filename": "/images/photos/us-treasury.jpg",
+      "fallbackFilename": "/images/category-economy.svg",
+      "category": "economy",
+      "siteCategories": [
+        "global-stock-market",
+        "economy",
+        "banking-and-finance"
+      ],
+      "region": "Global",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "photograph",
+      "width": 960,
+      "height": 720,
+      "keywords": [
+        "treasury",
+        "irs",
+        "internal revenue",
+        "tax",
+        "tax credit",
+        "fiscal",
+        "bond",
+        "yield",
+        "us government",
+        "federal register"
+      ],
+      "description": "United States Department of the Treasury building exterior in Washington, D.C.",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "Photo: MeanieHyaena / Wikimedia Commons (CC BY 4.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Us-treasury-building.jpg",
+      "verificationStatus": "verified",
+      "retrievedAt": "2026-12-08T18:30:00.000Z",
+      "createdAt": "2026-12-08T19:12:23.092Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 4,
+      "usedInArticles": [
+        {
+          "articleId": "30202a09a719",
+          "slug": "2026-12-01-notice-of-attachment-of-bank-account-dated-december-02-2026-30202a",
+          "batchId": "batch-2026-12-08T191223-790038",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "bb4f309cb8f1",
+          "slug": "2026-12-07-renaming-of-the-mendocino-ridge-viticultural-area-bb4f30",
+          "batchId": "batch-2026-12-08T184738-bdd39b",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "c564467c0fc6",
+          "slug": "2026-12-08-axonic-alternative-income-fund-et-al-c56446",
+          "batchId": "batch-2026-12-08T182056-3f6a9a",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "8804a244ad68",
+          "slug": "2026-12-08-self-regulatory-organizations-cboe-edgx-exchange-inc-notice-8804a2",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        }
+      ]
+    },
+    {
+      "id": "img-us-capitol",
+      "filename": "/images/photos/us-capitol.jpg",
+      "fallbackFilename": "/images/category-economy.svg",
+      "category": "regulation",
+      "siteCategories": [
+        "global-stock-market",
+        "economy",
+        "business-news"
+      ],
+      "region": "Global",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "photograph",
+      "width": 960,
+      "height": 482,
+      "keywords": [
+        "congress",
+        "senate",
+        "federal register",
+        "rule",
+        "legislation",
+        "tax",
+        "irs",
+        "scholarship",
+        "sec",
+        "regulatory"
+      ],
+      "description": "United States Capitol building in Washington, D.C. at dusk, representing federal legislation and fiscal policy",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "attribution": "Photo: Martin Falbisoner / Wikimedia Commons (CC BY-SA 3.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg",
+      "verificationStatus": "verified",
+      "retrievedAt": "2026-12-08T18:30:00.000Z",
+      "createdAt": "2026-12-08T19:12:23.092Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 4,
+      "usedInArticles": [
+        {
+          "articleId": "5ecf740f6771",
+          "slug": "2026-12-02-review-of-framework-related-to-exit-offer-in-case-of-change-5ecf74",
+          "batchId": "batch-2026-12-08T191223-790038",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "c7c5cd7fb140",
+          "slug": "2026-12-08-self-regulatory-organizations-miax-sapphire-llc-notice-of-fi-c7c5cd",
+          "batchId": "batch-2026-12-08T182056-3f6a9a",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "568e07b7130c",
+          "slug": "2026-12-03-opening-remarks-at-the-investor-advisory-committee-meeting-568e07",
+          "batchId": "batch-2026-12-08T181421-27e447",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "a3c1be56cbb5",
+          "slug": "2026-12-08-remarks-at-the-blockchain-association-policy-summit-a3c1be",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        }
+      ]
+    },
+    {
+      "id": "img-us-sec-dc",
+      "filename": "/images/photos/us-sec-dc.jpg",
+      "fallbackFilename": "/images/category-global-markets.svg",
+      "category": "regulation",
+      "siteCategories": [
+        "global-stock-market",
+        "business-news",
+        "banking-and-finance"
+      ],
+      "region": "Global",
+      "exclusiveInstitution": "sec",
+      "strictKeywordMatch": false,
+      "imageType": "photograph",
+      "width": 960,
+      "height": 1027,
+      "keywords": [
+        "sec",
+        "securities and exchange commission",
+        "nyse",
+        "nasdaq",
+        "self-regulatory",
+        "advisory",
+        "fund",
+        "filer",
+        "edgar",
+        "etf"
+      ],
+      "description": "U.S. Securities and Exchange Commission headquarters building in Washington, D.C.",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "Photo: Don Ramey Logan / Wikimedia Commons (CC BY 4.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Security_and_Exchange_Commission_Office_photo_Don_Ramey_Logan.jpg",
+      "verificationStatus": "verified",
+      "retrievedAt": "2026-12-08T18:30:00.000Z",
+      "createdAt": "2026-12-08T19:12:23.092Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 3,
+      "usedInArticles": [
+        {
+          "articleId": "43d0093b88bf",
+          "slug": "2026-12-08-self-regulatory-organizations-new-york-stock-exchange-llc-no-43d009",
+          "batchId": "batch-2026-12-08T182056-3f6a9a",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "202cb80795f2",
+          "slug": "2026-12-08-sec-proposes-amendments-to-broker-dealer-financial-responsib-202cb8",
+          "batchId": "batch-2026-12-08T181421-27e447",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "0b3bbef6dddc",
+          "slug": "2026-12-08-what-changes-when-lending-moves-onchain-0b3bbe",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        }
+      ]
+    },
+    {
+      "id": "img-legal-gavel",
+      "filename": "/images/photos/legal-gavel.jpg",
+      "fallbackFilename": "/images/category-global-markets.svg",
+      "category": "regulation",
+      "siteCategories": [
+        "global-stock-market",
+        "indian-stock-market",
+        "business-news"
+      ],
+      "region": "Neutral",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": true,
+      "imageType": "photograph",
+      "width": 960,
+      "height": 721,
+      "keywords": [
+        "charge",
+        "charges",
+        "charged",
+        "fraud",
+        "scam",
+        "enforcement",
+        "lawsuit",
+        "court",
+        "penalty",
+        "sanction",
+        "litigation",
+        "insider trading",
+        "recovery",
+        "settle"
+      ],
+      "description": "Wooden courtroom gavel representing financial regulation enforcement and legal rulings",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Photo: Santeri Viinamaki / Wikimedia Commons (CC BY-SA 4.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wooden_gavel_20170417.jpg",
+      "verificationStatus": "verified",
+      "retrievedAt": "2026-12-08T18:30:00.000Z",
+      "createdAt": "2026-12-08T19:12:23.092Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "49318a1171dc",
+          "slug": "2026-12-08-sec-charges-26-individuals-and-8-foreign-and-u-s-based-entit-49318a",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        }
+      ]
+    },
+    {
+      "id": "img-sebi-bhavan",
+      "filename": "/images/photos/sebi-bhavan.jpg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "siteCategories": [
+        "indian-stock-market",
+        "ipo-news",
+        "banking-and-finance"
+      ],
+      "region": "India",
+      "exclusiveInstitution": "sebi",
+      "strictKeywordMatch": false,
+      "imageType": "photograph",
+      "width": 960,
+      "height": 720,
+      "keywords": [
+        "sebi",
+        "securities and exchange board of india",
+        "circular",
+        "awareness",
+        "disclosure",
+        "investor",
+        "compliance",
+        "market regulator"
+      ],
+      "description": "SEBI Bhavan, headquarters of the Securities and Exchange Board of India at Bandra-Kurla Complex, Mumbai",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "attribution": "Photo: Jimmy vikas / Wikimedia Commons (CC BY-SA 3.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SEBI_Bhavan.jpg",
+      "verificationStatus": "verified",
+      "retrievedAt": "2026-12-08T18:30:00.000Z",
+      "createdAt": "2026-12-08T19:12:23.092Z",
+      "lastUsedAt": "2026-12-10T16:24:02.415Z",
+      "usageCount": 6,
+      "usedInArticles": [
+        {
+          "articleId": "6212ad9c4827",
+          "slug": "2026-12-02-settlement-order-in-the-matter-of-irregularities-in-the-ipo-6212ad",
+          "batchId": "batch-2026-12-08T191223-790038",
+          "assignedAt": "2026-12-10T16:24:02.415Z"
+        },
+        {
+          "articleId": "617d5c478e9d",
+          "slug": "2026-11-30-settlement-order-in-the-matter-of-augusta-investments-i-pte-617d5c",
+          "batchId": "batch-2026-12-08T182056-3f6a9a",
+          "assignedAt": "2026-12-10T16:24:02.403Z"
+        },
+        {
+          "articleId": "2e4967c5883a",
+          "slug": "2026-12-02-order-in-respect-of-ms-manju-shivkrishna-damani-in-the-matte-2e4967",
+          "batchId": "batch-2026-12-08T191723-d89161",
+          "assignedAt": "2026-12-08T19:17:23.633Z"
+        },
+        {
+          "articleId": "9440e3470eb5",
+          "slug": "2026-12-06-adjudication-order-in-the-matter-of-trading-activities-of-ja-9440e3",
+          "batchId": "batch-2026-12-08T184738-bdd39b",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "cb9eed08edfe",
+          "slug": "2026-12-07-sebi-holds-interaction-with-csr-heads-to-promote-participati-cb9eed",
+          "batchId": "batch-2026-12-08T181421-27e447",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "cd836b9c4874",
+          "slug": "2026-12-07-sebi-and-whatsapp-strengthen-collaboration-on-investment-sca-cd836b",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        }
+      ]
+    },
+    {
+      "id": "img-nse-mumbai",
+      "filename": "/images/photos/nse-mumbai.jpg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "ipo",
+      "siteCategories": [
+        "indian-stock-market",
+        "ipo-news",
+        "company-results"
+      ],
+      "region": "India",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "photograph",
+      "width": 960,
+      "height": 720,
+      "keywords": [
+        "nse",
+        "nifty",
+        "bse",
+        "sensex",
+        "indian market",
+        "equity",
+        "derivatives",
+        "trading",
+        "exchange",
+        "fii",
+        "ipo"
+      ],
+      "description": "National Stock Exchange of India (NSE) Exchange Plaza building in Mumbai",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "attribution": "Photo: zadeus / Wikimedia Commons (CC BY-SA 2.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Stock_Exchange_of_India_2.jpg",
+      "verificationStatus": "verified",
+      "retrievedAt": "2026-12-08T18:30:00.000Z",
+      "createdAt": "2026-12-08T19:12:23.092Z",
+      "lastUsedAt": "2026-12-10T16:24:02.415Z",
+      "usageCount": 3,
+      "usedInArticles": [
+        {
+          "articleId": "532379640a8d",
+          "slug": "2026-12-01-appeal-no-7170-of-2026-filed-by-ashok-kumar-jain-532379",
+          "batchId": "batch-2026-12-08T191223-790038",
+          "assignedAt": "2026-12-10T16:24:02.415Z"
+        },
+        {
+          "articleId": "800e7d13b71b",
+          "slug": "2026-12-02-exemption-order-in-the-matter-of-centum-electronics-limited-800e7d",
+          "batchId": "batch-2026-12-08T191723-d89161",
+          "assignedAt": "2026-12-08T19:17:23.633Z"
+        },
+        {
+          "articleId": "bddb2aee76f3",
+          "slug": "2026-12-03-appeal-no-7172-of-2026-filed-by-chander-mohan-mehra-bddb2a",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        }
+      ]
+    },
+    {
+      "id": "img-bank-of-canada",
+      "filename": "/images/photos/bank-of-canada.jpg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "siteCategories": [
+        "global-stock-market",
+        "banking-and-finance",
+        "economy"
+      ],
+      "region": "Global",
+      "exclusiveInstitution": "boc",
+      "strictKeywordMatch": false,
+      "imageType": "photograph",
+      "width": 960,
+      "height": 719,
+      "keywords": [
+        "bank of canada",
+        "boc",
+        "canada",
+        "ottawa",
+        "macklem",
+        "policy interest rate",
+        "monetary policy"
+      ],
+      "description": "Bank of Canada headquarters building in Ottawa, Ontario",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "attribution": "Photo: Colin Rose / Wikimedia Commons (CC BY 2.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bank_of_Canada_Building_Ottawa_(1).jpg",
+      "verificationStatus": "verified",
+      "retrievedAt": "2026-12-08T18:30:00.000Z",
+      "createdAt": "2026-12-08T19:12:23.092Z",
+      "lastUsedAt": "2026-12-08T19:12:23.092Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "2fa30e115eb2",
+          "slug": "2026-12-01-bank-of-canada-announces-finalists-for-the-twelfth-annual-go-2fa30e",
+          "batchId": "batch-2026-12-08T184738-bdd39b",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        }
+      ]
+    },
+    {
+      "id": "img-indian-rupee",
+      "filename": "/images/photos/indian-rupee.jpg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "economy",
+      "siteCategories": [
+        "economy",
+        "banking-and-finance",
+        "indian-stock-market"
+      ],
+      "region": "India",
+      "exclusiveInstitution": null,
+      "strictKeywordMatch": false,
+      "imageType": "photograph",
+      "width": 960,
+      "height": 720,
+      "keywords": [
+        "rupee",
+        "inr",
+        "rbi",
+        "reserve bank of india",
+        "currency",
+        "forex",
+        "exchange rate",
+        "inflation",
+        "gdp",
+        "liquidity"
+      ],
+      "description": "Indian Rupee currency banknotes representing domestic currency, liquidity, and monetary policy",
+      "source": "Wikimedia Commons",
+      "generationMethod": "curated_open_license",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "attribution": "Photo: Monito - Money Transfer Comparison / Wikimedia Commons (CC BY 2.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_100_and_2000_rupee_notes_(32190943222).jpg",
+      "verificationStatus": "verified",
+      "retrievedAt": "2026-12-08T18:30:00.000Z",
+      "createdAt": "2026-12-08T19:12:23.092Z",
+      "lastUsedAt": "2026-12-10T16:24:02.415Z",
+      "usageCount": 3,
+      "usedInArticles": [
+        {
+          "articleId": "30202a09a719",
+          "slug": "2026-12-01-notice-of-attachment-of-bank-account-dated-december-02-2026-30202a",
+          "batchId": "batch-2026-12-08T191223-790038",
+          "assignedAt": "2026-12-10T16:24:02.415Z"
+        },
+        {
+          "articleId": "69563037013b",
+          "slug": "2026-12-02-india-s-debt-markets-shaping-the-next-chapter-address-by-shr-695630",
+          "batchId": "batch-2026-12-08T181421-27e447",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        },
+        {
+          "articleId": "2c78d036c6ad",
+          "slug": "2026-12-04-reserve-bank-of-india-non-resident-investment-in-debt-instru-2c78d0",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-08T19:12:23.092Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-5fd23e2c",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-01-5fd23e2c.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "economy",
+        "treasury"
+      ],
+      "description": "Original MarketLens editorial illustration depicting fiscal policy & treasury rule",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "9e9e053f72a8",
+          "slug": "2026-12-08-self-regulatory-organizations-the-nasdaq-stock-market-llc-no-9e9e05",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-07008937",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-02-07008937.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "treasury"
+      ],
+      "description": "Original MarketLens editorial illustration depicting fiscal policy & treasury rule",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "d0aeeb3cffbf",
+          "slug": "2026-12-08-self-regulatory-organizations-nyse-texas-inc-notice-of-filin-d0aeeb",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-4a0af6dc",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-03-4a0af6dc.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "sip",
+        "treasury"
+      ],
+      "description": "Original MarketLens editorial illustration depicting fiscal policy & treasury rule",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "17c2a4476b7b",
+          "slug": "2026-12-08-self-regulatory-organizations-the-depository-trust-company-n-17c2a4",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-de8169d3",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-04-de8169d3.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "m&a",
+        "treasury"
+      ],
+      "description": "Original MarketLens editorial illustration depicting fiscal policy & treasury rule",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "8494b8e89fdb",
+          "slug": "2026-12-08-imposition-of-special-measure-prohibiting-certain-transmitta-8494b8",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-bc455f25",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-05-bc455f25.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "m&a",
+        "treasury"
+      ],
+      "description": "Original MarketLens editorial illustration depicting fiscal policy & treasury rule",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "a29989bc3a1b",
+          "slug": "2026-12-08-automatic-enrollment-requirements-under-section-414a-a29989",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-89ffc23f",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-06-89ffc23f.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "corporate governance"
+      ],
+      "description": "Original MarketLens editorial illustration depicting capital markets regulation",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "048d42e36753",
+          "slug": "2026-12-07-statement-in-connection-with-the-2026-aicpa-conference-on-cu-048d42",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-082e8198",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-07-082e8198.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "economy"
+      ],
+      "description": "Original MarketLens editorial illustration depicting capital markets regulation",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "da5228aaa099",
+          "slug": "2026-12-07-statement-on-the-commencement-of-overnight-trading-on-u-s-ex-da5228",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-67d0f852",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-08-67d0f852.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "charges",
+        "charged"
+      ],
+      "description": "Original MarketLens editorial illustration depicting regulatory enforcement & compliance",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "c1ae0c4a8004",
+          "slug": "2026-12-07-sec-charges-recently-extradited-russian-national-in-40-milli-c1ae0c",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-58983522",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-09-58983522.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "charges",
+        "charged"
+      ],
+      "description": "Original MarketLens editorial illustration depicting regulatory enforcement & compliance",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "edbf4642c7b4",
+          "slug": "2026-12-07-sec-charges-co-founders-former-cfo-and-tennessee-based-whisk-edbf46",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-banking-44433303",
+      "filename": "/images/articles/banking/banking-editorial-v2-10-44433303.svg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "banking",
+        "technology",
+        "reserve bank",
+        "bank",
+        "ai"
+      ],
+      "description": "Original MarketLens editorial illustration depicting digital markets & infrastructure",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.392Z",
+      "usageCount": 2,
+      "usedInArticles": [
+        {
+          "articleId": "fabb1979bf93",
+          "slug": "2026-12-07-rbi-imposes-monetary-penalty-on-the-karnatak-central-co-oper-fabb19",
+          "batchId": "batch-2026-12-08T181421-27e447",
+          "assignedAt": "2026-12-10T16:24:02.392Z"
+        },
+        {
+          "articleId": "6630173a359f",
+          "slug": "2026-12-07-a-supervisory-perspective-on-innovation-resilience-and-publi-663017",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-68a3ffd1",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-11-68a3ffd1.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "corporate governance"
+      ],
+      "description": "Original MarketLens editorial illustration depicting regulatory enforcement & compliance",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "395a40ca8e77",
+          "slug": "2026-12-06-ex-parte-interim-order-cum-show-cause-notice-in-the-matter-o-395a40",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-ipo-e863944c",
+      "filename": "/images/articles/ipo/ipo-editorial-v2-12-e863944c.svg",
+      "fallbackFilename": "/images/category-ipo.svg",
+      "category": "ipo",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "ipo",
+        "charge",
+        "charges",
+        "penalty"
+      ],
+      "description": "Original MarketLens editorial illustration depicting regulatory enforcement & compliance",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "7d09cdd09b0a",
+          "slug": "2026-12-04-sec-charges-nasdaq-for-failure-to-comply-with-listing-rule-i-7d09cd",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-banking-ec7966af",
+      "filename": "/images/articles/banking/banking-editorial-v2-13-ec7966af.svg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "banking",
+        "federal reserve",
+        "bank of england",
+        "reserve bank",
+        "bank"
+      ],
+      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "883cf481b53d",
+          "slug": "2026-12-04-nathana-l-benjamin-reappointed-to-the-financial-policy-commi-883cf4",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-02a72505",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-14-02a72505.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "corporate governance"
+      ],
+      "description": "Original MarketLens editorial illustration depicting capital markets regulation",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "c4c42098dad9",
+          "slug": "2026-12-03-breaking-with-the-proxy-voting-status-quo-c4c420",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-0b7f4570",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-15-0b7f4570.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "economy"
+      ],
+      "description": "Original MarketLens editorial illustration depicting capital markets regulation",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "1c811e6bc38e",
+          "slug": "2026-12-03-responsible-use-of-super-intelligence-in-financial-reporting-1c811e",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-58a2eded",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-16-58a2eded.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "banking",
+        "reserve bank",
+        "bank"
+      ],
+      "description": "Original MarketLens editorial illustration depicting exchange structure & filing",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "a0152083b159",
+          "slug": "2026-12-03-risk-management-and-inter-bank-dealings-foreign-exchange-ris-a01520",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-banking-914d897c",
+      "filename": "/images/articles/banking/banking-editorial-v2-17-914d897c.svg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "banking",
+        "corporate results",
+        "reserve bank",
+        "bank"
+      ],
+      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "62fb35644b3c",
+          "slug": "2026-12-03-reserve-bank-of-india-universal-banks-licensing-amendment-gu-62fb35",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-2205ca48",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-18-2205ca48.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation"
+      ],
+      "description": "Original MarketLens editorial illustration depicting capital markets regulation",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "54c19b63490e",
+          "slug": "2026-12-02-sec-publishes-guidance-regarding-proxy-voting-responsibiliti-54c19b",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-banking-8fde7b22",
+      "filename": "/images/articles/banking/banking-editorial-v2-19-8fde7b22.svg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "banking",
+        "gdp",
+        "european central bank",
+        "bank"
+      ],
+      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "9fc478322ae0",
+          "slug": "2026-12-02-boris-vuj-i-effective-macroprudential-policy-in-an-uncertain-9fc478",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-banking-bdb6d67b",
+      "filename": "/images/articles/banking/banking-editorial-v2-20-bdb6d67b.svg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "banking",
+        "corporate governance",
+        "economy",
+        "inflation",
+        "european central bank",
+        "bank"
+      ],
+      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.408Z",
+      "usageCount": 2,
+      "usedInArticles": [
+        {
+          "articleId": "d2aafeba62ff",
+          "slug": "2026-12-08-statement-by-the-monetary-policy-board-monetary-policy-decis-d2aafe",
+          "batchId": "batch-2026-12-08T184738-bdd39b",
+          "assignedAt": "2026-12-10T16:24:02.408Z"
+        },
+        {
+          "articleId": "151023da0093",
+          "slug": "2026-12-02-philip-r-lane-interview-with-die-zeit-151023",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-banking-218a7bd0",
+      "filename": "/images/articles/banking/banking-editorial-v2-21-218a7bd0.svg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "banking",
+        "corporate governance",
+        "economy",
+        "gdp",
+        "inflation",
+        "european central bank",
+        "bank"
+      ],
+      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "cf46e4a47dde",
+          "slug": "2026-12-02-philip-r-lane-the-euro-yield-curve-2026-versus-2019-cf46e4",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-90b243e9",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-22-90b243e9.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "derivatives"
+      ],
+      "description": "Original MarketLens editorial illustration depicting capital markets regulation",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "76f2afa667f2",
+          "slug": "2026-12-02-remarks-at-the-2026-fia-asia-derivatives-conference-76f2af",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-banking-377de35a",
+      "filename": "/images/articles/banking/banking-editorial-v2-23-377de35a.svg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "banking",
+        "economy",
+        "etf",
+        "european central bank",
+        "bank"
+      ],
+      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "eb6e6c266c8f",
+          "slug": "2026-12-02-christine-lagarde-why-financial-literacy-matters-for-europe-eb6e6c",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-banking-b55b4bbc",
+      "filename": "/images/articles/banking/banking-editorial-v2-24-b55b4bbc.svg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "banking",
+        "corporate governance",
+        "federal reserve"
+      ],
+      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "40d3f10938ac",
+          "slug": "2026-12-01-federal-reserve-board-finalizes-rule-that-will-allow-u-s-ban-40d3f1",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-banking-7e985b79",
+      "filename": "/images/articles/banking/banking-editorial-v2-25-7e985b79.svg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "banking",
+        "bank of england",
+        "bank"
+      ],
+      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "60627b7a4e99",
+          "slug": "2026-12-01-statistical-notice-2026-10-confidentiality-permission-review-60627b",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-banking-bd0d80db",
+      "filename": "/images/articles/banking/banking-editorial-v2-26-bd0d80db.svg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "banking",
+        "corporate governance",
+        "european central bank",
+        "bank"
+      ],
+      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "041c6705d2a6",
+          "slug": "2026-12-01-piero-cipollone-interview-with-the-banker-041c67",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-banking-556cddcf",
+      "filename": "/images/articles/banking/banking-editorial-v2-27-556cddcf.svg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "banking",
+        "economy",
+        "gdp",
+        "inflation",
+        "technology",
+        "european central bank",
+        "bank"
+      ],
+      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "fa969a55a8df",
+          "slug": "2026-11-30-christine-lagarde-hearing-of-the-committee-on-economic-and-m-fa969a",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-banking-4e5407ea",
+      "filename": "/images/articles/banking/banking-editorial-v2-28-4e5407ea.svg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "banking",
+        "corporate governance",
+        "technology",
+        "bank of england",
+        "bank"
+      ],
+      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "0c060d1ee86e",
+          "slug": "2026-11-30-bank-of-england-statement-bank-sepah-international-plc-0c060d",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-ipo-0cb9f55a",
+      "filename": "/images/articles/ipo/ipo-editorial-v2-29-0cb9f55a.svg",
+      "fallbackFilename": "/images/category-ipo.svg",
+      "category": "ipo",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "ipo",
+        "corporate governance",
+        "banking",
+        "economy",
+        "european central bank",
+        "bank"
+      ],
+      "description": "Original MarketLens editorial illustration depicting public offering & disclosure",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "4b7fb56e1109",
+          "slug": "2026-11-27-decisions-taken-by-the-governing-council-of-the-ecb-in-addit-4b7fb5",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-banking-f6e784f7",
+      "filename": "/images/articles/banking/banking-editorial-v2-30-f6e784f7.svg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "banking",
+        "inflation",
+        "european central bank",
+        "bank"
+      ],
+      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "ef5eaa19bbc8",
+          "slug": "2026-11-27-ecb-consumer-expectations-survey-results-october-2026-ef5eaa",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-banking-cb9162e3",
+      "filename": "/images/articles/banking/banking-editorial-v2-31-cb9162e3.svg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "banking",
+        "bank of england",
+        "bank"
+      ],
+      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "653338e27135",
+          "slug": "2026-11-26-statistical-notice-2026-09-update-to-the-classification-of-a-653338",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-banking-b9e57fd3",
+      "filename": "/images/articles/banking/banking-editorial-v2-32-b9e57fd3.svg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "banking",
+        "economy",
+        "inflation",
+        "technology",
+        "european central bank",
+        "bank"
+      ],
+      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "4ab447d7e614",
+          "slug": "2026-11-26-meeting-of-28-29-october-2026-4ab447",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-banking-d3b10536",
+      "filename": "/images/articles/banking/banking-editorial-v2-33-d3b10536.svg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "banking",
+        "corporate results",
+        "economy",
+        "gdp",
+        "inflation",
+        "technology",
+        "bank of england",
+        "bank"
+      ],
+      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "92a448b3b213",
+          "slug": "2026-11-26-financial-policy-committee-record-november-2026-92a448",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-f4e0556b",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-34-f4e0556b.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "corporate governance"
+      ],
+      "description": "Original MarketLens editorial illustration depicting capital markets regulation",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "1f0f1e52ec53",
+          "slug": "2026-11-25-sec-investor-advisory-committee-to-host-dec-3-virtual-meetin-1f0f1e",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-banking-a03deb11",
+      "filename": "/images/articles/banking/banking-editorial-v2-35-a03deb11.svg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "banking",
+        "federal reserve"
+      ],
+      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "05cf20b8bf74",
+          "slug": "2026-11-25-bowman-modernizing-banking-supervision-a-shared-agenda-for-t-05cf20",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-83576b8c",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-36-83576b8c.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "technology",
+        "bank of england",
+        "bank"
+      ],
+      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "79c33f84d571",
+          "slug": "2026-11-25-regulators-implement-growth-friendly-securitisation-reforms-79c33f",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-economy-07071af4",
+      "filename": "/images/articles/economy/economy-editorial-v2-37-07071af4.svg",
+      "fallbackFilename": "/images/category-economy.svg",
+      "category": "economy",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "economy",
+        "corporate governance",
+        "federal reserve"
+      ],
+      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "1b20012cebdf",
+          "slug": "2026-11-24-minutes-of-the-board-s-discount-rate-meetings-on-october-19-1b2001",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ]
+    }
+  ]
+}

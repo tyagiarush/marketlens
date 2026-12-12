@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": null,
+  "policyNote": "Official disclosures are collected from public institutional RSS announcements or manually logged from official NSE/BSE/Investor Relations filings. Items remain 'pending_review' until editorially verified and always link to the original official document rather than republishing full filings.",
+  "officialPortals": [
+    {
+      "name": "NSE Corporate Filings & Announcements",
+      "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    },
+    {
+      "name": "BSE Corporate Announcements",
+      "url": "https://www.bseindia.com/corporates/ann.html"
+    },
+    {
+      "name": "SEBI Filings & Press Releases",
+      "url": "https://www.sebi.gov.in"
+    },
+    {
+      "name": "Reserve Bank of India Press Releases",
+      "url": "https://www.rbi.org.in"
+    }
+  ],
+  "items": []
+}

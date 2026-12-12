@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="g_economy_57" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#091A2B"/>
+      <stop offset="100%" stop-color="#163554"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g_economy_57)"/>
+  <g stroke="#1E3A5F" stroke-width="1" stroke-opacity="0.45">
+    <line x1="0" y1="112" x2="800" y2="112"/>
+    <line x1="0" y1="225" x2="800" y2="225"/>
+    <line x1="0" y1="338" x2="800" y2="338"/>
+    <line x1="200" y1="0" x2="200" y2="450"/>
+    <line x1="400" y1="0" x2="400" y2="450"/>
+    <line x1="600" y1="0" x2="600" y2="450"/>
+  </g>
+  
+  <circle cx="316" cy="238" r="118" fill="#091A2B" stroke="#1D4ED8" stroke-width="2.5"/>
+  <ellipse cx="316" cy="238" rx="58" ry="118" stroke="#93C5FD" stroke-opacity="0.6" stroke-width="1.8"/>
+  <line x1="198" y1="238" x2="434" y2="238" stroke="#93C5FD" stroke-opacity="0.6" stroke-width="1.8"/>
+  <circle cx="264" cy="195" r="6" fill="#22C55E"/>
+  <circle cx="368" cy="195" r="6" fill="#93C5FD"/>
+  <rect x="478" y="145" width="150" height="190" rx="8" fill="#163554" stroke="#93C5FD" stroke-width="2"/>
+  <line x1="508" y1="185" x2="598" y2="185" stroke="#22C55E" stroke-width="4" stroke-linecap="round"/>
+  <rect x="508" y="210" width="90" height="10" rx="3" fill="#476685"/>
+  <rect x="508" y="232" width="76" height="10" rx="3" fill="#476685"/>
+  <rect x="508" y="274" width="90" height="30" rx="5" fill="#1D4ED8"/>
+  <line x1="80" y1="364" x2="720" y2="364" stroke="#93C5FD" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="64" y="54" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#93C5FD" letter-spacing="1.4">MACROECONOMY &amp; TRADE</text>
+</svg>

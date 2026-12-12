@@ -1,0 +1,242 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { CATEGORIES } from '../utils/categories';
+
+const breadcrumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Search & Filter', url: '/search' },
+];
+---
+
+<BaseLayout
+  title="Search Market News, Stocks & IPOs"
+  description="Search MarketLens articles and beginner guides by company name, stock ticker, IPO, keywords, or market category."
+  canonicalPath="/search"
+  noindex={true}
+>
+  <div class="container">
+    <Breadcrumbs items={breadcrumbs} />
+
+    <header style="margin-bottom:1.25rem;">
+      <h1 class="section-title" style="font-size:1.85rem;">Search MarketLens</h1>
+      <p style="margin:0.35rem 0 0;color:var(--ml-text-muted);">
+        Search across company names, stocks, IPOs, market categories, and educational explainers.
+      </p>
+    </header>
+
+    <section class="search-panel" aria-label="Search filters">
+      <form id="search-form" class="search-controls">
+        <div class="field-group">
+          <label for="search-q">Keywords, Company, Stock, or IPO</label>
+          <input
+            id="search-q"
+            name="q"
+            type="search"
+            placeholder="e.g. NIFTY, IPO, RBI, Banking, P/E ratio..."
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="field-group">
+          <label for="search-category">Market Category</label>
+          <select id="search-category" name="category">
+            <option value="all">All Categories &amp; Guides</option>
+            {CATEGORIES.map((cat) => (
+              <option value={cat.slug}>{cat.name}</option>
+            ))}
+            <option value="learn">Learn (Explainers)</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="search-sort">Sort Order</label>
+          <select id="search-sort" name="sort">
+            <option value="newest">Newest First</option>
+            <option value="oldest">Oldest First</option>
+          </select>
+        </div>
+
+        <div>
+          <button type="submit" class="btn-primary" style="width:100%;">Search</button>
+        </div>
+      </form>
+    </section>
+
+    <div id="search-status" style="margin-bottom:1rem;font-size:0.9rem;color:var(--ml-text-muted);" aria-live="polite">
+      Loading index...
+    </div>
+
+    <div id="search-results" class="grid-3"></div>
+
+    <div id="search-empty" class="empty-state" hidden>
+      <p style="margin:0 0 0.5rem;font-weight:600;color:var(--ml-text);">No matching stories found.</p>
+      <p style="margin:0 0 0.85rem;">
+        Try a broader keyword (such as <em>NIFTY</em>, <em>IPO</em>, <em>RBI</em>, or <em>Banking</em>) or switch the category filter to <strong>All Categories</strong>.
+      </p>
+      <button type="button" id="reset-search" class="icon-btn">Reset Filters</button>
+    </div>
+  </div>
+</BaseLayout>
+
+<script is:inline>
+  (() => {
+    const form = document.getElementById('search-form');
+    const qInput = document.getElementById('search-q');
+    const catSelect = document.getElementById('search-category');
+    const sortSelect = document.getElementById('search-sort');
+    const statusEl = document.getElementById('search-status');
+    const resultsEl = document.getElementById('search-results');
+    const emptyEl = document.getElementById('search-empty');
+    const resetBtn = document.getElementById('reset-search');
+
+    let indexData = [];
+
+    const escapeHtml = (str) =>
+      String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+
+    const formatIST = (iso) => {
+      try {
+        return new Intl.DateTimeFormat('en-IN', {
+          day: '2-digit',
+          month: 'short',
+          year: 'numeric',
+          timeZone: 'Asia/Kolkata',
+        }).format(new Date(iso));
+      } catch (_) {
+        return '';
+      }
+    };
+
+    const readParams = () => {
+      const params = new URLSearchParams(window.location.search);
+      qInput.value = params.get('q') || '';
+      catSelect.value = params.get('category') || 'all';
+      sortSelect.value = params.get('sort') || 'newest';
+    };
+
+    const syncUrl = () => {
+      const params = new URLSearchParams();
+      if (qInput.value.trim()) params.set('q', qInput.value.trim());
+      if (catSelect.value !== 'all') params.set('category', catSelect.value);
+      if (sortSelect.value !== 'newest') params.set('sort', sortSelect.value);
+      const next = params.toString() ? `${window.location.pathname}?${params.toString()}` : window.location.pathname;
+      window.history.replaceState({}, '', next);
+    };
+
+    const renderResults = () => {
+      const query = qInput.value.trim().toLowerCase();
+      const cat = catSelect.value;
+      const sort = sortSelect.value;
+
+      let matches = indexData.filter((item) => {
+        if (cat !== 'all') {
+          const itemCats = Array.isArray(item.categories) && item.categories.length > 0 ? item.categories : [item.category];
+          if (!itemCats.includes(cat)) return false;
+        }
+        if (!query) return true;
+
+        const haystack = [
+          item.title,
+          item.description,
+          item.categoryName,
+          item.sourceName,
+          ...(item.tags || []),
+          ...(item.companies || []),
+        ]
+          .join(' ')
+          .toLowerCase();
+
+        return query.split(/\s+/).every((token) => haystack.includes(token));
+      });
+
+      matches.sort((a, b) => {
+        const diff = new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime();
+        return sort === 'oldest' ? -diff : diff;
+      });
+
+      resultsEl.innerHTML = '';
+
+      if (matches.length === 0) {
+        statusEl.textContent = '0 results found.';
+        emptyEl.hidden = false;
+        return;
+      }
+
+      emptyEl.hidden = true;
+      statusEl.textContent = `Showing ${matches.length} ${matches.length === 1 ? 'result' : 'results'}${query ? ` for "${qInput.value.trim()}"` : ''}.`;
+
+      resultsEl.innerHTML = matches
+        .slice(0, 48)
+        .map((item) => {
+          const safeUrl = typeof item.url === 'string' && item.url.startsWith('/') ? item.url : '/latest';
+          return `
+          <article class="card">
+            <a href="${escapeHtml(safeUrl)}" class="card-media" tabindex="-1" aria-hidden="true">
+              <img src="${escapeHtml(item.image || '/images/category-business.svg')}" data-fallback="${escapeHtml(item.imageFallback || '/images/category-business.svg')}" alt="${escapeHtml(item.imageAlt || item.title)}" width="800" height="450" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src=this.dataset.fallback;}" />
+            </a>
+            <div class="card-body">
+              <div class="card-meta-top">
+                <span class="badge badge-category">${escapeHtml(item.categoryName)}</span>
+              </div>
+              <h2 class="card-title"><a href="${escapeHtml(safeUrl)}">${escapeHtml(item.title)}</a></h2>
+              ${item.description ? `<p class="card-desc">${escapeHtml(item.description)}</p>` : ''}
+              <div class="card-footer">
+                <span>${escapeHtml(item.sourceName)} &middot; ${formatIST(item.publishedAt)}</span>
+                <a href="${escapeHtml(safeUrl)}" class="read-more">Read &rarr;</a>
+              </div>
+            </div>
+          </article>
+        `;
+        })
+        .join('');
+    };
+
+    const loadIndex = async () => {
+      try {
+        const res = await fetch('/search-index.json');
+        if (!res.ok) throw new Error('Failed to load search index');
+        indexData = await res.json();
+        renderResults();
+      } catch (err) {
+        statusEl.textContent = 'Search index could not be loaded. Please try refreshing the page.';
+      }
+    };
+
+    readParams();
+    loadIndex();
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      syncUrl();
+      renderResults();
+    });
+
+    qInput.addEventListener('input', () => {
+      syncUrl();
+      renderResults();
+    });
+
+    catSelect.addEventListener('change', () => {
+      syncUrl();
+      renderResults();
+    });
+
+    sortSelect.addEventListener('change', () => {
+      syncUrl();
+      renderResults();
+    });
+
+    resetBtn.addEventListener('click', () => {
+      qInput.value = '';
+      catSelect.value = 'all';
+      sortSelect.value = 'newest';
+      syncUrl();
+      renderResults();
+    });
+  })();
+</script>

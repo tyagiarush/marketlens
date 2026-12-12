@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bkBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1F33"/>
+      <stop offset="100%" stop-color="#132F4D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bkBg)"/>
+  <circle cx="400" cy="235" r="155" fill="#2563EB" fill-opacity="0.1"/>
+  <path d="M200 175L400 98L600 175H200Z" stroke="#60A5FA" stroke-width="3" fill="#153454"/>
+  <rect x="225" y="180" width="350" height="160" fill="#112942"/>
+  <rect x="248" y="195" width="38" height="138" rx="3" fill="#1E3A5F"/>
+  <rect x="330" y="195" width="38" height="138" rx="3" fill="#2563EB"/>
+  <rect x="432" y="195" width="38" height="138" rx="3" fill="#2563EB"/>
+  <rect x="514" y="195" width="38" height="138" rx="3" fill="#1E3A5F"/>
+  <!-- Institutional Seal -->
+  <circle cx="400" cy="144" r="16" fill="#16A34A"/>
+  <rect x="188" y="340" width="424" height="18" rx="4" fill="#3B82F6"/>
+  <rect x="168" y="362" width="464" height="12" rx="4" fill="#1E3A5F"/>
+  <text x="64" y="54" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#93C5FD" letter-spacing="1.5">BANKING &amp; FINANCE</text>
+</svg>
