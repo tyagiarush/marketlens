@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" fill="none" data-marketlens-style="editorial-v2">
+  <rect width="800" height="450" fill="#F0F9FF"/>
+  <rect width="800" height="74" fill="#0C2D48"/>
+  <rect x="40" y="22" width="8" height="30" rx="3" fill="#16A34A"/>
+  <text x="60" y="42" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" letter-spacing="1.2">CAPITAL MARKETS REGULATION</text>
+  <text x="760" y="42" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#93C5FD">ORIGINAL EDITORIAL ILLUSTRATION</text>
+  <rect x="40" y="96" width="720" height="314" rx="14" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="2"/>
+  
+  <circle cx="169" cy="242" r="92" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="2"/>
+  <rect x="114" y="278" width="110" height="20" rx="5" fill="#0C2D48"/>
+  <rect x="129" y="264" width="80" height="14" rx="3" fill="#0369A1"/>
+  <g transform="rotate(-24 169 214)">
+    <rect x="129" y="190" width="66" height="30" rx="6" fill="#0C2D48" stroke="#0369A1" stroke-width="2"/>
+    <rect x="159" y="220" width="12" height="58" rx="4" fill="#16A34A"/>
+  </g>
+  <line x1="100" y1="316" x2="238" y2="316" stroke="#0369A1" stroke-width="3" stroke-linecap="round"/>
+  <line x1="286" y1="130" x2="286" y2="376" stroke="#BAE6FD" stroke-width="1.5"/>
+  <rect x="314" y="132" width="16" height="4" rx="2" fill="#16A34A"/>
+  <text x="338" y="138" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#0369A1" letter-spacing="0.8">US SEC PRESS RELEASES</text>
+  <text x="314" y="196" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" fill="#0F172A">SEC Proposes Amendments to Reduce</text>
+  <text x="314" y="228" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" fill="#0F172A">Burdens and Streamline Reporting</text>
+  <rect x="314" y="260" width="412" height="58" rx="8" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1.2"/>
+  <text x="332" y="285" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">VERIFIED SUBJECT FOCUS</text>
+  <text x="332" y="305" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#0369A1">CAPITAL MARKETS REGULATION</text>
+  <rect x="314" y="338" width="170" height="28" rx="14" fill="#0C2D48"/>
+  <text x="399" y="356" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">MARKETLENS BRIEF</text>
+  <text x="726" y="356" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" fill="#334155">Source-Verified Editorial Graphic</text>
+</svg>

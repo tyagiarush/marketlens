@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-10T16:24:02.437Z",
-  "totalImages": 75,
+  "updatedAt": "2026-12-12T20:27:33.649Z",
+  "totalImages": 80,
   "images": [
     {
       "id": "img-rbi-mumbai",
@@ -31,9 +31,15 @@
       "attribution": "Anurag Vijay 03 (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_Of_India_-_RBI_Mumbai.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-08T19:17:23.633Z",
-      "usageCount": 9,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 10,
       "usedInArticles": [
+        {
+          "articleId": "ef46e6029e2a",
+          "slug": "2026-12-09-edited-transcript-of-the-reserve-bank-of-india-s-post-moneta-ef46e6",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "fa7a4592600d",
           "slug": "2026-11-27-msmes-as-catalysts-for-building-a-resilient-and-inclusive-ec-fa7a45",
@@ -126,9 +132,15 @@
       "attribution": "Federalreserve (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-08T19:12:23.092Z",
-      "usageCount": 6,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 7,
       "usedInArticles": [
+        {
+          "articleId": "674c667ba529",
+          "slug": "2026-12-10-remarks-before-the-financial-stability-oversight-council-674c66",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "84294d07e48c",
           "slug": "2026-12-04-federal-reserve-board-announces-approval-of-application-by-f-84294d",
@@ -205,9 +217,15 @@
       "attribution": "Niyantha Shekhar (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-10T16:24:02.415Z",
-      "usageCount": 7,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 8,
       "usedInArticles": [
+        {
+          "articleId": "bef0c6cb8e84",
+          "slug": "2026-12-09-list-of-properties-of-pancard-clubs-limited-group-bef0c6",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "5ecf740f6771",
           "slug": "2026-12-02-review-of-framework-related-to-exit-offer-in-case-of-change-5ecf74",
@@ -289,9 +307,15 @@
       "attribution": "Dietmar Rabich (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Wall_Street_--_2012_--_6614.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-08T19:12:23.092Z",
-      "usageCount": 6,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 7,
       "usedInArticles": [
+        {
+          "articleId": "76bf9d72183a",
+          "slug": "2026-12-11-statement-on-proposed-amendments-to-short-position-and-secur-76bf9d",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "532379640a8d",
           "slug": "2026-12-01-appeal-no-7170-of-2026-filed-by-ashok-kumar-jain-532379",
@@ -369,9 +393,15 @@
       "attribution": "Anne and David (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:HSBC_Bank_Interior_Carved_Columns.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-08T19:12:23.092Z",
-      "usageCount": 8,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 9,
       "usedInArticles": [
+        {
+          "articleId": "fc2c0e2c1c70",
+          "slug": "2026-12-10-agencies-issue-final-rules-to-modernize-the-regulatory-capit-fc2c0e",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "599213272dae",
           "slug": "2026-12-04-proposal-of-special-measure-regarding-united-bank-limited-ua-599213",
@@ -459,9 +489,15 @@
       "attribution": "Ronakshah1990 (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_Block,_Secretariat_Building,_New_Delhi_-_1.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-08T19:12:23.092Z",
-      "usageCount": 7,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 8,
       "usedInArticles": [
+        {
+          "articleId": "d6832d9f2820",
+          "slug": "2026-12-10-appeal-no-7180-of-2026-filed-by-ajay-pratap-singh-d6832d",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "20f3b399d8cc",
           "slug": "2026-12-03-settlement-order-in-the-matter-of-trafiksol-its-technologies-20f3b3",
@@ -542,9 +578,15 @@
       "attribution": "Rakesh from Bangalore (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bandra_Kurla_Complex_2006.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-10T16:24:02.437Z",
-      "usageCount": 8,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 9,
       "usedInArticles": [
+        {
+          "articleId": "0dd3498dea69",
+          "slug": "2026-12-08-extension-of-timelines-for-compliance-with-the-implementatio-0dd349",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "76394bd45a86",
           "slug": "2026-12-02-exemption-order-in-the-matter-of-kirloskar-pneumatic-company-76394b",
@@ -1920,9 +1962,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-08T19:12:23.092Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "e2bca3839ca4",
+          "slug": "2026-12-10-frank-elderson-interview-with-milano-finanza-e2bca3",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "278a49da23bc",
           "slug": "2026-12-04-boris-vuj-i-the-ai-opportunity-for-the-euro-area-and-the-ecb-278a49",
@@ -1966,9 +2014,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-08T19:12:23.092Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "5e7a33e75fb2",
+          "slug": "2026-12-09-frank-elderson-bank-resilience-in-the-age-of-ai-and-emerging-5e7a33",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "ab6fcfeda3ee",
           "slug": "2026-12-08-philip-r-lane-interview-with-le-monde-ab6fcf",
@@ -2014,9 +2068,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-08T19:12:23.092Z",
-      "usageCount": 2,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 3,
       "usedInArticles": [
+        {
+          "articleId": "2e6fa1541d94",
+          "slug": "2026-12-09-first-meeting-of-the-systemic-resilience-council-2e6fa1",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "92ff0d8a2d3f",
           "slug": "2026-11-26-payments-systems-memorandum-of-understanding-92ff0d",
@@ -2068,9 +2128,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-08T19:12:23.092Z",
-      "usageCount": 4,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 5,
       "usedInArticles": [
+        {
+          "articleId": "019297dec88c",
+          "slug": "2026-12-10-statement-on-the-off-channel-communications-safe-harbor-and-019297",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "d840a3aef6a8",
           "slug": "2026-12-02-review-of-threshold-for-unitholder-approval-for-conversion-o-d840a3",
@@ -2135,9 +2201,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-08T19:12:23.092Z",
-      "usageCount": 4,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 5,
       "usedInArticles": [
+        {
+          "articleId": "e73620ffd7ec",
+          "slug": "2026-12-11-a-corp-fin-story-e73620",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "30202a09a719",
           "slug": "2026-12-01-notice-of-attachment-of-bank-account-dated-december-02-2026-30202a",
@@ -2202,9 +2274,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-08T19:12:23.092Z",
-      "usageCount": 4,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 5,
       "usedInArticles": [
+        {
+          "articleId": "868643932263",
+          "slug": "2026-12-09-clear-eyes-full-hearts-ambitious-agenda-868643",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "5ecf740f6771",
           "slug": "2026-12-02-review-of-framework-related-to-exit-offer-in-case-of-change-5ecf74",
@@ -2269,9 +2347,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-08T19:12:23.092Z",
-      "usageCount": 3,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 4,
       "usedInArticles": [
+        {
+          "articleId": "3a4dbb68ec52",
+          "slug": "2026-12-11-agency-information-collection-activities-submission-for-omb-3a4dbb",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "43d0093b88bf",
           "slug": "2026-12-08-self-regulatory-organizations-new-york-stock-exchange-llc-no-43d009",
@@ -2334,9 +2418,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-08T19:12:23.092Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "f9d627b26fd3",
+          "slug": "2026-12-11-federal-reserve-board-issues-enforcement-actions-with-former-f9d627",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "49318a1171dc",
           "slug": "2026-12-08-sec-charges-26-individuals-and-8-foreign-and-u-s-based-entit-49318a",
@@ -2381,9 +2471,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-10T16:24:02.415Z",
-      "usageCount": 6,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 7,
       "usedInArticles": [
+        {
+          "articleId": "16fde3842ddc",
+          "slug": "2026-12-08-settlement-order-in-the-matter-of-pl-capital-markets-private-16fde3",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "6212ad9c4827",
           "slug": "2026-12-02-settlement-order-in-the-matter-of-irregularities-in-the-ipo-6212ad",
@@ -2461,9 +2557,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-10T16:24:02.415Z",
-      "usageCount": 3,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 4,
       "usedInArticles": [
+        {
+          "articleId": "9c22508bf461",
+          "slug": "2026-12-09-appeal-no-7178-of-2026-filed-by-babulal-sahu-9c2250",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "532379640a8d",
           "slug": "2026-12-01-appeal-no-7170-of-2026-filed-by-ashok-kumar-jain-532379",
@@ -2519,9 +2621,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-08T19:12:23.092Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "7fc8102f117e",
+          "slug": "2026-12-09-bank-of-canada-raises-the-policy-rate-by-25-basis-points-to-7fc810",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "2fa30e115eb2",
           "slug": "2026-12-01-bank-of-canada-announces-finalists-for-the-twelfth-annual-go-2fa30e",
@@ -2568,9 +2676,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-10T16:24:02.415Z",
-      "usageCount": 3,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 4,
       "usedInArticles": [
+        {
+          "articleId": "b3bd6ee9c489",
+          "slug": "2026-12-09-appeal-no-7177-of-2026-filed-by-noushad-ali-b3bd6e",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "30202a09a719",
           "slug": "2026-12-01-notice-of-attachment-of-bank-account-dated-december-02-2026-30202a",
@@ -2606,7 +2720,7 @@
         "economy",
         "treasury"
       ],
-      "description": "Original MarketLens editorial illustration depicting fiscal policy & treasury rule",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -2624,7 +2738,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-07008937",
@@ -2640,7 +2755,7 @@
         "regulation",
         "treasury"
       ],
-      "description": "Original MarketLens editorial illustration depicting fiscal policy & treasury rule",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -2658,7 +2773,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-4a0af6dc",
@@ -2675,7 +2791,7 @@
         "sip",
         "treasury"
       ],
-      "description": "Original MarketLens editorial illustration depicting fiscal policy & treasury rule",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -2693,7 +2809,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-de8169d3",
@@ -2710,7 +2827,7 @@
         "m&a",
         "treasury"
       ],
-      "description": "Original MarketLens editorial illustration depicting fiscal policy & treasury rule",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -2728,7 +2845,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-bc455f25",
@@ -2745,7 +2863,7 @@
         "m&a",
         "treasury"
       ],
-      "description": "Original MarketLens editorial illustration depicting fiscal policy & treasury rule",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -2763,7 +2881,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-89ffc23f",
@@ -2779,7 +2898,7 @@
         "regulation",
         "corporate governance"
       ],
-      "description": "Original MarketLens editorial illustration depicting capital markets regulation",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -2788,16 +2907,23 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "52caf9bf12d6",
+          "slug": "2026-12-11-sec-appoints-steven-d-laughton-to-second-term-on-pcaob-52caf9",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "048d42e36753",
           "slug": "2026-12-07-statement-in-connection-with-the-2026-aicpa-conference-on-cu-048d42",
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-082e8198",
@@ -2813,7 +2939,7 @@
         "regulation",
         "economy"
       ],
-      "description": "Original MarketLens editorial illustration depicting capital markets regulation",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -2831,7 +2957,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-67d0f852",
@@ -2848,7 +2975,7 @@
         "charges",
         "charged"
       ],
-      "description": "Original MarketLens editorial illustration depicting regulatory enforcement & compliance",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -2866,7 +2993,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-58983522",
@@ -2883,7 +3011,7 @@
         "charges",
         "charged"
       ],
-      "description": "Original MarketLens editorial illustration depicting regulatory enforcement & compliance",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -2901,7 +3029,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-banking-44433303",
@@ -2920,7 +3049,7 @@
         "bank",
         "ai"
       ],
-      "description": "Original MarketLens editorial illustration depicting digital markets & infrastructure",
+      "description": "Original MarketLens editorial illustration depicting banking analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -2944,7 +3073,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-68a3ffd1",
@@ -2960,7 +3090,7 @@
         "regulation",
         "corporate governance"
       ],
-      "description": "Original MarketLens editorial illustration depicting regulatory enforcement & compliance",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -2969,16 +3099,23 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "f10a36922d8c",
+          "slug": "2026-12-10-appeal-no-7181-of-2026-filed-by-abhishek-kumar-shaw-f10a36",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "395a40ca8e77",
           "slug": "2026-12-06-ex-parte-interim-order-cum-show-cause-notice-in-the-matter-o-395a40",
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-ipo-e863944c",
@@ -2996,7 +3133,7 @@
         "charges",
         "penalty"
       ],
-      "description": "Original MarketLens editorial illustration depicting regulatory enforcement & compliance",
+      "description": "Original MarketLens editorial illustration depicting ipo analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3014,7 +3151,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-banking-ec7966af",
@@ -3033,7 +3171,7 @@
         "reserve bank",
         "bank"
       ],
-      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "description": "Original MarketLens editorial illustration depicting banking analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3051,7 +3189,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-02a72505",
@@ -3067,7 +3206,7 @@
         "regulation",
         "corporate governance"
       ],
-      "description": "Original MarketLens editorial illustration depicting capital markets regulation",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3076,16 +3215,23 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "512b1d2360f1",
+          "slug": "2026-12-10-appeal-no-7182-of-2026-filed-by-surajit-rout-512b1d",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "c4c42098dad9",
           "slug": "2026-12-03-breaking-with-the-proxy-voting-status-quo-c4c420",
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-0b7f4570",
@@ -3101,7 +3247,7 @@
         "regulation",
         "economy"
       ],
-      "description": "Original MarketLens editorial illustration depicting capital markets regulation",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3119,7 +3265,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-58a2eded",
@@ -3137,7 +3284,7 @@
         "reserve bank",
         "bank"
       ],
-      "description": "Original MarketLens editorial illustration depicting exchange structure & filing",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3146,16 +3293,23 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "fea61cfe4c16",
+          "slug": "2026-12-10-sec-proposes-amendments-to-modernize-investment-adviser-reco-fea61c",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
         {
           "articleId": "a0152083b159",
           "slug": "2026-12-03-risk-management-and-inter-bank-dealings-foreign-exchange-ris-a01520",
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-banking-914d897c",
@@ -3173,7 +3327,7 @@
         "reserve bank",
         "bank"
       ],
-      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "description": "Original MarketLens editorial illustration depicting banking analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3191,7 +3345,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-2205ca48",
@@ -3206,7 +3361,7 @@
       "keywords": [
         "regulation"
       ],
-      "description": "Original MarketLens editorial illustration depicting capital markets regulation",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3224,7 +3379,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-banking-8fde7b22",
@@ -3242,7 +3398,7 @@
         "european central bank",
         "bank"
       ],
-      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "description": "Original MarketLens editorial illustration depicting banking analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3260,7 +3416,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-banking-bdb6d67b",
@@ -3280,7 +3437,7 @@
         "european central bank",
         "bank"
       ],
-      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "description": "Original MarketLens editorial illustration depicting banking analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3304,7 +3461,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-banking-218a7bd0",
@@ -3325,7 +3483,7 @@
         "european central bank",
         "bank"
       ],
-      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "description": "Original MarketLens editorial illustration depicting banking analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3343,7 +3501,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-90b243e9",
@@ -3359,7 +3518,7 @@
         "regulation",
         "derivatives"
       ],
-      "description": "Original MarketLens editorial illustration depicting capital markets regulation",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3377,7 +3536,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-banking-377de35a",
@@ -3396,7 +3556,7 @@
         "european central bank",
         "bank"
       ],
-      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "description": "Original MarketLens editorial illustration depicting banking analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3414,7 +3574,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-banking-b55b4bbc",
@@ -3431,7 +3592,7 @@
         "corporate governance",
         "federal reserve"
       ],
-      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "description": "Original MarketLens editorial illustration depicting banking analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3449,7 +3610,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-banking-7e985b79",
@@ -3466,7 +3628,7 @@
         "bank of england",
         "bank"
       ],
-      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "description": "Original MarketLens editorial illustration depicting banking analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3484,7 +3646,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-banking-bd0d80db",
@@ -3502,7 +3665,7 @@
         "european central bank",
         "bank"
       ],
-      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "description": "Original MarketLens editorial illustration depicting banking analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3520,7 +3683,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-banking-556cddcf",
@@ -3541,7 +3705,7 @@
         "european central bank",
         "bank"
       ],
-      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "description": "Original MarketLens editorial illustration depicting banking analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3559,7 +3723,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-banking-4e5407ea",
@@ -3578,7 +3743,7 @@
         "bank of england",
         "bank"
       ],
-      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "description": "Original MarketLens editorial illustration depicting banking analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3596,7 +3761,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-ipo-0cb9f55a",
@@ -3616,7 +3782,7 @@
         "european central bank",
         "bank"
       ],
-      "description": "Original MarketLens editorial illustration depicting public offering & disclosure",
+      "description": "Original MarketLens editorial illustration depicting ipo analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3634,7 +3800,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-banking-f6e784f7",
@@ -3652,7 +3819,7 @@
         "european central bank",
         "bank"
       ],
-      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "description": "Original MarketLens editorial illustration depicting banking analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3670,7 +3837,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-banking-cb9162e3",
@@ -3687,7 +3855,7 @@
         "bank of england",
         "bank"
       ],
-      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "description": "Original MarketLens editorial illustration depicting banking analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3705,7 +3873,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-banking-b9e57fd3",
@@ -3725,7 +3894,7 @@
         "european central bank",
         "bank"
       ],
-      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "description": "Original MarketLens editorial illustration depicting banking analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3743,7 +3912,8 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-banking-d3b10536",
@@ -3765,7 +3935,7 @@
         "bank of england",
         "bank"
       ],
-      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "description": "Original MarketLens editorial illustration depicting banking analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -3783,11 +3953,307 @@
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-10T16:24:02.127Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-f4e0556b",
       "filename": "/images/articles/regulation/regulation-editorial-v2-34-f4e0556b.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "corporate governance"
+      ],
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 2,
+      "usedInArticles": [
+        {
+          "articleId": "bb6231aae382",
+          "slug": "2026-12-10-appeal-no-7183-of-2026-filed-by-sristi-nimodia-bb6231",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
+        {
+          "articleId": "1f0f1e52ec53",
+          "slug": "2026-11-25-sec-investor-advisory-committee-to-host-dec-3-virtual-meetin-1f0f1e",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ],
+      "exclusiveInstitution": null
+    },
+    {
+      "id": "img-gen-banking-a03deb11",
+      "filename": "/images/articles/banking/banking-editorial-v2-35-a03deb11.svg",
+      "fallbackFilename": "/images/category-banking.svg",
+      "category": "banking",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "banking",
+        "federal reserve"
+      ],
+      "description": "Original MarketLens editorial illustration depicting banking analysis",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "05cf20b8bf74",
+          "slug": "2026-11-25-bowman-modernizing-banking-supervision-a-shared-agenda-for-t-05cf20",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ],
+      "exclusiveInstitution": null
+    },
+    {
+      "id": "img-gen-regulation-83576b8c",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-36-83576b8c.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "technology",
+        "bank of england",
+        "bank"
+      ],
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 2,
+      "usedInArticles": [
+        {
+          "articleId": "3ea8f396b33a",
+          "slug": "2026-12-11-new-rules-ensure-safeguards-for-insurers-use-of-funded-reins-3ea8f3",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
+        {
+          "articleId": "79c33f84d571",
+          "slug": "2026-11-25-regulators-implement-growth-friendly-securitisation-reforms-79c33f",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ],
+      "exclusiveInstitution": null
+    },
+    {
+      "id": "img-gen-economy-07071af4",
+      "filename": "/images/articles/economy/economy-editorial-v2-37-07071af4.svg",
+      "fallbackFilename": "/images/category-economy.svg",
+      "category": "economy",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "economy",
+        "corporate governance",
+        "federal reserve"
+      ],
+      "description": "Original MarketLens editorial illustration depicting economy analysis",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-10T16:24:02.127Z",
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 2,
+      "usedInArticles": [
+        {
+          "articleId": "d30b425e0cdf",
+          "slug": "2026-12-09-federal-reserve-board-and-federal-open-market-committee-rele-d30b42",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        },
+        {
+          "articleId": "1b20012cebdf",
+          "slug": "2026-11-24-minutes-of-the-board-s-discount-rate-meetings-on-october-19-1b2001",
+          "batchId": "batch-2026-12-08T175751-2f47d0",
+          "assignedAt": "2026-12-10T16:24:02.127Z"
+        }
+      ],
+      "exclusiveInstitution": null
+    },
+    {
+      "id": "img-gen-regulation-9924c455",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-38-9924c455.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation"
+      ],
+      "description": "Original MarketLens editorial illustration depicting capital markets regulation",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-12T20:27:33.649Z",
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "57769b9f0bff",
+          "slug": "2026-12-11-sec-seeks-candidates-for-membership-on-the-investor-advisory-57769b",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-beeb5829",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-39-beeb5829.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation"
+      ],
+      "description": "Original MarketLens editorial illustration depicting capital markets regulation",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-12T20:27:33.649Z",
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "a535107850ce",
+          "slug": "2026-12-11-sec-proposes-amendments-to-reduce-burdens-and-streamline-rep-a53510",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-economy-7c4dceb2",
+      "filename": "/images/articles/economy/economy-editorial-v2-40-7c4dceb2.svg",
+      "fallbackFilename": "/images/category-economy.svg",
+      "category": "economy",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "economy",
+        "federal reserve"
+      ],
+      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-12T20:27:33.649Z",
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "c1bf95fb32cb",
+          "slug": "2026-12-09-federal-reserve-issues-fomc-statement-c1bf95",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-08d19fa1",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-41-08d19fa1.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "corporate governance"
+      ],
+      "description": "Original MarketLens editorial illustration depicting regulatory enforcement & compliance",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-12T20:27:33.649Z",
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "6399af4051e8",
+          "slug": "2026-12-10-appeal-no-7184-of-2026-filed-by-sahundala-6399af",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-7466c509",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-42-7466c509.svg",
       "fallbackFilename": "/images/category-indian-markets.svg",
       "category": "regulation",
       "imageType": "illustration",
@@ -3807,120 +4273,15 @@
       "attribution": "MarketLens Editorial Illustration (Original SVG)",
       "sourceUrl": "",
       "verificationStatus": "verified",
-      "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
+      "createdAt": "2026-12-12T20:27:33.649Z",
+      "lastUsedAt": "2026-12-12T20:27:33.649Z",
       "usageCount": 1,
       "usedInArticles": [
         {
-          "articleId": "1f0f1e52ec53",
-          "slug": "2026-11-25-sec-investor-advisory-committee-to-host-dec-3-virtual-meetin-1f0f1e",
-          "batchId": "batch-2026-12-08T175751-2f47d0",
-          "assignedAt": "2026-12-10T16:24:02.127Z"
-        }
-      ]
-    },
-    {
-      "id": "img-gen-banking-a03deb11",
-      "filename": "/images/articles/banking/banking-editorial-v2-35-a03deb11.svg",
-      "fallbackFilename": "/images/category-banking.svg",
-      "category": "banking",
-      "imageType": "illustration",
-      "svgStyle": "editorial-v2",
-      "region": "Neutral",
-      "width": 800,
-      "height": 450,
-      "keywords": [
-        "banking",
-        "federal reserve"
-      ],
-      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
-      "source": "MarketLens Generator",
-      "generationMethod": "local_svg_generator",
-      "license": "Original MarketLens Asset",
-      "licenseUrl": "",
-      "attribution": "MarketLens Editorial Illustration (Original SVG)",
-      "sourceUrl": "",
-      "verificationStatus": "verified",
-      "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
-      "usedInArticles": [
-        {
-          "articleId": "05cf20b8bf74",
-          "slug": "2026-11-25-bowman-modernizing-banking-supervision-a-shared-agenda-for-t-05cf20",
-          "batchId": "batch-2026-12-08T175751-2f47d0",
-          "assignedAt": "2026-12-10T16:24:02.127Z"
-        }
-      ]
-    },
-    {
-      "id": "img-gen-regulation-83576b8c",
-      "filename": "/images/articles/regulation/regulation-editorial-v2-36-83576b8c.svg",
-      "fallbackFilename": "/images/category-indian-markets.svg",
-      "category": "regulation",
-      "imageType": "illustration",
-      "svgStyle": "editorial-v2",
-      "region": "Neutral",
-      "width": 800,
-      "height": 450,
-      "keywords": [
-        "regulation",
-        "technology",
-        "bank of england",
-        "bank"
-      ],
-      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
-      "source": "MarketLens Generator",
-      "generationMethod": "local_svg_generator",
-      "license": "Original MarketLens Asset",
-      "licenseUrl": "",
-      "attribution": "MarketLens Editorial Illustration (Original SVG)",
-      "sourceUrl": "",
-      "verificationStatus": "verified",
-      "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
-      "usedInArticles": [
-        {
-          "articleId": "79c33f84d571",
-          "slug": "2026-11-25-regulators-implement-growth-friendly-securitisation-reforms-79c33f",
-          "batchId": "batch-2026-12-08T175751-2f47d0",
-          "assignedAt": "2026-12-10T16:24:02.127Z"
-        }
-      ]
-    },
-    {
-      "id": "img-gen-economy-07071af4",
-      "filename": "/images/articles/economy/economy-editorial-v2-37-07071af4.svg",
-      "fallbackFilename": "/images/category-economy.svg",
-      "category": "economy",
-      "imageType": "illustration",
-      "svgStyle": "editorial-v2",
-      "region": "Neutral",
-      "width": 800,
-      "height": 450,
-      "keywords": [
-        "economy",
-        "corporate governance",
-        "federal reserve"
-      ],
-      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
-      "source": "MarketLens Generator",
-      "generationMethod": "local_svg_generator",
-      "license": "Original MarketLens Asset",
-      "licenseUrl": "",
-      "attribution": "MarketLens Editorial Illustration (Original SVG)",
-      "sourceUrl": "",
-      "verificationStatus": "verified",
-      "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
-      "usedInArticles": [
-        {
-          "articleId": "1b20012cebdf",
-          "slug": "2026-11-24-minutes-of-the-board-s-discount-rate-meetings-on-october-19-1b2001",
-          "batchId": "batch-2026-12-08T175751-2f47d0",
-          "assignedAt": "2026-12-10T16:24:02.127Z"
+          "articleId": "acf1a496d130",
+          "slug": "2026-12-10-final-order-in-respect-of-oro-financial-consultants-private-acf1a4",
+          "batchId": "batch-2026-12-12T202733-79d8d4",
+          "assignedAt": "2026-12-12T20:27:33.649Z"
         }
       ]
     }
