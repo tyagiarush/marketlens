@@ -2,8 +2,8 @@ name: Update MarketLens Feeds
 
 on:
   schedule:
-    # Every 4 hours (max ~180 runs/month, safely below Cloudflare Pages 500 builds/month free cap)
-    - cron: '0 */4 * * *'
+    # Runs every four hours at minute 17
+    - cron: '17 */4 * * *'
   workflow_dispatch:
 
 # Minimal default permissions; write scope is granted only to the publish job

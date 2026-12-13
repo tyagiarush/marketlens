@@ -362,12 +362,30 @@ test('image license validator rejects invalid licenses and failed image metadata
 
 test('GitHub Actions workflow enforces concurrency, timeouts, minimal permissions, and zero leaked secrets in data/dist', async () => {
   const updateYml = await fs.readFile(path.join(ROOT_DIR, '.github', 'workflows', 'update-feeds.yml'), 'utf8');
-  assert.ok(updateYml.includes("cron: '0 */4 * * *'"));
+  const cronMatch = updateYml.match(/^\s*-\s*cron:\s*'([^']+)'/m);
+  assert.ok(cronMatch, 'update-feeds.yml must define a scheduled cron expression');
+  const cronFields = cronMatch[1].trim().split(/\s+/);
+  assert.equal(cronFields.length, 5, 'GitHub Actions cron must have 5 valid POSIX fields (min hour dom month dow)');
+  const [cronMin, cronHour, cronDom, cronMonth, cronDow] = cronFields;
+  assert.match(cronMin, /^\d+$/, 'Cron minute must be a numeric literal');
+  const cronMinuteNum = Number(cronMin);
+  assert.ok(cronMinuteNum >= 1 && cronMinuteNum <= 59, 'Cron must use a non-zero off-peak minute (1-59)');
+  assert.equal(cronHour, '*/4', 'Cron must run every 4 hours (*/4)');
+  assert.equal(cronDom, '*', 'Cron day-of-month must be *');
+  assert.equal(cronMonth, '*', 'Cron month must be *');
+  assert.equal(cronDow, '*', 'Cron day-of-week must be *');
+  assert.ok(updateYml.includes("cron: '17 */4 * * *'"));
   assert.ok(updateYml.includes('workflow_dispatch:'));
   assert.ok(updateYml.includes('group: marketlens-feed-update'));
   assert.ok(updateYml.includes('cancel-in-progress: false'));
   assert.ok(updateYml.includes('timeout-minutes: 15'));
   assert.ok(updateYml.includes('permissions: {}'));
+  assert.ok(updateYml.includes('contents: write'));
+  const usesLines = [...updateYml.matchAll(/^\s*uses:\s*([^\s#]+)/gm)].map((m) => m[1]);
+  assert.ok(usesLines.length >= 2, 'Workflow must declare third-party GitHub Actions cleanly');
+  for (const actionRef of usesLines) {
+    assert.match(actionRef, /^[^@]+@[a-f0-9]{40}$/i, `Action must be pinned to a 40-char commit SHA: ${actionRef}`);
+  }
   assert.ok(updateYml.includes('npm run publish:safe'));
   assert.equal(updateYml.includes('[skip ci]'), false);
   assert.ok(updateYml.includes('CLOUDFLARE_DEPLOY_HOOK_URL'));
