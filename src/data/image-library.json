@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-12T20:27:33.649Z",
+  "updatedAt": "2026-12-13T15:35:01.466Z",
   "totalImages": 80,
   "images": [
     {
@@ -31,9 +31,15 @@
       "attribution": "Anurag Vijay 03 (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_Of_India_-_RBI_Mumbai.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-12T20:27:33.649Z",
-      "usageCount": 10,
+      "lastUsedAt": "2026-12-13T15:35:01.466Z",
+      "usageCount": 11,
       "usedInArticles": [
+        {
+          "articleId": "7d35b74a0e34",
+          "slug": "2026-12-10-guidance-on-responsible-adoption-of-artificial-intelligence-7d35b7",
+          "batchId": "batch-2026-12-13T153501-387554",
+          "assignedAt": "2026-12-13T15:35:01.466Z"
+        },
         {
           "articleId": "ef46e6029e2a",
           "slug": "2026-12-09-edited-transcript-of-the-reserve-bank-of-india-s-post-moneta-ef46e6",
@@ -86,12 +92,6 @@
           "articleId": "5565f932e457",
           "slug": "2026-12-02-exemption-order-in-the-matter-of-centum-electronics-limited-5565f9",
           "batchId": "2026-12-06T20:09",
-          "assignedAt": "2026-12-07T08:44:21.468Z"
-        },
-        {
-          "articleId": "e028dbe40547",
-          "slug": "2026-12-05-coal-india-and-infosys-among-5-stocks-with-highest-dividend-e028db",
-          "batchId": "2026-12-06T19:59",
           "assignedAt": "2026-12-07T08:44:21.468Z"
         }
       ],
@@ -393,9 +393,15 @@
       "attribution": "Anne and David (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:HSBC_Bank_Interior_Carved_Columns.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-12T20:27:33.649Z",
-      "usageCount": 9,
+      "lastUsedAt": "2026-12-13T15:35:01.466Z",
+      "usageCount": 10,
       "usedInArticles": [
+        {
+          "articleId": "51fb74beee8e",
+          "slug": "2026-12-10-reserve-bank-of-india-rural-co-operative-banks-credit-facili-51fb74",
+          "batchId": "batch-2026-12-13T153501-387554",
+          "assignedAt": "2026-12-13T15:35:01.466Z"
+        },
         {
           "articleId": "fc2c0e2c1c70",
           "slug": "2026-12-10-agencies-issue-final-rules-to-modernize-the-regulatory-capit-fc2c0e",
@@ -2676,9 +2682,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-12T20:27:33.649Z",
-      "usageCount": 4,
+      "lastUsedAt": "2026-12-13T15:35:01.466Z",
+      "usageCount": 5,
       "usedInArticles": [
+        {
+          "articleId": "f9ca6d7d951a",
+          "slug": "2026-12-10-reserve-bank-of-india-rural-co-operative-banks-concentration-f9ca6d",
+          "batchId": "batch-2026-12-13T153501-387554",
+          "assignedAt": "2026-12-13T15:35:01.466Z"
+        },
         {
           "articleId": "b3bd6ee9c489",
           "slug": "2026-12-09-appeal-no-7177-of-2026-filed-by-noushad-ali-b3bd6e",
@@ -3058,9 +3070,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.392Z",
-      "usageCount": 2,
+      "lastUsedAt": "2026-12-13T15:35:01.466Z",
+      "usageCount": 3,
       "usedInArticles": [
+        {
+          "articleId": "a38f0ef9c50b",
+          "slug": "2026-12-11-reserve-bank-of-india-imposes-monetary-penalty-on-globe-finc-a38f0e",
+          "batchId": "batch-2026-12-13T153501-387554",
+          "assignedAt": "2026-12-13T15:35:01.466Z"
+        },
         {
           "articleId": "fabb1979bf93",
           "slug": "2026-12-07-rbi-imposes-monetary-penalty-on-the-karnatak-central-co-oper-fabb19",
@@ -3180,9 +3198,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-13T15:35:01.466Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "010933b6568c",
+          "slug": "2026-12-11-reserve-bank-of-india-imposes-monetary-penalty-on-consolidat-010933",
+          "batchId": "batch-2026-12-13T153501-387554",
+          "assignedAt": "2026-12-13T15:35:01.466Z"
+        },
         {
           "articleId": "883cf481b53d",
           "slug": "2026-12-04-nathana-l-benjamin-reappointed-to-the-financial-policy-commi-883cf4",
@@ -3336,9 +3360,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-13T15:35:01.466Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "8b38c96ba85d",
+          "slug": "2026-12-11-reserve-bank-of-india-imposes-monetary-penalty-on-srg-housin-8b38c9",
+          "batchId": "batch-2026-12-13T153501-387554",
+          "assignedAt": "2026-12-13T15:35:01.466Z"
+        },
         {
           "articleId": "62fb35644b3c",
           "slug": "2026-12-03-reserve-bank-of-india-universal-banks-licensing-amendment-gu-62fb35",
@@ -3407,9 +3437,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-13T15:35:01.466Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "0d267a4f256e",
+          "slug": "2026-12-11-rbi-issues-draft-amendment-directions-on-internal-grievance-0d267a",
+          "batchId": "batch-2026-12-13T153501-387554",
+          "assignedAt": "2026-12-13T15:35:01.466Z"
+        },
         {
           "articleId": "9fc478322ae0",
           "slug": "2026-12-02-boris-vuj-i-effective-macroprudential-policy-in-an-uncertain-9fc478",
@@ -3492,9 +3528,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-13T15:35:01.466Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "b10499feba53",
+          "slug": "2026-12-11-auction-of-state-government-securities-b10499",
+          "batchId": "batch-2026-12-13T153501-387554",
+          "assignedAt": "2026-12-13T15:35:01.466Z"
+        },
         {
           "articleId": "cf46e4a47dde",
           "slug": "2026-12-02-philip-r-lane-the-euro-yield-curve-2026-versus-2019-cf46e4",
@@ -4130,7 +4172,7 @@
       "keywords": [
         "regulation"
       ],
-      "description": "Original MarketLens editorial illustration depicting capital markets regulation",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -4148,7 +4190,8 @@
           "batchId": "batch-2026-12-12T202733-79d8d4",
           "assignedAt": "2026-12-12T20:27:33.649Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-beeb5829",
@@ -4163,7 +4206,7 @@
       "keywords": [
         "regulation"
       ],
-      "description": "Original MarketLens editorial illustration depicting capital markets regulation",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -4181,7 +4224,8 @@
           "batchId": "batch-2026-12-12T202733-79d8d4",
           "assignedAt": "2026-12-12T20:27:33.649Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-economy-7c4dceb2",
@@ -4197,7 +4241,7 @@
         "economy",
         "federal reserve"
       ],
-      "description": "Original MarketLens editorial illustration depicting central bank & supervision brief",
+      "description": "Original MarketLens editorial illustration depicting economy analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -4215,7 +4259,8 @@
           "batchId": "batch-2026-12-12T202733-79d8d4",
           "assignedAt": "2026-12-12T20:27:33.649Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-08d19fa1",
@@ -4231,7 +4276,7 @@
         "regulation",
         "corporate governance"
       ],
-      "description": "Original MarketLens editorial illustration depicting regulatory enforcement & compliance",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -4249,7 +4294,8 @@
           "batchId": "batch-2026-12-12T202733-79d8d4",
           "assignedAt": "2026-12-12T20:27:33.649Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-7466c509",
@@ -4265,7 +4311,7 @@
         "regulation",
         "corporate governance"
       ],
-      "description": "Original MarketLens editorial illustration depicting capital markets regulation",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -4283,7 +4329,8 @@
           "batchId": "batch-2026-12-12T202733-79d8d4",
           "assignedAt": "2026-12-12T20:27:33.649Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-12T20:27:33.649Z",
+  "updatedAt": "2026-12-13T15:35:01.466Z",
   "maxItems": 200,
-  "totalItems": 116,
+  "totalItems": 124,
   "items": [
     {
       "id": "76bf9d72183a",
@@ -200,6 +200,195 @@
       "imageLicense": "Original MarketLens Asset",
       "imageSourceUrl": "",
       "imageBatchId": "batch-2026-12-12T202733-79d8d4"
+    },
+    {
+      "id": "b10499feba53",
+      "slug": "2026-12-11-auction-of-state-government-securities-b10499",
+      "title": "Auction of State Government Securities",
+      "summary": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹30,475 Crore (Face Value). Sr No State Amount to be raised (₹ Crore) Tenor (Year) Type of Auction 1. Andhra Pra...",
+      "detailedSummary": [
+        "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹30,475 Crore (Face Value). Sr No State Amount to be raised (₹ Crore) Tenor (Year) Type of Auction 1.",
+        "Andhra Pradesh 1000 Re-issue of 7.56% Andhra Pradesh SGS 2039, issued on July 01, 2026 Price 2. Goa 200 Re-issue of 7.88% Goa SGS 2041, issued on September 23, 2026 Price 3. Gujarat 1000 08 Yield 1000 14 Yield 4. Karnataka 2000 12 Yield 5."
+      ],
+      "summaryQuality": "detailed",
+      "summaryFingerprint": "39c833e9237b",
+      "category": "banking-and-finance",
+      "tags": [
+        "RBI",
+        "Banking"
+      ],
+      "sourceId": "rbi-press",
+      "sourceName": "Reserve Bank of India",
+      "sourceUrl": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
+      "region": "India",
+      "officialSource": true,
+      "publishedAt": "2026-12-11T18:40:00.000Z",
+      "fetchedAt": "2026-12-13T15:35:01.466Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "banking-and-finance",
+        "indian-stock-market"
+      ],
+      "firstSeenAt": "2026-12-13T15:35:01.466Z",
+      "lastProcessedAt": "2026-12-13T15:35:01.466Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 528,
+      "primaryWordCount": 422,
+      "primaryFactCount": 17,
+      "readingTimeMinutes": 3,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "Reserve Bank of India issued this official announcement on 12 December 2026: \"Auction of State Government Securities.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to Reserve Bank of India, the following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹30,475 Crore (Face Value). The official record specifies that the Government Stock up to ten per cent of the notified amount of the sale of each stock will be allotted to eligible individuals and institutions, subject to a maximum limit of one per cent of its notified amount for a single bid per stock as per the ' Scheme for Non-competitive Bidding Facility '.",
+            "Reporting on the measure shows that individual investors can also place bids as per the non-competitive scheme through the Retail Direct portal ( https://rbiretaildirect.org.in )."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "As detailed in the filing, both competitive and non-competitive bids for the auction should be submitted in electronic format on the Reserve Bank of India Core Banking Solution (E-Kuber) system on December 15, 2026 (Tuesday). Supervisory guidance notes that only in the event of system failure, physical bids would be accepted. According to Reserve Bank of India, the yield per cent per annum or the price as the case may be, expected by the bidder should be expressed up to two decimal points.",
+            "Reporting on the measure shows that however, the aggregate amount of bids submitted by a bidder should not exceed the notified amount for each State. As detailed in the filing, the Reserve Bank of India will determine the maximum yield / minimum price at which bids will be accepted. Supervisory guidance notes that stock will be issued for a minimum nominal amount of ₹10,000.00 and in multiples of ₹10,000.00 thereafter.",
+            "According to Reserve Bank of India, the results of the auction will be announced on December 15, 2026 (Tuesday) and payment by successful bidders will be made during banking hours on December 16, 2026 (Wednesday) at Mumbai and at respective Regional Offices of RBI. The official record specifies that the new State Government Stocks will bear interest at the rates determined by RBI at the auctions. Reporting on the measure shows that for the new stock, interest will be paid half yearly on June 16 and December 16 of each year till maturity.",
+            "As detailed in the filing, for the re-issued Government Stock, interest will be paid at the rate as determined on the date of original issue of Government Stock and will be paid on half yearly basis till maturity. Supervisory guidance notes that the Stocks will be governed by the provisions of the Government Securities Act, 2006 and the Government Securities Regulations, 2007. The official record specifies that the stocks will qualify for the ready forward facility."
+          ]
+        },
+        {
+          "heading": "Who Is Affected?",
+          "paragraphs": [
+            "The official record specifies that an investor can submit more than one competitive bid at same/different rates of yield or prices in electronic format on the Reserve Bank of India Core Banking Solution (E-Kuber) system. According to Reserve Bank of India, the investment in State Government Stocks will be reckoned as an eligible investment in Government Securities by banks for the purpose of Statutory Liquidity Ratio (SLR) under Section 24 of the Banking Regulation Act, 1949."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹30,475 Crore (Face Value).",
+        "Stock will be issued for a minimum nominal amount of ₹10,000.00 and in multiples of ₹10,000.00 thereafter.",
+        "An investor can submit more than one competitive bid at same/different rates of yield or prices in electronic format on the Reserve Bank of India Core Banking Solution (E-Kuber) system.",
+        "The Government Stock up to ten per cent of the notified amount of the sale of each stock will be allotted to eligible individuals and institutions, subject to a maximum limit of one per cent of its notified amount for a single bid per stock."
+      ],
+      "supportingSources": [
+        {
+          "title": "Auction of State Government Securities",
+          "sourceName": "Reserve Bank of India",
+          "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
+          "publishedAt": "2026-12-11T18:40:00.000Z",
+          "role": "primary"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": false,
+        "pdfExtracted": false,
+        "supportingCount": 1,
+        "primaryFactCount": 17,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-gen-banking-218a7bd0",
+      "image": "/images/articles/banking/banking-editorial-v2-21-218a7bd0.svg",
+      "imageType": "illustration",
+      "imageFallback": "/images/category-banking.svg",
+      "imageAlt": "Original MarketLens editorial illustration for Reserve Bank of India: Auction of State Government Securities",
+      "imageCredit": "MarketLens Editorial Illustration (Original SVG)",
+      "imageLicense": "Original MarketLens Asset",
+      "imageSourceUrl": "",
+      "imageBatchId": "batch-2026-12-13T153501-387554"
+    },
+    {
+      "id": "0d267a4f256e",
+      "slug": "2026-12-11-rbi-issues-draft-amendment-directions-on-internal-grievance-0d267a",
+      "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
+      "summary": "The Reserve Bank has, from time to time, issued instructions to Regulated Entities (REs) on various aspects of customer service and grievance redress. An effective grievance redress mechanism is integral to consumer p...",
+      "detailedSummary": [
+        "The Reserve Bank has, from time to time, issued instructions to Regulated Entities (REs) on various aspects of customer service and grievance redress. An effective grievance redress mechanism is integral to consumer protection and fostering customer confidence in the financial system.",
+        "With a view to further enhance the effectiveness of internal grievance redress mechanism at the RE level and bringing greater consistency in complaint handling, the Reserve Bank has reviewed, consolidated and strengthened the existing instructions into a comprehensive framework covering the entire complaint lifecycle, from lodgement to..."
+      ],
+      "summaryQuality": "detailed",
+      "summaryFingerprint": "eed24db8905a",
+      "category": "banking-and-finance",
+      "tags": [
+        "RBI",
+        "Banking"
+      ],
+      "sourceId": "rbi-press",
+      "sourceName": "Reserve Bank of India",
+      "sourceUrl": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+      "region": "India",
+      "officialSource": true,
+      "publishedAt": "2026-12-11T17:55:00.000Z",
+      "fetchedAt": "2026-12-13T15:35:01.466Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "banking-and-finance",
+        "indian-stock-market"
+      ],
+      "firstSeenAt": "2026-12-13T15:35:01.466Z",
+      "lastProcessedAt": "2026-12-13T15:35:01.466Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 402,
+      "primaryWordCount": 347,
+      "primaryFactCount": 6,
+      "readingTimeMinutes": 3,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "Reserve Bank of India issued this official announcement on 11 December 2026: \"RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to Reserve Bank of India, the Reserve Bank has, from time to time, issued instructions to Regulated Entities (REs) on various aspects of customer service and grievance redress. The official record specifies that an effective grievance redress mechanism is integral to consumer protection and fostering customer confidence in the financial system.",
+            "Reporting on the measure shows that with the stated objective of further enhance the effectiveness of internal grievance redress mechanism at the RE level and bringing greater consistency in complaint handling, the Reserve Bank has reviewed, consolidated and strengthened the existing instructions into a comprehensive framework covering the entire complaint lifecycle, from lodgement to resolution and closure."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "As detailed in the filing, the proposed framework, inter alia, focuses on governance and accountability, ease of lodging and tracking complaints, quality and timeliness of resolution, transparency through disclosures, preventive grievance redress and assistance to vulnerable customers. Supervisory guidance notes that accordingly, the Reserve Bank has today issued the following draft Amendment Directions for public comments, which propose to amend the Directions on Responsible Business Conduct: Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Seventh Amendment Directions, 2026 Reserve Bank of India (Small Finance Banks - Responsible Business Conduct) Seventh Amendment Directions, 2026 Reserve Bank of India (Payments Banks - Responsible Business Conduct) Fourth Amendment Directions, 2026 Reserve Bank of India (Local Area Banks - Responsible Business Conduct) Seventh Amendment Directions, 2026 Reserve Bank of India (Regional Rural Banks - Responsible Business Conduct) Seventh Amendment Directions, 2026 Reserve Bank of India (Urban Co-operative Banks - Responsible Business Conduct) Seventh Amendment Directions, 2026 Reserve Bank of India (Rural Co-operative Banks - Responsible Business Conduct) Seventh Amendment Directions, 2026 Reserve Bank of India (Non-Banking Financial Companies - Responsible Business Conduct) Fifth Amendment Directions, 2026. According to Reserve Bank of India, the comments / feedback on the draft Amendment Directions can be filed by the regulated entities and members of public / other stakeholders on or before January 1, 2027, through the following channels: the ' Connect 2 Regulate ' section on the website by following the corresponding hyperlink provided against each document in the page where they are hosted; or by email with the subject line 'Feedback on (full name of the draft Amendment Directions (including the type of Regulated Entity))'."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "The Reserve Bank has, from time to time, issued instructions to Regulated Entities (REs) on various aspects of customer service and grievance redress.",
+        "An effective grievance redress mechanism is integral to consumer protection and fostering customer confidence in the financial system.",
+        "With a view to further enhance the effectiveness of internal grievance redress mechanism at the RE level and bringing greater consistency in complaint handling, the Reserve Bank has reviewed, consolidated and strengthened the existing instructions into a comprehensive framework covering the entire complaint lifecycle.",
+        "The proposed framework, inter alia, focuses on governance and accountability, ease of lodging and tracking complaints, quality and timeliness of resolution, transparency through disclosures, preventive grievance redress and assistance to vulnerable customers."
+      ],
+      "supportingSources": [
+        {
+          "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
+          "sourceName": "Reserve Bank of India",
+          "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+          "publishedAt": "2026-12-11T17:55:00.000Z",
+          "role": "primary"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": false,
+        "pdfExtracted": false,
+        "supportingCount": 1,
+        "primaryFactCount": 6,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-gen-banking-8fde7b22",
+      "image": "/images/articles/banking/banking-editorial-v2-19-8fde7b22.svg",
+      "imageType": "illustration",
+      "imageFallback": "/images/category-banking.svg",
+      "imageAlt": "Original MarketLens editorial illustration for Reserve Bank of India: RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
+      "imageCredit": "MarketLens Editorial Illustration (Original SVG)",
+      "imageLicense": "Original MarketLens Asset",
+      "imageSourceUrl": "",
+      "imageBatchId": "batch-2026-12-13T153501-387554"
     },
     {
       "id": "e73620ffd7ec",
@@ -402,6 +591,336 @@
       "imageLicense": "Original MarketLens Asset",
       "imageSourceUrl": "",
       "imageBatchId": "batch-2026-12-12T202733-79d8d4"
+    },
+    {
+      "id": "010933b6568c",
+      "slug": "2026-12-11-reserve-bank-of-india-imposes-monetary-penalty-on-consolidat-010933",
+      "title": "Reserve Bank of India imposes monetary penalty on Consolidated Finvest and Holdings Limited",
+      "summary": "The Reserve Bank of India (RBI) has, by an order dated December 7, 2026, imposed a monetary penalty of ₹6.00 lakh (Rupees Six Lakh only) on Consolidated Finvest and Holdings Limited (the company) for non-compliance wi...",
+      "detailedSummary": [
+        "The Reserve Bank of India (RBI) has, by an order dated December 7, 2026, imposed a monetary penalty of ₹6.00 lakh (Rupees Six Lakh only) on Consolidated Finvest and Holdings Limited (the company) for non-compliance with certain provisions of directions issued by RBI on 'Governance'.",
+        "This penalty has been imposed in exercise of powers conferred on RBI under section 58G(1)(b) read with section 58B(5)(aa) of the Reserve Bank of India Act, 1934. The statutory inspection of the company was conducted by RBI with reference to its financial position as on March 31, 2026."
+      ],
+      "summaryQuality": "detailed",
+      "summaryFingerprint": "42672577e080",
+      "category": "banking-and-finance",
+      "tags": [
+        "RBI"
+      ],
+      "sourceId": "rbi-press",
+      "sourceName": "Reserve Bank of India",
+      "sourceUrl": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64181",
+      "region": "India",
+      "officialSource": true,
+      "publishedAt": "2026-12-11T17:35:00.000Z",
+      "fetchedAt": "2026-12-13T15:35:01.466Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "banking-and-finance",
+        "indian-stock-market"
+      ],
+      "firstSeenAt": "2026-12-13T15:35:01.466Z",
+      "lastProcessedAt": "2026-12-13T15:35:01.466Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 357,
+      "primaryWordCount": 261,
+      "primaryFactCount": 7,
+      "readingTimeMinutes": 2,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "Reserve Bank of India issued this official announcement on 11 December 2026: \"Reserve Bank of India imposes monetary penalty on Consolidated Finvest and Holdings Limited.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to Reserve Bank of India, the Reserve Bank of India (RBI) has, by an order dated December 7, 2026, imposed a monetary penalty of ₹6.00 lakh (Rupees Six Lakh only) on Consolidated Finvest and Holdings Limited (the company) for non-compliance with certain provisions of directions issued by RBI on 'Governance'. The official record specifies that this penalty has been imposed in exercise of powers conferred on RBI under section 58G(1)(b) read with section 58B(5)(aa) of the Reserve Bank of India Act, 1934.",
+            "Reporting on the measure shows that the statutory inspection of the company was conducted by RBI with reference to its financial position as on March 31, 2026."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "Based on the supervisory findings of non-compliance with RBI directions and related correspondence in that regard, a notice was issued to the company advising it to show cause as to why penalty should not be imposed on it for failure to comply with the RBI directions. Supervisory guidance notes that after considering the company's reply to the notice, additional submissions made by it and oral submissions made during the personal hearing, RBI found that the following charge against the company was sustained, warranting imposition of monetary penalty: The company had failed to obtain prior written permission of the RBI for effecting change in management, resulting in change of more than 30 per cent of its directors, excluding independent directors. According to Reserve Bank of India, this action is based on deficiencies in regulatory compliance and is not intended to pronounce upon the validity of any transaction or agreement entered into by the company with its customers.",
+            "The official record specifies that further, imposition of this monetary penalty is without prejudice to any other action that may be initiated by RBI against the company."
+          ]
+        },
+        {
+          "heading": "Related Official Disclosures",
+          "paragraphs": [
+            "Related primary disclosures tracked across official portals include \"Reserve Bank of India imposes monetary penalty on Globe Fincap Limited\" (Reserve Bank of India); \"Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited\" (Reserve Bank of India)."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "The Reserve Bank of India (RBI) has, by an order dated December 7, 2026, imposed a monetary penalty of ₹6.00 lakh (Rupees Six Lakh only) on Consolidated Finvest and Holdings Limited (the company) for non-compliance with certain provisions of directions issued by RBI on 'Governance'.",
+        "This penalty has been imposed in exercise of powers conferred on RBI under section 58G(1)(b) read with section 58B(5)(aa) of the Reserve Bank of India Act, 1934.",
+        "The statutory inspection of the company was conducted by RBI with reference to its financial position as on March 31, 2026.",
+        "Based on the supervisory findings of non-compliance with RBI directions and related correspondence in that regard, a notice was issued to the company advising it to show cause as to why penalty should not be imposed on it for failure to comply with the RBI."
+      ],
+      "supportingSources": [
+        {
+          "title": "Reserve Bank of India imposes monetary penalty on Consolidated Finvest and Holdings Limited",
+          "sourceName": "Reserve Bank of India",
+          "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64181",
+          "publishedAt": "2026-12-11T17:35:00.000Z",
+          "role": "primary"
+        },
+        {
+          "title": "Reserve Bank of India imposes monetary penalty on Globe Fincap Limited",
+          "sourceName": "Reserve Bank of India",
+          "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184",
+          "publishedAt": "2026-12-11T17:35:00.000Z",
+          "role": "related_official"
+        },
+        {
+          "title": "Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited",
+          "sourceName": "Reserve Bank of India",
+          "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183",
+          "publishedAt": "2026-12-11T17:35:00.000Z",
+          "role": "related_official"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": false,
+        "pdfExtracted": false,
+        "supportingCount": 3,
+        "primaryFactCount": 7,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-gen-banking-ec7966af",
+      "image": "/images/articles/banking/banking-editorial-v2-13-ec7966af.svg",
+      "imageType": "illustration",
+      "imageFallback": "/images/category-banking.svg",
+      "imageAlt": "Original MarketLens editorial illustration for Reserve Bank of India: Reserve Bank of India imposes monetary penalty on Consolidated Finvest and Holdings Limite",
+      "imageCredit": "MarketLens Editorial Illustration (Original SVG)",
+      "imageLicense": "Original MarketLens Asset",
+      "imageSourceUrl": "",
+      "imageBatchId": "batch-2026-12-13T153501-387554"
+    },
+    {
+      "id": "8b38c96ba85d",
+      "slug": "2026-12-11-reserve-bank-of-india-imposes-monetary-penalty-on-srg-housin-8b38c9",
+      "title": "Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited",
+      "summary": "The Reserve Bank of India (RBI) has, by an order dated December 08, 2026, imposed a monetary penalty of ₹4.50 Lakh (Rupees Four Lakh Fifty Thousand only) on SRG Housing Finance Limited (the company) for non-compliance...",
+      "detailedSummary": [
+        "The Reserve Bank of India (RBI) has, by an order dated December 08, 2026, imposed a monetary penalty of ₹4.50 Lakh (Rupees Four Lakh Fifty Thousand only) on SRG Housing Finance Limited (the company) for non-compliance with directions issued by RBI on 'Asset Classification'.",
+        "This penalty has been imposed in exercise of powers conferred on RBI under section 52A of the National Housing Bank Act, 1987. The snap inspection of the company was conducted by NHB in August 2026."
+      ],
+      "summaryQuality": "detailed",
+      "summaryFingerprint": "b6ccc77d2b92",
+      "category": "banking-and-finance",
+      "tags": [
+        "RBI"
+      ],
+      "sourceId": "rbi-press",
+      "sourceName": "Reserve Bank of India",
+      "sourceUrl": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183",
+      "region": "India",
+      "officialSource": true,
+      "publishedAt": "2026-12-11T17:35:00.000Z",
+      "fetchedAt": "2026-12-13T15:35:01.466Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "banking-and-finance",
+        "indian-stock-market"
+      ],
+      "firstSeenAt": "2026-12-13T15:35:01.466Z",
+      "lastProcessedAt": "2026-12-13T15:35:01.466Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 330,
+      "primaryWordCount": 234,
+      "primaryFactCount": 7,
+      "readingTimeMinutes": 2,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "Reserve Bank of India issued this official announcement on 11 December 2026: \"Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to Reserve Bank of India, the Reserve Bank of India (RBI) has, by an order dated December 08, 2026, imposed a monetary penalty of ₹4.50 Lakh (Rupees Four Lakh Fifty Thousand only) on SRG Housing Finance Limited (the company) for non-compliance with directions issued by RBI on 'Asset Classification'. The official record specifies that this penalty has been imposed in exercise of powers conferred on RBI under section 52A of the National Housing Bank Act, 1987.",
+            "Reporting on the measure shows that the snap inspection of the company was conducted by NHB in August 2026."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "Based on supervisory findings of non-compliance with RBI directions and related correspondence in that regard, a notice was issued to the company advising it to show cause as to why penalty should not be imposed on it for its failure to comply with the said directions. Supervisory guidance notes that after considering the company's reply to the notice, oral submissions made during the personal hearing and additional submissions made by it, RBI found that the following charge against the company was sustained, warranting imposition of monetary penalty: The company failed to classify certain loan accounts with overdues of 90 days or more as Non-Performing Assets (NPAs). According to Reserve Bank of India, this action is based on deficiencies in regulatory compliance and is not intended to pronounce upon the validity of any transaction or agreement entered into by the company with its customers.",
+            "The official record specifies that further, imposition of this monetary penalty is without prejudice to any other action that may be initiated by RBI against the company."
+          ]
+        },
+        {
+          "heading": "Related Official Disclosures",
+          "paragraphs": [
+            "Related primary disclosures tracked across official portals include \"Reserve Bank of India imposes monetary penalty on Globe Fincap Limited\" (Reserve Bank of India); \"Reserve Bank of India imposes monetary penalty on Consolidated Finvest and Holdings Limited\" (Reserve Bank of India)."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "The Reserve Bank of India (RBI) has, by an order dated December 08, 2026, imposed a monetary penalty of ₹4.50 Lakh (Rupees Four Lakh Fifty Thousand only) on SRG Housing Finance Limited (the company) for non-compliance with directions issued by RBI on 'Asset Classification'.",
+        "This penalty has been imposed in exercise of powers conferred on RBI under section 52A of the National Housing Bank Act, 1987.",
+        "The snap inspection of the company was conducted by NHB in August 2026.",
+        "Based on supervisory findings of non-compliance with RBI directions and related correspondence in that regard, a notice was issued to the company advising it to show cause as to why penalty should not be imposed on it for its failure to comply with the said."
+      ],
+      "supportingSources": [
+        {
+          "title": "Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited",
+          "sourceName": "Reserve Bank of India",
+          "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183",
+          "publishedAt": "2026-12-11T17:35:00.000Z",
+          "role": "primary"
+        },
+        {
+          "title": "Reserve Bank of India imposes monetary penalty on Globe Fincap Limited",
+          "sourceName": "Reserve Bank of India",
+          "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184",
+          "publishedAt": "2026-12-11T17:35:00.000Z",
+          "role": "related_official"
+        },
+        {
+          "title": "Reserve Bank of India imposes monetary penalty on Consolidated Finvest and Holdings Limited",
+          "sourceName": "Reserve Bank of India",
+          "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64181",
+          "publishedAt": "2026-12-11T17:35:00.000Z",
+          "role": "related_official"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": false,
+        "pdfExtracted": false,
+        "supportingCount": 3,
+        "primaryFactCount": 7,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-gen-banking-914d897c",
+      "image": "/images/articles/banking/banking-editorial-v2-17-914d897c.svg",
+      "imageType": "illustration",
+      "imageFallback": "/images/category-banking.svg",
+      "imageAlt": "Original MarketLens editorial illustration for Reserve Bank of India: Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited",
+      "imageCredit": "MarketLens Editorial Illustration (Original SVG)",
+      "imageLicense": "Original MarketLens Asset",
+      "imageSourceUrl": "",
+      "imageBatchId": "batch-2026-12-13T153501-387554"
+    },
+    {
+      "id": "a38f0ef9c50b",
+      "slug": "2026-12-11-reserve-bank-of-india-imposes-monetary-penalty-on-globe-finc-a38f0e",
+      "title": "Reserve Bank of India imposes monetary penalty on Globe Fincap Limited",
+      "summary": "The Reserve Bank of India (RBI) has, by an order dated December 08, 2026, imposed a monetary penalty of ₹4.50 lakh (Rupees Four Lakh Fifty Thousand only) on Globe Fincap Limited (the company) for non-compliance with c...",
+      "detailedSummary": [
+        "The Reserve Bank of India (RBI) has, by an order dated December 08, 2026, imposed a monetary penalty of ₹4.50 lakh (Rupees Four Lakh Fifty Thousand only) on Globe Fincap Limited (the company) for non-compliance with certain provisions of directions issued by RBI on 'Asset Classification'.",
+        "This penalty has been imposed in exercise of powers conferred on RBI under section 58G(1)(b) read with section 58B(5)(aa) of the Reserve Bank of India Act, 1934. The statutory inspection of the company was conducted by RBI with reference to its financial position as on March 31, 2026."
+      ],
+      "summaryQuality": "detailed",
+      "summaryFingerprint": "cd0f43d6d7d7",
+      "category": "banking-and-finance",
+      "tags": [
+        "RBI"
+      ],
+      "sourceId": "rbi-press",
+      "sourceName": "Reserve Bank of India",
+      "sourceUrl": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184",
+      "region": "India",
+      "officialSource": true,
+      "publishedAt": "2026-12-11T17:35:00.000Z",
+      "fetchedAt": "2026-12-13T15:35:01.466Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "banking-and-finance",
+        "indian-stock-market"
+      ],
+      "firstSeenAt": "2026-12-13T15:35:01.466Z",
+      "lastProcessedAt": "2026-12-13T15:35:01.466Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 350,
+      "primaryWordCount": 254,
+      "primaryFactCount": 7,
+      "readingTimeMinutes": 2,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "Reserve Bank of India issued this official announcement on 11 December 2026: \"Reserve Bank of India imposes monetary penalty on Globe Fincap Limited.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to Reserve Bank of India, the Reserve Bank of India (RBI) has, by an order dated December 08, 2026, imposed a monetary penalty of ₹4.50 lakh (Rupees Four Lakh Fifty Thousand only) on Globe Fincap Limited (the company) for non-compliance with certain provisions of directions issued by RBI on 'Asset Classification'. The official record specifies that this penalty has been imposed in exercise of powers conferred on RBI under section 58G(1)(b) read with section 58B(5)(aa) of the Reserve Bank of India Act, 1934.",
+            "Reporting on the measure shows that the statutory inspection of the company was conducted by RBI with reference to its financial position as on March 31, 2026."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "Based on the supervisory findings of non-compliance with RBI directions and related correspondence in that regard, a notice was issued to the company advising it to show cause as to why penalty should not be imposed on it for failure to comply with the RBI directions. Supervisory guidance notes that after considering the company's reply to the notice, additional submissions made by it and oral submissions made during the personal hearing, RBI found that the following charge against the company was sustained, warranting imposition of monetary penalty: The company failed to classify four loan accounts as non-performing assets (NPAs) despite interest being overdue for a period of more than 90 days. According to Reserve Bank of India, this action is based on deficiencies in regulatory compliance and is not intended to pronounce upon the validity of any transaction or agreement entered into by the company with its customers.",
+            "The official record specifies that further, imposition of this monetary penalty is without prejudice to any other action that may be initiated by RBI against the company."
+          ]
+        },
+        {
+          "heading": "Related Official Disclosures",
+          "paragraphs": [
+            "Related primary disclosures tracked across official portals include \"Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited\" (Reserve Bank of India); \"Reserve Bank of India imposes monetary penalty on Consolidated Finvest and Holdings Limited\" (Reserve Bank of India)."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "The Reserve Bank of India (RBI) has, by an order dated December 08, 2026, imposed a monetary penalty of ₹4.50 lakh (Rupees Four Lakh Fifty Thousand only) on Globe Fincap Limited (the company) for non-compliance with certain provisions of directions issued by RBI on 'Asset.",
+        "This penalty has been imposed in exercise of powers conferred on RBI under section 58G(1)(b) read with section 58B(5)(aa) of the Reserve Bank of India Act, 1934.",
+        "The statutory inspection of the company was conducted by RBI with reference to its financial position as on March 31, 2026.",
+        "Based on the supervisory findings of non-compliance with RBI directions and related correspondence in that regard, a notice was issued to the company advising it to show cause as to why penalty should not be imposed on it for failure to comply with the RBI."
+      ],
+      "supportingSources": [
+        {
+          "title": "Reserve Bank of India imposes monetary penalty on Globe Fincap Limited",
+          "sourceName": "Reserve Bank of India",
+          "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184",
+          "publishedAt": "2026-12-11T17:35:00.000Z",
+          "role": "primary"
+        },
+        {
+          "title": "Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited",
+          "sourceName": "Reserve Bank of India",
+          "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183",
+          "publishedAt": "2026-12-11T17:35:00.000Z",
+          "role": "related_official"
+        },
+        {
+          "title": "Reserve Bank of India imposes monetary penalty on Consolidated Finvest and Holdings Limited",
+          "sourceName": "Reserve Bank of India",
+          "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64181",
+          "publishedAt": "2026-12-11T17:35:00.000Z",
+          "role": "related_official"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": false,
+        "pdfExtracted": false,
+        "supportingCount": 3,
+        "primaryFactCount": 7,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-gen-banking-44433303",
+      "image": "/images/articles/banking/banking-editorial-v2-10-44433303.svg",
+      "imageType": "illustration",
+      "imageFallback": "/images/category-banking.svg",
+      "imageAlt": "Original MarketLens editorial illustration for Reserve Bank of India: Reserve Bank of India imposes monetary penalty on Globe Fincap Limited",
+      "imageCredit": "MarketLens Editorial Illustration (Original SVG)",
+      "imageLicense": "Original MarketLens Asset",
+      "imageSourceUrl": "",
+      "imageBatchId": "batch-2026-12-13T153501-387554"
     },
     {
       "id": "52caf9bf12d6",
@@ -1541,6 +2060,205 @@
       "imageBatchId": "batch-2026-12-12T202733-79d8d4"
     },
     {
+      "id": "51fb74beee8e",
+      "slug": "2026-12-10-reserve-bank-of-india-rural-co-operative-banks-credit-facili-51fb74",
+      "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+      "summary": "RBI/2026-27/329 DOR.CRE.REC.274/07-01-006/2026-27 December 10, 2026 Reserve Bank of India (Rural Co-operative Banks - Credit Facilities) - Amendment Directions, 2026 Please refer to Reserve Bank of India (Rural Co-ope...",
+      "detailedSummary": [
+        "RBI/2026-27/329 DOR.CRE.REC.274/07-01-006/2026-27 December 10, 2026 Reserve Bank of India (Rural Co-operative Banks - Credit Facilities) - Amendment Directions, 2026 Please refer to Reserve Bank of India (Rural Co-operative Banks - Credit Facilities) Directions, 2025 (hereinafter referred to as 'the Directions').",
+        "On a review and in exercise of the powers conferred by the Sections 21 and 35A read with Section 56 of the Banking Regulation Act, 1949; and all other enabling provisions / laws in this regard, the Reserve Bank of India being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Direc..."
+      ],
+      "summaryQuality": "detailed",
+      "summaryFingerprint": "2b58b8a4304b",
+      "category": "banking-and-finance",
+      "tags": [
+        "RBI",
+        "M&A",
+        "Corporate Governance",
+        "Banking"
+      ],
+      "sourceId": "rbi-notifications",
+      "sourceName": "Reserve Bank of India (Notifications)",
+      "sourceUrl": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
+      "region": "India",
+      "officialSource": true,
+      "publishedAt": "2026-12-10T18:00:00.000Z",
+      "fetchedAt": "2026-12-13T15:35:01.466Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "banking-and-finance",
+        "indian-stock-market"
+      ],
+      "firstSeenAt": "2026-12-13T15:35:01.466Z",
+      "lastProcessedAt": "2026-12-13T15:35:01.466Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 882,
+      "primaryWordCount": 799,
+      "primaryFactCount": 26,
+      "readingTimeMinutes": 5,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "Reserve Bank of India (Notifications) issued this official announcement on 10 December 2026: \"Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to Reserve Bank of India (Notifications), RBI/2026-27/329 DOR.CRE.REC.274/07-01-006/2026-27 December 10, 2026 Reserve Bank of India (Rural Co-operative Banks - Credit Facilities) - Amendment Directions, 2026 Please refer to Reserve Bank of India (Rural Co-operative Banks - Credit Facilities) Directions, 2025 (hereinafter referred to as 'the Directions'). The official record specifies that on a review and in exercise of the powers conferred by the Sections 21 and 35A read with Section 56 of the Banking Regulation Act, 1949; and all other enabling provisions / laws in this regard, the Reserve Bank of India being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified.",
+            "Reporting on the measure shows that the Amendment Directions modifies the Directions as under: 3(1) In 'Chapter VI - Housing Loan' of the Directions, the following modifications shall be effected:- (i) Section D \"Period of Loan\" shall be replaced as under: D."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "As detailed in the filing, tenor of and moratorium on Housing Loan (ii) Paragraph 64 shall be substituted with the following paragraph:. Supervisory guidance notes that (1) The tenor of housing loans extended by an RCB with deposits upto ₹1000 crore as on March 31 of the preceding financial year, shall not exceed 20 years, including any moratorium period. According to Reserve Bank of India (Notifications), moratorium period in housing loans for these RCBs may be permitted upto the date of completion of construction, subject to a maximum of 24 months from the date of first disbursement of the loan.",
+            "The official record specifies that (2) Other RCBs are permitted to determine the tenor of housing loans, including moratorium periods, as per their Board-approved policies. Reporting on the measure shows that (3) Moratorium may be allowed only in cases of housing loans extended for under construction houses. As detailed in the filing, consequently, moratorium shall not be allowed in loans for acquisition of completed houses.",
+            "The official record specifies that \"Graduated Instalments\" and paragraphs 65 to 68 shall be deleted. Reporting on the measure shows that (iv) A new paragraph 68A shall be inserted as below: 68A. As detailed in the filing, loans for repairs / additions / alterations (1) A RCB may extend additional finance to carry out alterations and repairs to house / flat already financed by them.",
+            "According to Reserve Bank of India (Notifications), (2) A RCB may also extend need-based credit to owner of houses / flats for repairs, additions, alterations, etc., whether it is owner occupied or tenant occupied after obtaining such security as the bank may deem appropriate. The official record specifies that it should satisfy themselves regarding the estimated cost of repairs, additions, etc. having regard to the extent of such repairs or additions, materials to be used, cost of labour and other charges and after obtaining certificate/s from qualified engineers / architects in respect thereof. Supervisory guidance notes that (v) The words \"Act and the rules framed thereunder.\" appearing in the beginning of the paragraph 71 shall be deleted.",
+            "According to Reserve Bank of India (Notifications), (vi) Paragraph 73 shall be substituted with the following paragraph:. Reporting on the measure shows that the note appearing at the end of the paragraph 77 shall be deleted. As detailed in the filing, in 'Chapter VIII - Other Instructions on Credit Facilities' of the Directions, the following modifications shall be effected:- (i) Section E \"Prior authorisation from NABARD\", paragraph 118 and Annex III shall be deleted.",
+            "Supervisory guidance notes that the above amendments shall come into force from April 1, 2027. According to Reserve Bank of India (Notifications), (Vaibhav Chaturvedi) Chief General Manager."
+          ]
+        },
+        {
+          "heading": "Who Is Affected?",
+          "paragraphs": [
+            "Supervisory guidance notes that (4) The credit policy of a RCB should, at a minimum, specify risk management and pricing strategies for housing loans considering inter alia the life expectancy of the borrower and the relatively longer duration of these exposures. According to Reserve Bank of India (Notifications), (5) The instalments should be fixed on a realistic basis taking into account the repaying capacity of the borrower.",
+            "Supervisory guidance notes that in the case of individuals, who might have raised funds for construction / acquisition of accommodation from other sources and need supplementary finance, banks may extend credit after obtaining pari passu or second mortgage charge in their favour over the property already mortgaged in favour of other lenders, and / or against such other security as they may deem appropriate."
+          ]
+        },
+        {
+          "heading": "Why This Matters",
+          "paragraphs": [
+            "Reporting on the measure shows that (3) Loans sanctioned in terms of this paragraph shall be subject to the following limits: (i) if the loan is secured by the housing property under repair/additions, it may be sanctioned within the limits permitted for housing purposes as prescribed under paragraph 7(2) of the Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026 . As detailed in the filing, (ii) If the loan is not secured by the mortgage of the house or any other acceptable security, it shall be subject to the limits for Unsecured advances as prescribed in paragraph 8(5)(ii) of the Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026 ."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "RBI/2026-27/329 DOR.CRE.REC.274/07-01-006/2026-27 December 10, 2026 Reserve Bank of India (Rural Co-operative Banks - Credit Facilities) - Amendment Directions, 2026 Please refer to Reserve Bank of India (Rural Co-operative Banks - Credit Facilities) Directions, 2025 (hereinafter referred to as 'the Directions').",
+        "On a review and in exercise of the powers conferred by the Sections 21 and 35A read with Section 56 of the Banking Regulation Act, 1949; and all other enabling provisions / laws in this regard, the Reserve Bank of India being satisfied that it.",
+        "(4) The credit policy of a RCB should, at a minimum, specify risk management and pricing strategies for housing loans considering inter alia the life expectancy of the borrower and the relatively longer duration of these exposures.",
+        "The Amendment Directions modifies the Directions as under: 3(1) In 'Chapter VI - Housing Loan' of the Directions, the following modifications shall be effected:- (i) Section D \"Period of Loan\" shall be replaced as under: D."
+      ],
+      "supportingSources": [
+        {
+          "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+          "sourceName": "Reserve Bank of India (Notifications)",
+          "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
+          "publishedAt": "2026-12-10T18:00:00.000Z",
+          "role": "primary"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": false,
+        "pdfExtracted": false,
+        "supportingCount": 1,
+        "primaryFactCount": 26,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-banking-institution",
+      "image": "/images/photos/banking-institution.webp",
+      "imageType": "photograph",
+      "imageFallback": "/images/category-banking.svg",
+      "imageAlt": "Classical carved columns inside a major banking hall — Reserve Bank of India (Rural Co-operative Banks – Credit Faciliti",
+      "imageCredit": "Anne and David (Wikimedia Commons)",
+      "imageLicense": "Public domain",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:HSBC_Bank_Interior_Carved_Columns.jpg",
+      "imageBatchId": "batch-2026-12-13T153501-387554"
+    },
+    {
+      "id": "f9ca6d7d951a",
+      "slug": "2026-12-10-reserve-bank-of-india-rural-co-operative-banks-concentration-f9ca6d",
+      "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
+      "summary": "RBI/2026-27/330 DOR.CRE.REC.275/07-03-006/2026-27 December 10, 2026 Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Repeal Directions, 2026 The Reserve Bank of India being satisfied th...",
+      "detailedSummary": [
+        "RBI/2026-27/330 DOR.CRE.REC.275/07-03-006/2026-27 December 10, 2026 Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Repeal Directions, 2026 The Reserve Bank of India being satisfied that it is necessary and expedient in the public interest so to do, hereby repeals Reserve Bank of India (Rural Co-operati...",
+        "The Directions shall be replaced with Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026 issued on December 10, 2026 , with effect from April 01, 2027."
+      ],
+      "summaryQuality": "detailed",
+      "summaryFingerprint": "d3ffb2bd601d",
+      "category": "banking-and-finance",
+      "tags": [
+        "RBI"
+      ],
+      "sourceId": "rbi-notifications",
+      "sourceName": "Reserve Bank of India (Notifications)",
+      "sourceUrl": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
+      "region": "India",
+      "officialSource": true,
+      "publishedAt": "2026-12-10T18:00:00.000Z",
+      "fetchedAt": "2026-12-13T15:35:01.466Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "banking-and-finance",
+        "indian-stock-market"
+      ],
+      "firstSeenAt": "2026-12-13T15:35:01.466Z",
+      "lastProcessedAt": "2026-12-13T15:35:01.466Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 304,
+      "primaryWordCount": 243,
+      "primaryFactCount": 6,
+      "readingTimeMinutes": 2,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "Reserve Bank of India (Notifications) issued this official announcement on 10 December 2026: \"Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to Reserve Bank of India (Notifications), RBI/2026-27/330 DOR.CRE.REC.275/07-03-006/2026-27 December 10, 2026 Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Repeal Directions, 2026 The Reserve Bank of India being satisfied that it is necessary and expedient in the public interest so to do, hereby repeals Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2025 (DOR.CRE.REC.225/07-03-006/2025-26) issued on November 28, 2025 , with effect from April 1, 2027. The official record specifies that the Directions shall be replaced with Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026 issued on December 10, 2026 , with effect from April 01, 2027.",
+            "Reporting on the measure shows that notwithstanding such repeal, any action taken or purported to have been taken, or initiated under the repealed Directions shall continue to be governed by the provisions thereof."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "As detailed in the filing, all approvals or acknowledgments granted under these repealed Directions shall be deemed as governed by these Directions. Supervisory guidance notes that further, the repeal of these Directions shall not in any way prejudicially affect: (1) any right, obligation or liability acquired, accrued, or incurred thereunder; (2) any, penalty, forfeiture, or punishment incurred in respect of any contravention committed thereunder; and (3) any investigation, legal proceeding, or remedy in respect of any such right, privilege, obligation, liability, penalty, forfeiture, or punishment as aforesaid; and any such investigation, legal proceedings or remedy may be instituted, continued, or enforced and any such penalty, forfeiture, or punishment may be imposed as if those directions, instructions, or guidelines had not been repealed. According to Reserve Bank of India (Notifications), (Vaibhav Chaturvedi) Chief General Manager."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "RBI/2026-27/330 DOR.CRE.REC.275/07-03-006/2026-27 December 10, 2026 Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Repeal Directions, 2026 The Reserve Bank of India being satisfied that it is necessary and expedient in the public interest so to do, hereby repeals Reserve Bank of India.",
+        "The Directions shall be replaced with Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026 issued on December 10, 2026 , with effect from April 01, 2027.",
+        "Notwithstanding such repeal, any action taken or purported to have been taken, or initiated under the repealed Directions shall continue to be governed by the provisions thereof.",
+        "All approvals or acknowledgments granted under these repealed Directions shall be deemed as governed by these Directions."
+      ],
+      "supportingSources": [
+        {
+          "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
+          "sourceName": "Reserve Bank of India (Notifications)",
+          "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
+          "publishedAt": "2026-12-10T18:00:00.000Z",
+          "role": "primary"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": false,
+        "pdfExtracted": false,
+        "supportingCount": 1,
+        "primaryFactCount": 6,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-indian-rupee",
+      "image": "/images/photos/indian-rupee.jpg",
+      "imageType": "photograph",
+      "imageFallback": "/images/category-indian-markets.svg",
+      "imageAlt": "Indian Rupee currency banknotes representing domestic currency, liquidity, and monetary policy — Reserve Bank of India (Rural Co-operative Banks – Concentration R",
+      "imageCredit": "Photo: Monito - Money Transfer Comparison / Wikimedia Commons (CC BY 2.0)",
+      "imageLicense": "CC BY 2.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_100_and_2000_rupee_notes_(32190943222).jpg",
+      "imageBatchId": "batch-2026-12-13T153501-387554"
+    },
+    {
       "id": "fc2c0e2c1c70",
       "slug": "2026-12-10-agencies-issue-final-rules-to-modernize-the-regulatory-capit-fc2c0e",
       "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
@@ -1647,6 +2365,126 @@
       "imageLicense": "Public domain",
       "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:HSBC_Bank_Interior_Carved_Columns.jpg",
       "imageBatchId": "batch-2026-12-12T202733-79d8d4"
+    },
+    {
+      "id": "7d35b74a0e34",
+      "slug": "2026-12-10-guidance-on-responsible-adoption-of-artificial-intelligence-7d35b7",
+      "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+      "summary": "RBI/2026-27/327 CO.FD.PSD.No.S208/08-13-193/2026-2027 December 10, 2026 Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026 Contents Glossary of Key Terms PART A:...",
+      "detailedSummary": [
+        "RBI/2026-27/327 CO.FD.PSD.No.S208/08-13-193/2026-2027 December 10, 2026 Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026 Contents Glossary of Key Terms PART A: OVERVIEW Preliminary A. Applicability and Scope C.",
+        "Stakeholder Feedback and Periodic Review Guidance I - Foundational Principles: The Seven Sutras PART B: STRATEGY AND POLICY Guidance II - Institutional AI Strategy and Policy A. Strategic Objectives and Alignment while Adopting AI B. Roles and Responsibilities E. Materiality, Risk Tiering and Proportionate Oversight F."
+      ],
+      "summaryQuality": "detailed",
+      "summaryFingerprint": "5a8e0cec9f6d",
+      "category": "banking-and-finance",
+      "tags": [
+        "RBI",
+        "Corporate Governance",
+        "Technology"
+      ],
+      "sourceId": "rbi-notifications",
+      "sourceName": "Reserve Bank of India (Notifications)",
+      "sourceUrl": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+      "region": "India",
+      "officialSource": true,
+      "publishedAt": "2026-12-10T15:40:00.000Z",
+      "fetchedAt": "2026-12-13T15:35:01.466Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "banking-and-finance",
+        "indian-stock-market"
+      ],
+      "firstSeenAt": "2026-12-13T15:35:01.466Z",
+      "lastProcessedAt": "2026-12-13T15:35:01.466Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 653,
+      "primaryWordCount": 9441,
+      "primaryFactCount": 408,
+      "readingTimeMinutes": 4,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "Reserve Bank of India (Notifications) issued this official announcement on 10 December 2026: \"Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to Reserve Bank of India (Notifications), RBI/2026-27/327 CO.FD.PSD.No.S208/08-13-193/2026-2027 December 10, 2026 Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026 Contents Glossary of Key Terms PART A: OVERVIEW Preliminary A. The official record specifies that stakeholder Feedback and Periodic Review Guidance I - Foundational Principles: The Seven Sutras PART B: STRATEGY AND POLICY Guidance II - Institutional AI Strategy and Policy A.",
+            "Reporting on the measure shows that strategic Objectives and Alignment while Adopting AI B."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "As detailed in the filing, roles and Responsibilities E. Supervisory guidance notes that materiality, Risk Tiering and Proportionate Oversight F. According to Reserve Bank of India (Notifications), determining Human Involvement G.",
+            "The official record specifies that institutional Readiness and Capability PART C: INNOVATION Guidance III - Innovation and Experimentation A. Reporting on the measure shows that identification and Evaluation of AI Opportunities B. As detailed in the filing, experimentation and Proofs of Concept C.",
+            "Supervisory guidance notes that transition to Production and Scaling Guidance IV - Innovation Enablers A. According to Reserve Bank of India (Notifications), skills and Capacity Building D. The official record specifies that industry Collaboration and Knowledge Sharing PART D: LIFECYCLE AND THIRD-PARTY ECOSYSTEM Guidance V - Lifecycle Management A.",
+            "Reporting on the measure shows that use Case Assessment and Design B. As detailed in the filing, data Governance and Controls C. Supervisory guidance notes that development, Procurement and Configuration D.",
+            "According to Reserve Bank of India (Notifications), testing and Pre-Deployment Assessment E. The official record specifies that product Approval and Deployment F. Reporting on the measure shows that monitoring and Continuous Improvement G.",
+            "As detailed in the filing, suspension and Decommissioning I. Supervisory guidance notes that documentation and AI Inventory Guidance VI - Third-Party AI and Dependencies A. According to Reserve Bank of India (Notifications), assessment and Use of Third-Party AI B.",
+            "The official record specifies that contractual Arrangements and Accountability C. Reporting on the measure shows that data and Information Handling D. As detailed in the filing, supply-Chain Dependencies and Concentration E.",
+            "Supervisory guidance notes that expectations from AI Providers and TSPs PART E: EVOLVING CAPABILITIES Guidance VII - Generative and Agentic AI A. Reporting on the measure shows that human Review and Grievance Redressal C. Supervisory guidance notes that AI-Specific Security Considerations B.",
+            "According to Reserve Bank of India (Notifications), adversarial Testing and Red Teaming C. Reporting on the measure shows that monitoring and Validation B. As detailed in the filing, incident Detection and Response C.",
+            "Supervisory guidance notes that independent Review and Audit D. According to Reserve Bank of India (Notifications), public Disclosures ANNEX - Illustration of the RAAI Guidance Glossary of Key Terms Unless the context otherwise requires, the following terms carry the meaning set out below. The official record specifies that where applicable, the definitions are aligned with established definitions and terminology used by international SSBs / IOs, including the Organisation for Economic Co-operation and Development (OECD)."
+          ]
+        },
+        {
+          "heading": "Who Is Affected?",
+          "paragraphs": [
+            "According to Reserve Bank of India (Notifications), agentic and Autonomous AI PART F: SAFETY AND SECURITY Guidance VIII - Customer Protection A. As detailed in the filing, customer Data and Privacy Guidance IX - Security and Resilience A.",
+            "The official record specifies that artificial Intelligence (AI) is increasingly becoming an integral part of the financial sector, with applications spanning credit assessment, fraud detection, customer service, risk management, compliance, treasury and investment operations, cybersecurity, and other areas of financial activity."
+          ]
+        },
+        {
+          "heading": "Why This Matters",
+          "paragraphs": [
+            "The official record specifies that fair Treatment and Transparency B. The official record specifies that resilience, Fallback and Safe Failure PART G: ASSURANCE AND OVERSIGHT Guidance X - Monitoring and Independent Review A.",
+            "As detailed in the filing, the adoption of AI presents significant opportunities for the financial sector, to improve efficiency, innovation and the delivery of financial services."
+          ]
+        },
+        {
+          "heading": "What Happens Next?",
+          "paragraphs": [
+            "According to Reserve Bank of India (Notifications), the Guidance adopts an enabling and proportionate approach, recognising that responsible innovation and effective risk management are mutually reinforcing. Reporting on the measure shows that stakeholders are welcome to share their feedback, comments and suggestions on the Guidance on an ongoing basis through email at cgmfintech@rbi.org.in with a subject line \"AI-related suggestions\", on their initiatives, experience, implementation challenges, emerging use cases, evolving risks, etc. The official record specifies that senior management plays a key role in translating the Entity's AI strategy into appropriate actions and implementation arrangements, and facilitate collaboration across business, technology, data, risk, compliance, information security and other relevant functions."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "RBI/2026-27/327 CO.FD.PSD.No.S208/08-13-193/2026-2027 December 10, 2026 Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026 Contents Glossary of Key Terms PART A: OVERVIEW Preliminary.",
+        "Agentic and Autonomous AI PART F: SAFETY AND SECURITY Guidance VIII - Customer Protection.",
+        "The Guidance adopts an enabling and proportionate approach, recognising that responsible innovation and effective risk management are mutually reinforcing.",
+        "Stakeholder Feedback and Periodic Review Guidance I - Foundational Principles: The Seven Sutras PART B: STRATEGY AND POLICY Guidance II - Institutional AI Strategy and Policy."
+      ],
+      "supportingSources": [
+        {
+          "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+          "sourceName": "Reserve Bank of India (Notifications)",
+          "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+          "publishedAt": "2026-12-10T15:40:00.000Z",
+          "role": "primary"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": false,
+        "pdfExtracted": false,
+        "supportingCount": 1,
+        "primaryFactCount": 408,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-rbi-mumbai",
+      "image": "/images/photos/rbi-mumbai.webp",
+      "imageType": "photograph",
+      "imageFallback": "/images/topic-rbi.svg",
+      "imageAlt": "Reserve Bank of India headquarters building in Mumbai — Guidance on Responsible Adoption of Artificial Intelligence (RAAI",
+      "imageCredit": "Anurag Vijay 03 (Wikimedia Commons)",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_Of_India_-_RBI_Mumbai.jpg",
+      "imageBatchId": "batch-2026-12-13T153501-387554"
     },
     {
       "id": "fea61cfe4c16",
