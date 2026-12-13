@@ -1,7 +1,9 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { buildBreadcrumbJsonLd } from '../utils/seo';
 
+const siteBase = (Astro.site?.toString() || 'https://marketlens.in').replace(/\/$/, '');
 const breadcrumbs = [
   { name: 'Home', url: '/' },
   { name: 'Financial Disclaimer', url: '/disclaimer' },
@@ -12,6 +14,7 @@ const breadcrumbs = [
   title="Financial Disclaimer"
   description="Important regulatory and financial risk disclaimer for MarketLens readers."
   canonicalPath="/disclaimer"
+  jsonLd={buildBreadcrumbJsonLd(breadcrumbs, siteBase)}
 >
   <div class="container article-container">
     <Breadcrumbs items={breadcrumbs} />

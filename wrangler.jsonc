@@ -1,0 +1,40 @@
+{
+  // Official Wrangler JSON Schema reference (resolves locally when wrangler is installed in devDependencies)
+  "$schema": "./node_modules/wrangler/config-schema.json",
+
+  // Existing Cloudflare Worker identity (preserves https://marketlens.tyagiarush52.workers.dev/)
+  "name": "marketlens",
+
+  // Preserved Worker runtime compatibility settings from live Cloudflare Worker settings
+  "compatibility_date": "2026-12-08",
+  "compatibility_flags": [
+    "global_fetch_strictly_public"
+  ],
+
+  // Static Astro build output deployed via Cloudflare Workers Static Assets
+  // Note: Wrangler forbids `assets.binding` without a `main` Worker script;
+  // Cloudflare Workers Static Assets still exposes the default ASSETS binding in platform settings.
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+
+  // Preserved observability & Workers Logs configuration from live Cloudflare Worker settings
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "redact_query_string": false,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "persist": true,
+      "invocation_logs": true
+    },
+    "traces": {
+      "enabled": false,
+      "persist": true,
+      "head_sampling_rate": 1
+    }
+  }
+}

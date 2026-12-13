@@ -38,11 +38,13 @@ const schemas = [
     description: data.description,
     url: urlPath,
     image: data.image,
+    imageAlt: data.imageAlt,
     datePublished: data.publishedAt,
     dateModified: data.updatedAt || data.publishedAt,
     authorName: data.author,
     section: data.topic,
     siteUrl: siteBase,
+    keywords: data.tags,
   }),
 ];
 
@@ -54,7 +56,13 @@ const otherGuides = allGuides.filter((g) => g.id !== guide.id).slice(0, 3);
   description={data.description}
   canonicalPath={urlPath}
   ogImage={data.image}
+  ogImageAlt={data.imageAlt}
   ogType="article"
+  publishedTime={data.publishedAt}
+  modifiedTime={data.updatedAt || data.publishedAt}
+  articleSection={data.topic}
+  articleTags={data.tags}
+  authorName={data.author}
   jsonLd={schemas}
 >
   <div class="container">

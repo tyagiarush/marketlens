@@ -12,3 +12,18 @@
 
 /icons/*
   Cache-Control: public, max-age=604800
+
+/sitemap.xml
+  Cache-Control: public, max-age=900, stale-while-revalidate=3600
+
+/sitemap-index.xml
+  Cache-Control: public, max-age=900, stale-while-revalidate=3600
+
+/news-sitemap.xml
+  Cache-Control: public, max-age=900, stale-while-revalidate=3600
+
+/robots.txt
+  Cache-Control: public, max-age=3600
+
+/rss.xml
+  Cache-Control: public, max-age=900, stale-while-revalidate=3600

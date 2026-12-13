@@ -47,17 +47,23 @@ interface Props {
 const { category, recentStories, totalMatchedCount, categoryGuides } = Astro.props;
 const totalNewsShown = recentStories.length;
 const siteBase = (Astro.site?.toString() || 'https://marketlens.in').replace(/\/$/, '');
+const canonicalPath =
+  category.isAlias && category.filterCategory
+    ? `/category/${category.filterCategory}`
+    : `/category/${category.slug}`;
 const breadcrumbs = [
   { name: 'Home', url: '/' },
-  { name: category.name, url: `/category/${category.slug}` },
+  { name: category.name, url: canonicalPath },
 ];
 ---
 
 <BaseLayout
-  title={category.name}
+  title={category.seoTitle || category.name}
   description={category.description}
-  canonicalPath={`/category/${category.slug}`}
+  canonicalPath={canonicalPath}
   ogImage={category.image}
+  ogImageAlt={category.imageAlt}
+  pageType="CollectionPage"
   jsonLd={buildBreadcrumbJsonLd(breadcrumbs, siteBase)}
 >
   <div class="container">

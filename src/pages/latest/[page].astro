@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { getFreshPublishedNews, paginateItems } from '../../utils/content';
+import { buildBreadcrumbJsonLd } from '../../utils/seo';
 
 export async function getStaticPaths() {
   const allArticles = await getFreshPublishedNews();
@@ -23,6 +24,7 @@ export async function getStaticPaths() {
 
 const { pageData } = Astro.props;
 const currentPage = pageData.page;
+const siteBase = (Astro.site?.toString() || 'https://marketlens.in').replace(/\/$/, '');
 const prevHref = currentPage === 2 ? '/latest' : `/latest/${currentPage - 1}`;
 const nextHref = pageData.hasNext ? `/latest/${currentPage + 1}` : null;
 
@@ -35,8 +37,12 @@ const breadcrumbs = [
 
 <BaseLayout
   title={`Latest Financial News — Page ${currentPage}`}
-  description={`Page ${currentPage} of MarketLens financial and business news from the latest 72 hours.`}
+  description={`Page ${currentPage} of MarketLens Indian stock market, regulatory, and global financial news from the latest 72 hours.`}
   canonicalPath={`/latest/${currentPage}`}
+  pageType="CollectionPage"
+  jsonLd={buildBreadcrumbJsonLd(breadcrumbs, siteBase)}
+  prevUrl={prevHref}
+  nextUrl={nextHref || undefined}
 >
   <div class="container">
     <Breadcrumbs items={breadcrumbs} />

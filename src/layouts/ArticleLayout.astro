@@ -5,8 +5,8 @@ import ShareButtons from '../components/ShareButtons.astro';
 import AdSlot from '../components/AdSlot.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import { getCategoryBySlug } from '../utils/categories';
-import { formatDateTimeIST, estimateReadingTime } from '../utils/date';
-import { buildArticleJsonLd, buildBreadcrumbJsonLd } from '../utils/seo';
+import { formatDateIST, formatDateTimeIST, estimateReadingTime } from '../utils/date';
+import { buildArticleJsonLd, buildArticleMetaDescription, buildBreadcrumbJsonLd } from '../utils/seo';
 import { isWithinRolling72Hours, type UnifiedArticle } from '../utils/content';
 
 interface Props {
@@ -31,12 +31,19 @@ const breadcrumbs = [
   { name: article.title, url: articleUrl },
 ];
 
+const seoDescription = buildArticleMetaDescription({
+  title: article.title,
+  description: article.description,
+  sourceName: article.sourceName,
+  dateLabel: formatDateIST(article.publishedAt),
+});
+
 const schemas = [
   buildBreadcrumbJsonLd(breadcrumbs, siteBase),
   buildArticleJsonLd({
     type: 'NewsArticle',
     headline: article.title,
-    description: article.description || article.title,
+    description: seoDescription,
     url: articleUrl,
     image: article.image,
     datePublished: article.publishedAt,
@@ -46,16 +53,25 @@ const schemas = [
     siteUrl: siteBase,
     sourceUrl: article.sourceUrl || undefined,
     sourceName: article.sourceName,
+    keywords: article.tags,
+    wordCount: article.wordCount,
+    imageAlt: article.imageAlt,
   }),
 ];
 ---
 
 <BaseLayout
   title={article.title}
-  description={article.description || `${article.title} — Reported via ${article.sourceName} on MarketLens.`}
+  description={seoDescription}
   canonicalPath={articleUrl}
   ogImage={article.image || undefined}
+  ogImageAlt={article.imageAlt || `MarketLens editorial illustration: ${article.title}`}
   ogType="article"
+  publishedTime={article.publishedAt}
+  modifiedTime={article.updatedAt || article.publishedAt}
+  articleSection={category?.name || article.category}
+  articleTags={article.tags}
+  authorName={article.sourceName}
   jsonLd={schemas}
   noindex={article.isSample}
 >
@@ -139,9 +155,9 @@ const schemas = [
 
         {article.kind === 'automated' ? (
           article.editorialStatus === 'enriched' ? (
-            <article class="prose article-editorial-body" aria-label="Full editorial article">
+            <div class="prose article-editorial-body" aria-label="Full editorial article">
               <slot />
-            </article>
+            </div>
           ) : (
             <section class="detailed-summary" aria-labelledby="detailed-summary-heading">
               <h2 id="detailed-summary-heading" class="detailed-summary-heading">

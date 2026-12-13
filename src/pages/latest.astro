@@ -6,12 +6,14 @@ import AdSlot from '../components/AdSlot.astro';
 import { getFreshPublishedNews, getFeedFreshnessMeta, paginateItems } from '../utils/content';
 import { formatDateTimeIST } from '../utils/date';
 import { CATEGORIES } from '../utils/categories';
+import { buildBreadcrumbJsonLd } from '../utils/seo';
 
 const [allArticles, freshness] = await Promise.all([
   getFreshPublishedNews(),
   getFeedFreshnessMeta(),
 ]);
 const pageData = paginateItems(allArticles, 1, 18);
+const siteBase = (Astro.site?.toString() || 'https://marketlens.in').replace(/\/$/, '');
 
 const breadcrumbs = [
   { name: 'Home', url: '/' },
@@ -20,9 +22,12 @@ const breadcrumbs = [
 ---
 
 <BaseLayout
-  title="Latest Financial & Business News"
-  description="Newest Indian financial news, regulatory announcements, IPO filings, corporate developments, and macroeconomy coverage on MarketLens."
+  title="Latest Stock Market & Financial News India"
+  description="Latest Indian stock market news, NSE and BSE regulatory announcements, IPO updates India, corporate financial news, and global stock market developments on MarketLens."
   canonicalPath="/latest"
+  pageType="CollectionPage"
+  jsonLd={buildBreadcrumbJsonLd(breadcrumbs, siteBase)}
+  nextUrl={pageData.totalPages > 1 ? '/latest/2' : undefined}
 >
   <div class="container">
     <Breadcrumbs items={breadcrumbs} />

@@ -89,8 +89,14 @@ test('all built HTML pages have SEO metadata, accessibility landmarks, no broken
   const brokenLinks = [];
 
   for (const file of htmlFiles) {
-    const html = await fs.readFile(file, 'utf8');
     const rel = path.relative(DIST_DIR, file);
+    // Google Search Console static verification files must remain plain single-line text without layout markup
+    if (/^google[a-f0-9]+\.html$/i.test(path.basename(file))) {
+      const token = (await fs.readFile(file, 'utf8')).trim();
+      assert.ok(token.startsWith('google-site-verification: '), `${rel} invalid verification content`);
+      continue;
+    }
+    const html = await fs.readFile(file, 'utf8');
 
     assert.ok(html.includes('<html lang="en-IN">'), `${rel} missing lang="en-IN"`);
     assert.ok(/<title>[^<]+<\/title>/.test(html), `${rel} missing <title>`);

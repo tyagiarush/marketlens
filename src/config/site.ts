@@ -12,7 +12,7 @@ export const SITE_CONFIG = {
   name: 'MarketLens',
   tagline: 'Markets, Explained Clearly.',
   description:
-    'Free Indian stock market news, global market context, IPO updates, company results, and beginner-friendly financial explainers.',
+    'Free Indian stock market news, NSE & BSE updates, Nifty 50 and Sensex context, IPO news India, corporate financial filings, global market news, and investor guides.',
   locale: 'en_IN',
   language: 'en-IN',
   contactEmail: contactEmailEnv,

@@ -2,8 +2,10 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { SITE_CONFIG } from '../config/site';
+import { buildBreadcrumbJsonLd } from '../utils/seo';
 
 const contactEmail = SITE_CONFIG.contactEmail || 'tyagiarush61@gmail.com';
+const siteBase = (Astro.site?.toString() || 'https://marketlens.in').replace(/\/$/, '');
 
 const breadcrumbs = [
   { name: 'Home', url: '/' },
@@ -15,6 +17,8 @@ const breadcrumbs = [
   title="Contact Us"
   description="Contact the MarketLens editorial team for general inquiries, feedback and suggestions, news corrections, or business and partnership inquiries."
   canonicalPath="/contact"
+  pageType="ContactPage"
+  jsonLd={buildBreadcrumbJsonLd(breadcrumbs, siteBase)}
 >
   <div class="container article-container">
     <Breadcrumbs items={breadcrumbs} />

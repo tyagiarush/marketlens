@@ -2,6 +2,7 @@ export interface CategoryDef {
   slug: string;
   name: string;
   shortName: string;
+  seoTitle?: string;
   description: string;
   image: string;
   imageAlt: string;
@@ -16,8 +17,9 @@ export const CATEGORIES: CategoryDef[] = [
     slug: 'indian-stock-market',
     name: 'Indian Markets',
     shortName: 'Indian Markets',
+    seoTitle: 'Indian Stock Market News — NSE, BSE, SEBI & Nifty 50 Context',
     description:
-      'News on NSE, BSE, SEBI circulars, RBI policy, Indian market structure, institutional developments, and regulatory updates.',
+      'Latest Indian stock market news, NSE and BSE market updates, Nifty 50 and Sensex context, SEBI circulars, RBI policy, and institutional disclosures.',
     image: '/images/category-indian-markets.svg',
     imageAlt: 'Editorial illustration representing Indian financial markets',
   },
@@ -25,8 +27,9 @@ export const CATEGORIES: CategoryDef[] = [
     slug: 'global-stock-market',
     name: 'Global Markets',
     shortName: 'Global Markets',
+    seoTitle: 'Global Stock Market News — Federal Reserve, US SEC, ECB & BoE Updates',
     description:
-      'US, European, UK, Australian, and global central bank decisions, SEC/FCA regulation, monetary policy, and international markets.',
+      'Global stock market news, Federal Reserve, US SEC, European Central Bank, and Bank of England policy announcements affecting international markets.',
     image: '/images/category-global-markets.svg',
     imageAlt: 'Editorial global trade and business network illustration',
   },
@@ -34,8 +37,9 @@ export const CATEGORIES: CategoryDef[] = [
     slug: 'ipo-news',
     name: 'IPO News',
     shortName: 'IPO',
+    seoTitle: 'IPO News India — Mainboard & SME IPO Updates, DRHP Filings & SEBI Approvals',
     description:
-      'Upcoming mainboard and SME IPOs in India, DRHP filings, SEBI approvals, and corporate listing updates.',
+      'Indian IPO updates covering mainboard and SME public issues, SEBI DRHP filings, allotment basics, and corporate listing announcements.',
     image: '/images/category-ipo.svg',
     imageAlt: 'Minimalist architectural illustration representing initial public offerings',
   },
@@ -43,8 +47,9 @@ export const CATEGORIES: CategoryDef[] = [
     slug: 'company-results',
     name: 'Corporate Results',
     shortName: 'Corporate Results',
+    seoTitle: 'Company Financial News & Corporate Results India — Quarterly Filings',
     description:
-      'Quarterly earnings commentary, revenue trends, operating margins, and management outlook from listed companies.',
+      'Quarterly financial results commentary, revenue and margin analysis, annual reports, and official corporate disclosures from listed companies.',
     image: '/images/category-results.svg',
     imageAlt: 'Editorial corporate results ledger and filing compliance illustration',
   },
@@ -52,8 +57,9 @@ export const CATEGORIES: CategoryDef[] = [
     slug: 'banking-and-finance',
     name: 'Banking & Finance',
     shortName: 'Banking',
+    seoTitle: 'Banking & Finance News India — RBI Policy, Banks & NBFC Regulations',
     description:
-      'Coverage of Indian banks, NBFCs, RBI monetary policy, credit trends, and financial sector regulation.',
+      'Coverage of Indian banks, NBFCs, Reserve Bank of India (RBI) monetary policy, regulatory directions, credit trends, and financial sector updates.',
     image: '/images/category-banking.svg',
     imageAlt: 'Minimalist pillar and ledger motif representing banking and finance',
   },
@@ -61,8 +67,9 @@ export const CATEGORIES: CategoryDef[] = [
     slug: 'business-news',
     name: 'Business',
     shortName: 'Business',
+    seoTitle: 'Indian Business & Corporate News — Exchange Filings, M&A & Governance',
     description:
-      'Corporate strategy, mergers and acquisitions, exchange governance, enforcement actions, and listed company operations.',
+      'Company financial news, corporate strategy, mergers and acquisitions, exchange governance, enforcement actions, and listed company operations.',
     image: '/images/category-business.svg',
     imageAlt: 'Minimalist geometric skyline illustration representing corporate business news',
   },
@@ -70,8 +77,9 @@ export const CATEGORIES: CategoryDef[] = [
     slug: 'economy',
     name: 'Economy',
     shortName: 'Economy',
+    seoTitle: 'Indian & Global Economy News — GDP, CPI Inflation, RBI Policy & Fiscal Updates',
     description:
-      'India GDP growth, CPI inflation, GST collections, trade balance, union budget, and macroeconomic indicators explained.',
+      'India GDP growth, CPI inflation, GST collections, trade balance, government releases, and global macroeconomic policy updates explained clearly.',
     image: '/images/category-economy.svg',
     imageAlt: 'Editorial macroeconomic policy scales and fiscal balance illustration',
   },
@@ -79,8 +87,9 @@ export const CATEGORIES: CategoryDef[] = [
     slug: 'technology-stocks',
     name: 'Technology & IT Sector',
     shortName: 'Technology',
+    seoTitle: 'Technology & Indian IT Sector News — Enterprise Tech, AI & Digital Policy',
     description:
-      'Indian IT services exporters, SaaS companies, digital platforms, semiconductors, and enterprise technology news.',
+      'Indian IT services exporters, enterprise technology, SaaS, semiconductors, cybersecurity, and digital financial infrastructure news.',
     image: '/images/category-tech.svg',
     imageAlt: 'Minimalist circuit and chip motif representing technology sector news',
   },
@@ -88,8 +97,9 @@ export const CATEGORIES: CategoryDef[] = [
     slug: 'mutual-funds-and-etfs',
     name: 'Personal Finance, Mutual Funds & ETFs',
     shortName: 'Personal Finance',
+    seoTitle: 'Mutual Funds, ETFs & Personal Finance Guides India',
     description:
-      'SIP trends, index funds, ETFs, AMFI monthly flows, expense ratios, and retail investing insights.',
+      'SIP trends, index funds, ETFs, AMFI disclosures, expense ratios, and investor education for long-term retail investing in India.',
     image: '/images/category-funds.svg',
     imageAlt: 'Minimalist layered portfolio graphic representing mutual funds and personal finance',
   },
@@ -97,8 +107,9 @@ export const CATEGORIES: CategoryDef[] = [
     slug: 'cryptocurrency',
     name: 'Digital Assets & Regulation',
     shortName: 'Digital Assets',
+    seoTitle: 'Digital Assets & VDA Regulatory News India',
     description:
-      'Digital asset regulation, taxation rules in India, and institutional blockchain developments reported neutrally.',
+      'Virtual digital asset regulation, taxation rules in India, and institutional blockchain policy developments reported factually.',
     image: '/images/category-crypto.svg',
     imageAlt: 'Minimalist cryptographic node illustration representing digital asset news',
   },
@@ -149,7 +160,8 @@ export const TOPIC_CATEGORY_ALIASES: CategoryDef[] = [
     slug: 'companies',
     name: 'Companies',
     shortName: 'Companies',
-    description: 'Company announcements, corporate governance, M&A, enforcement actions, and quarterly business performance.',
+    seoTitle: 'Company Financial News & Corporate Developments India',
+    description: 'Company financial news, corporate governance, M&A, enforcement actions, and quarterly business performance.',
     image: '/images/category-business.svg',
     imageAlt: 'Minimalist geometric skyline illustration representing corporate news',
     filterCategories: ['business-news', 'company-results'],
@@ -179,6 +191,7 @@ export const TOPIC_CATEGORY_ALIASES: CategoryDef[] = [
     slug: 'rbi',
     name: 'RBI Updates',
     shortName: 'RBI',
+    seoTitle: 'RBI News & Monetary Policy Updates — Circulars, Repo Rate & Banking Rules',
     description: 'Official Reserve Bank of India monetary policy statements, circulars, and banking regulations.',
     image: '/images/topic-rbi.svg',
     imageAlt: 'Original illustration representing Reserve Bank of India monetary policy announcements',
@@ -189,6 +202,7 @@ export const TOPIC_CATEGORY_ALIASES: CategoryDef[] = [
     slug: 'sebi',
     name: 'SEBI Updates',
     shortName: 'SEBI',
+    seoTitle: 'SEBI Updates — Circulars, IPO Approvals & Market Regulation Orders',
     description: 'Official Securities and Exchange Board of India circulars, governance norms, and IPO regulations.',
     image: '/images/topic-sebi.svg',
     imageAlt: 'Original illustration representing SEBI regulatory updates',

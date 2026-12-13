@@ -4,8 +4,10 @@ import ArticleCard from '../components/ArticleCard.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import OfficialDisclosures from '../components/OfficialDisclosures.astro';
 import { getFreshPublishedNews, getLearnGuides, filterArticlesByCategoryDef, getLearnGuidesForCategory } from '../utils/content';
+import { buildBreadcrumbJsonLd } from '../utils/seo';
 
 const [allArticles, learnGuides] = await Promise.all([getFreshPublishedNews(), getLearnGuides()]);
+const siteBase = (Astro.site?.toString() || 'https://marketlens.in').replace(/\/$/, '');
 const companyDef = {
   slug: 'companies',
   filterCategories: ['business-news', 'company-results', 'banking-and-finance', 'technology-stocks', 'ipo-news'],
@@ -23,9 +25,11 @@ const breadcrumbs = [
 ---
 
 <BaseLayout
-  title="Companies — Corporate Announcements, Quarterly Results & Filings"
-  description="Company announcements, corporate developments, quarterly results commentary, annual reports, M&A, IPO updates, and official regulatory disclosures on MarketLens."
+  title="Company Financial News & Corporate Filings India — NSE, BSE Disclosures"
+  description="Company financial news, NSE and BSE corporate announcements, quarterly results commentary, annual report highlights, M&A, Indian IPO updates, and regulatory disclosures on MarketLens."
   canonicalPath="/stocks"
+  pageType="CollectionPage"
+  jsonLd={buildBreadcrumbJsonLd(breadcrumbs, siteBase)}
 >
   <div class="container">
     <Breadcrumbs items={breadcrumbs} />

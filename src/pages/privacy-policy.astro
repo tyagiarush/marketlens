@@ -2,7 +2,9 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { SITE_CONFIG } from '../config/site';
+import { buildBreadcrumbJsonLd } from '../utils/seo';
 
+const siteBase = (Astro.site?.toString() || 'https://marketlens.in').replace(/\/$/, '');
 const breadcrumbs = [
   { name: 'Home', url: '/' },
   { name: 'Privacy Policy', url: '/privacy-policy' },
@@ -13,6 +15,7 @@ const breadcrumbs = [
   title="Privacy Policy"
   description="Privacy Policy for MarketLens, covering analytics, local browser preferences, and third-party advertising cookie disclosures."
   canonicalPath="/privacy-policy"
+  jsonLd={buildBreadcrumbJsonLd(breadcrumbs, siteBase)}
 >
   <div class="container article-container">
     <Breadcrumbs items={breadcrumbs} />

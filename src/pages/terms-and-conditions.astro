@@ -2,7 +2,9 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { SITE_CONFIG } from '../config/site';
+import { buildBreadcrumbJsonLd } from '../utils/seo';
 
+const siteBase = (Astro.site?.toString() || 'https://marketlens.in').replace(/\/$/, '');
 const breadcrumbs = [
   { name: 'Home', url: '/' },
   { name: 'Terms and Conditions', url: '/terms-and-conditions' },
@@ -13,6 +15,7 @@ const breadcrumbs = [
   title="Terms and Conditions"
   description="Terms and Conditions governing use of the MarketLens financial news and educational website."
   canonicalPath="/terms-and-conditions"
+  jsonLd={buildBreadcrumbJsonLd(breadcrumbs, siteBase)}
 >
   <div class="container article-container">
     <Breadcrumbs items={breadcrumbs} />
