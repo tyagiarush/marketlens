@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-13T15:35:01.466Z",
+  "updatedAt": "2026-12-14T03:50:01.937Z",
   "totalImages": 80,
   "images": [
     {
@@ -307,9 +307,15 @@
       "attribution": "Dietmar Rabich (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Wall_Street_--_2012_--_6614.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-12T20:27:33.649Z",
-      "usageCount": 7,
+      "lastUsedAt": "2026-12-14T03:50:01.937Z",
+      "usageCount": 8,
       "usedInArticles": [
+        {
+          "articleId": "730e157e536c",
+          "slug": "2026-12-14-self-regulatory-organizations-miax-pearl-llc-notice-of-filin-730e15",
+          "batchId": "batch-2026-12-14T035001-e64d69",
+          "assignedAt": "2026-12-14T03:50:01.937Z"
+        },
         {
           "articleId": "76bf9d72183a",
           "slug": "2026-12-11-statement-on-proposed-amendments-to-short-position-and-secur-76bf9d",
@@ -393,9 +399,15 @@
       "attribution": "Anne and David (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:HSBC_Bank_Interior_Carved_Columns.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-13T15:35:01.466Z",
-      "usageCount": 10,
+      "lastUsedAt": "2026-12-14T03:50:01.937Z",
+      "usageCount": 11,
       "usedInArticles": [
+        {
+          "articleId": "e02a7f2ee9d0",
+          "slug": "2026-12-14-off-channel-communications-safe-harbor-for-investment-advise-e02a7f",
+          "batchId": "batch-2026-12-14T035001-e64d69",
+          "assignedAt": "2026-12-14T03:50:01.937Z"
+        },
         {
           "articleId": "51fb74beee8e",
           "slug": "2026-12-10-reserve-bank-of-india-rural-co-operative-banks-credit-facili-51fb74",
@@ -448,12 +460,6 @@
           "articleId": "f3caf8e41ec9",
           "slug": "2026-12-07-india-bonds-seen-rising-as-treasury-yields-dip-on-weak-us-da-f3caf8",
           "batchId": "2026-12-07T08:35",
-          "assignedAt": "2026-12-07T08:44:21.468Z"
-        },
-        {
-          "articleId": "fcc8fd71e1f0",
-          "slug": "2026-12-05-gold-price-fall-banks-seek-sudden-margin-payments-from-gold-fcc8fd",
-          "batchId": "2026-12-06T19:59",
           "assignedAt": "2026-12-07T08:44:21.468Z"
         }
       ],
@@ -2134,9 +2140,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-12T20:27:33.649Z",
-      "usageCount": 5,
+      "lastUsedAt": "2026-12-14T03:50:01.937Z",
+      "usageCount": 6,
       "usedInArticles": [
+        {
+          "articleId": "4dda7ea75eb2",
+          "slug": "2026-12-14-self-regulatory-organizations-cboe-edgx-exchange-inc-notice-4dda7e",
+          "batchId": "batch-2026-12-14T035001-e64d69",
+          "assignedAt": "2026-12-14T03:50:01.937Z"
+        },
         {
           "articleId": "019297dec88c",
           "slug": "2026-12-10-statement-on-the-off-channel-communications-safe-harbor-and-019297",
@@ -2207,9 +2219,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-12T20:27:33.649Z",
-      "usageCount": 5,
+      "lastUsedAt": "2026-12-14T03:50:01.937Z",
+      "usageCount": 6,
       "usedInArticles": [
+        {
+          "articleId": "b8103f205e06",
+          "slug": "2026-12-14-self-regulatory-organizations-financial-industry-regulatory-b8103f",
+          "batchId": "batch-2026-12-14T035001-e64d69",
+          "assignedAt": "2026-12-14T03:50:01.937Z"
+        },
         {
           "articleId": "e73620ffd7ec",
           "slug": "2026-12-11-a-corp-fin-story-e73620",
@@ -2280,9 +2298,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-12T20:27:33.649Z",
-      "usageCount": 5,
+      "lastUsedAt": "2026-12-14T03:50:01.937Z",
+      "usageCount": 6,
       "usedInArticles": [
+        {
+          "articleId": "7435f5c9eea7",
+          "slug": "2026-12-14-agency-information-collection-activities-submission-for-omb-7435f5",
+          "batchId": "batch-2026-12-14T035001-e64d69",
+          "assignedAt": "2026-12-14T03:50:01.937Z"
+        },
         {
           "articleId": "868643932263",
           "slug": "2026-12-09-clear-eyes-full-hearts-ambitious-agenda-868643",
@@ -2353,9 +2377,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-12T20:27:33.649Z",
-      "usageCount": 4,
+      "lastUsedAt": "2026-12-14T03:50:01.937Z",
+      "usageCount": 5,
       "usedInArticles": [
+        {
+          "articleId": "b3cc93e93194",
+          "slug": "2026-12-14-self-regulatory-organizations-24x-national-exchange-llc-noti-b3cc93",
+          "batchId": "batch-2026-12-14T035001-e64d69",
+          "assignedAt": "2026-12-14T03:50:01.937Z"
+        },
         {
           "articleId": "3a4dbb68ec52",
           "slug": "2026-12-11-agency-information-collection-activities-submission-for-omb-3a4dbb",
@@ -2741,9 +2771,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-14T03:50:01.937Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "95a76d4ed160",
+          "slug": "2026-12-14-self-regulatory-organizations-investors-exchange-llc-notice-95a76d",
+          "batchId": "batch-2026-12-14T035001-e64d69",
+          "assignedAt": "2026-12-14T03:50:01.937Z"
+        },
         {
           "articleId": "9e9e053f72a8",
           "slug": "2026-12-08-self-regulatory-organizations-the-nasdaq-stock-market-llc-no-9e9e05",
@@ -2776,9 +2812,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-14T03:50:01.937Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "70851329d4f8",
+          "slug": "2026-12-14-2027-terrorism-risk-insurance-program-data-call-reporting-ch-708513",
+          "batchId": "batch-2026-12-14T035001-e64d69",
+          "assignedAt": "2026-12-14T03:50:01.937Z"
+        },
         {
           "articleId": "d0aeeb3cffbf",
           "slug": "2026-12-08-self-regulatory-organizations-nyse-texas-inc-notice-of-filin-d0aeeb",
@@ -2812,9 +2854,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-14T03:50:01.937Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "294b0ebfe5cd",
+          "slug": "2026-12-14-crescent-capital-bdc-inc-et-al-294b0e",
+          "batchId": "batch-2026-12-14T035001-e64d69",
+          "assignedAt": "2026-12-14T03:50:01.937Z"
+        },
         {
           "articleId": "17c2a4476b7b",
           "slug": "2026-12-08-self-regulatory-organizations-the-depository-trust-company-n-17c2a4",
@@ -2848,9 +2896,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-14T03:50:01.937Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "3f631f3b7ae3",
+          "slug": "2026-12-14-sunshine-act-meetings-3f631f",
+          "batchId": "batch-2026-12-14T035001-e64d69",
+          "assignedAt": "2026-12-14T03:50:01.937Z"
+        },
         {
           "articleId": "8494b8e89fdb",
           "slug": "2026-12-08-imposition-of-special-measure-prohibiting-certain-transmitta-8494b8",
