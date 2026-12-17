@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-17T05:58:55.426Z",
+  "updatedAt": "2026-12-17T15:08:46.287Z",
   "totalImages": 80,
   "images": [
     {
@@ -132,9 +132,15 @@
       "attribution": "Federalreserve (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-17T05:58:55.426Z",
-      "usageCount": 9,
+      "lastUsedAt": "2026-12-17T15:08:46.287Z",
+      "usageCount": 10,
       "usedInArticles": [
+        {
+          "articleId": "3e3745dbc2b7",
+          "slug": "2026-12-17-regulation-a-extensions-of-credit-by-federal-reserve-banks-3e3745",
+          "batchId": "batch-2026-12-17T150846-e12e6c",
+          "assignedAt": "2026-12-17T15:08:46.287Z"
+        },
         {
           "articleId": "86c4ab8f0464",
           "slug": "2026-12-16-formations-of-acquisitions-by-and-mergers-of-bank-holding-co-86c4ab",
@@ -229,9 +235,15 @@
       "attribution": "Niyantha Shekhar (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-15T19:36:58.922Z",
-      "usageCount": 9,
+      "lastUsedAt": "2026-12-17T15:08:46.287Z",
+      "usageCount": 10,
       "usedInArticles": [
+        {
+          "articleId": "8d55b1fb011e",
+          "slug": "2026-12-15-settlement-order-in-the-matter-of-aavishkaar-india-micro-ven-8d55b1",
+          "batchId": "batch-2026-12-17T150846-e12e6c",
+          "assignedAt": "2026-12-17T15:08:46.287Z"
+        },
         {
           "articleId": "3bc77b67e1c3",
           "slug": "2026-12-13-appeal-no-7186-of-2026-filed-by-keshav-3bc77b",
@@ -325,9 +337,15 @@
       "attribution": "Dietmar Rabich (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Wall_Street_--_2012_--_6614.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-17T05:58:55.426Z",
-      "usageCount": 10,
+      "lastUsedAt": "2026-12-17T15:08:46.287Z",
+      "usageCount": 11,
       "usedInArticles": [
+        {
+          "articleId": "ad17888eecc1",
+          "slug": "2026-12-17-wisdomtree-private-markets-innovation-fund-i-et-al-ad1788",
+          "batchId": "batch-2026-12-17T150846-e12e6c",
+          "assignedAt": "2026-12-17T15:08:46.287Z"
+        },
         {
           "articleId": "de03c936d8f1",
           "slug": "2026-12-16-statement-on-onchain-lending-pools-de03c9",
@@ -381,12 +399,6 @@
           "slug": "2026-12-07-us-stocks-begin-23-hour-trading-in-new-era-for-wall-street-573554",
           "batchId": "2026-12-07T08:35",
           "assignedAt": "2026-12-07T08:44:21.468Z"
-        },
-        {
-          "articleId": "a8737046e45f",
-          "slug": "2026-12-06-wall-street-s-23-hour-trading-shift-opportunity-or-a-risky-b-a87370",
-          "batchId": "2026-12-06T19:59",
-          "assignedAt": "2026-12-07T08:44:21.468Z"
         }
       ],
       "region": "Global",
@@ -429,9 +441,15 @@
       "attribution": "Anne and David (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:HSBC_Bank_Interior_Carved_Columns.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-17T05:58:55.426Z",
-      "usageCount": 13,
+      "lastUsedAt": "2026-12-17T15:08:46.287Z",
+      "usageCount": 14,
       "usedInArticles": [
+        {
+          "articleId": "f2c36ca2b40e",
+          "slug": "2026-12-17-transcript-of-the-governor-s-pooled-broadcast-interview-give-f2c36c",
+          "batchId": "batch-2026-12-17T150846-e12e6c",
+          "assignedAt": "2026-12-17T15:08:46.287Z"
+        },
         {
           "articleId": "e827141bfe0a",
           "slug": "2026-12-15-reserve-bank-of-india-local-area-banks-branch-authorisation-e82714",
@@ -485,12 +503,6 @@
           "slug": "2026-12-03-update-to-notice-of-financial-institutions-for-which-the-fed-ee64a2",
           "batchId": "batch-2026-12-08T184738-bdd39b",
           "assignedAt": "2026-12-08T18:47:38.319Z"
-        },
-        {
-          "articleId": "92ff0d8a2d3f",
-          "slug": "2026-11-26-payments-systems-memorandum-of-understanding-92ff0d",
-          "batchId": "batch-2026-12-08T181421-27e447",
-          "assignedAt": "2026-12-08T18:14:21.736Z"
         }
       ],
       "region": "Neutral",
@@ -620,9 +632,15 @@
       "attribution": "Rakesh from Bangalore (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bandra_Kurla_Complex_2006.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-15T19:36:58.922Z",
-      "usageCount": 10,
+      "lastUsedAt": "2026-12-17T15:08:46.287Z",
+      "usageCount": 11,
       "usedInArticles": [
+        {
+          "articleId": "cec1dc5db799",
+          "slug": "2026-12-16-appeal-no-7187-of-2026-filed-by-akshay-naresh-sikchi-cec1dc",
+          "batchId": "batch-2026-12-17T150846-e12e6c",
+          "assignedAt": "2026-12-17T15:08:46.287Z"
+        },
         {
           "articleId": "40c098f65e26",
           "slug": "2026-12-14-review-of-periodic-reporting-format-for-credit-rating-agenci-40c098",
@@ -675,12 +693,6 @@
           "articleId": "008035a2aff4",
           "slug": "2026-12-02-additional-measures-to-strengthen-business-continuity-plan-b-008035",
           "batchId": "2026-12-06T20:09",
-          "assignedAt": "2026-12-07T08:44:21.468Z"
-        },
-        {
-          "articleId": "dd8371ad7b3a",
-          "slug": "2026-12-06-uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-w-dd8371",
-          "batchId": "2026-12-06T19:59",
           "assignedAt": "2026-12-07T08:44:21.468Z"
         }
       ],
@@ -2010,9 +2022,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-15T19:36:58.922Z",
-      "usageCount": 3,
+      "lastUsedAt": "2026-12-17T15:08:46.287Z",
+      "usageCount": 4,
       "usedInArticles": [
+        {
+          "articleId": "d99fc6599906",
+          "slug": "2026-12-17-christine-lagarde-boris-vuj-i-monetary-policy-statement-d99fc6",
+          "batchId": "batch-2026-12-17T150846-e12e6c",
+          "assignedAt": "2026-12-17T15:08:46.287Z"
+        },
         {
           "articleId": "1697881b7e49",
           "slug": "2026-12-14-ecb-selects-design-for-new-euro-banknotes-169788",
@@ -2068,9 +2086,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-15T19:36:58.922Z",
-      "usageCount": 3,
+      "lastUsedAt": "2026-12-17T15:08:46.287Z",
+      "usageCount": 4,
       "usedInArticles": [
+        {
+          "articleId": "faf1d5b3f20c",
+          "slug": "2026-12-17-monetary-policy-decisions-faf1d5",
+          "batchId": "batch-2026-12-17T150846-e12e6c",
+          "assignedAt": "2026-12-17T15:08:46.287Z"
+        },
         {
           "articleId": "ae3104d2fbcd",
           "slug": "2026-12-14-ecb-adopts-opinions-on-appointment-of-its-future-president-a-ae3104",
@@ -2128,9 +2152,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-12T20:27:33.649Z",
-      "usageCount": 3,
+      "lastUsedAt": "2026-12-17T15:08:46.287Z",
+      "usageCount": 4,
       "usedInArticles": [
+        {
+          "articleId": "797f38d15381",
+          "slug": "2026-12-17-exchange-of-letters-between-the-governor-and-the-chancellor-797f38",
+          "batchId": "batch-2026-12-17T150846-e12e6c",
+          "assignedAt": "2026-12-17T15:08:46.287Z"
+        },
         {
           "articleId": "2e6fa1541d94",
           "slug": "2026-12-09-first-meeting-of-the-systemic-resilience-council-2e6fa1",
@@ -2188,9 +2218,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-17T05:58:55.426Z",
-      "usageCount": 8,
+      "lastUsedAt": "2026-12-17T15:08:46.287Z",
+      "usageCount": 9,
       "usedInArticles": [
+        {
+          "articleId": "9e2b4bb945b0",
+          "slug": "2026-12-17-self-regulatory-organizations-investors-exchange-llc-notice-9e2b4b",
+          "batchId": "batch-2026-12-17T150846-e12e6c",
+          "assignedAt": "2026-12-17T15:08:46.287Z"
+        },
         {
           "articleId": "3370ac5841ef",
           "slug": "2026-12-16-agency-information-collection-activities-proposed-collection-3370ac",
@@ -2279,9 +2315,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-17T05:58:55.426Z",
-      "usageCount": 8,
+      "lastUsedAt": "2026-12-17T15:08:46.287Z",
+      "usageCount": 9,
       "usedInArticles": [
+        {
+          "articleId": "49cda9688766",
+          "slug": "2026-12-17-self-regulatory-organizations-texas-stock-exchange-llc-notic-49cda9",
+          "batchId": "batch-2026-12-17T150846-e12e6c",
+          "assignedAt": "2026-12-17T15:08:46.287Z"
+        },
         {
           "articleId": "ed77d9066bc3",
           "slug": "2026-12-16-self-regulatory-organizations-nyse-arca-inc-notice-of-filing-ed77d9",
@@ -2370,9 +2412,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-17T05:58:55.426Z",
-      "usageCount": 8,
+      "lastUsedAt": "2026-12-17T15:08:46.287Z",
+      "usageCount": 9,
       "usedInArticles": [
+        {
+          "articleId": "0adb219d14c4",
+          "slug": "2026-12-17-self-regulatory-organizations-the-nasdaq-stock-market-llc-no-0adb21",
+          "batchId": "batch-2026-12-17T150846-e12e6c",
+          "assignedAt": "2026-12-17T15:08:46.287Z"
+        },
         {
           "articleId": "dedaf73397f7",
           "slug": "2026-12-16-self-regulatory-organizations-nyse-american-llc-notice-of-fi-dedaf7",
@@ -2461,9 +2509,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-17T05:58:55.426Z",
-      "usageCount": 7,
+      "lastUsedAt": "2026-12-17T15:08:46.287Z",
+      "usageCount": 8,
       "usedInArticles": [
+        {
+          "articleId": "85eee8b78be5",
+          "slug": "2026-12-17-self-regulatory-organizations-nasdaq-phlx-llc-notice-of-fili-85eee8",
+          "batchId": "batch-2026-12-17T150846-e12e6c",
+          "assignedAt": "2026-12-17T15:08:46.287Z"
+        },
         {
           "articleId": "1c89645414a1",
           "slug": "2026-12-16-self-regulatory-organizations-nyse-national-inc-notice-of-fi-1c8964",
@@ -2609,9 +2663,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-17T05:58:55.426Z",
-      "usageCount": 9,
+      "lastUsedAt": "2026-12-17T15:08:46.287Z",
+      "usageCount": 10,
       "usedInArticles": [
+        {
+          "articleId": "ae248f808d9e",
+          "slug": "2026-12-15-settlement-order-in-the-matter-of-stakeboat-capital-trust-ii-ae248f",
+          "batchId": "batch-2026-12-17T150846-e12e6c",
+          "assignedAt": "2026-12-17T15:08:46.287Z"
+        },
         {
           "articleId": "fc179a653f09",
           "slug": "2026-12-15-framework-for-electronic-gold-receipts-and-standard-operatin-fc179a",
@@ -2707,9 +2767,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-15T19:36:58.922Z",
-      "usageCount": 5,
+      "lastUsedAt": "2026-12-17T15:08:46.287Z",
+      "usageCount": 6,
       "usedInArticles": [
+        {
+          "articleId": "3c0de7e2e2b6",
+          "slug": "2026-12-16-appeal-no-7188-of-2026-filed-by-hemant-chhajer-3c0de7",
+          "batchId": "batch-2026-12-17T150846-e12e6c",
+          "assignedAt": "2026-12-17T15:08:46.287Z"
+        },
         {
           "articleId": "154766ee2a42",
           "slug": "2026-12-13-settlement-order-in-the-matter-of-axis-securities-limited-154766",
@@ -2950,9 +3016,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-14T03:50:01.937Z",
-      "usageCount": 2,
+      "lastUsedAt": "2026-12-17T15:08:46.287Z",
+      "usageCount": 3,
       "usedInArticles": [
+        {
+          "articleId": "fbe0878760f2",
+          "slug": "2026-12-17-notice-of-ofac-sanctions-action-fbe087",
+          "batchId": "batch-2026-12-17T150846-e12e6c",
+          "assignedAt": "2026-12-17T15:08:46.287Z"
+        },
         {
           "articleId": "70851329d4f8",
           "slug": "2026-12-14-2027-terrorism-risk-insurance-program-data-call-reporting-ch-708513",
@@ -2992,9 +3064,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-14T03:50:01.937Z",
-      "usageCount": 2,
+      "lastUsedAt": "2026-12-17T15:08:46.287Z",
+      "usageCount": 3,
       "usedInArticles": [
+        {
+          "articleId": "68e32711824c",
+          "slug": "2026-12-17-vaneck-funds-et-al-68e327",
+          "batchId": "batch-2026-12-17T150846-e12e6c",
+          "assignedAt": "2026-12-17T15:08:46.287Z"
+        },
         {
           "articleId": "294b0ebfe5cd",
           "slug": "2026-12-14-crescent-capital-bdc-inc-et-al-294b0e",
@@ -3533,9 +3611,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-12T20:27:33.649Z",
-      "usageCount": 2,
+      "lastUsedAt": "2026-12-17T15:08:46.287Z",
+      "usageCount": 3,
       "usedInArticles": [
+        {
+          "articleId": "458a10809fec",
+          "slug": "2026-12-17-short-position-and-short-activity-reporting-458a10",
+          "batchId": "batch-2026-12-17T150846-e12e6c",
+          "assignedAt": "2026-12-17T15:08:46.287Z"
+        },
         {
           "articleId": "fea61cfe4c16",
           "slug": "2026-12-10-sec-proposes-amendments-to-modernize-investment-adviser-reco-fea61c",
@@ -4061,9 +4145,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-17T15:08:46.287Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "ced9597af6b7",
+          "slug": "2026-12-16-appeal-no-7189-of-2026-filed-by-ajay-singh-ced959",
+          "batchId": "batch-2026-12-17T150846-e12e6c",
+          "assignedAt": "2026-12-17T15:08:46.287Z"
+        },
         {
           "articleId": "4b7fb56e1109",
           "slug": "2026-11-27-decisions-taken-by-the-governing-council-of-the-ecb-in-addit-4b7fb5",
@@ -4214,9 +4304,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-17T15:08:46.287Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "9e12fb99cf23",
+          "slug": "2026-12-17-bank-rate-maintained-at-4-december-2026-monetary-policy-summ-9e12fb",
+          "batchId": "batch-2026-12-17T150846-e12e6c",
+          "assignedAt": "2026-12-17T15:08:46.287Z"
+        },
         {
           "articleId": "92a448b3b213",
           "slug": "2026-11-26-financial-policy-committee-record-november-2026-92a448",
@@ -4249,9 +4345,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-12T20:27:33.649Z",
-      "usageCount": 2,
+      "lastUsedAt": "2026-12-17T15:08:46.287Z",
+      "usageCount": 3,
       "usedInArticles": [
+        {
+          "articleId": "80b87edd4d51",
+          "slug": "2026-12-17-regulation-d-reserve-requirements-of-depository-institutions-80b87e",
+          "batchId": "batch-2026-12-17T150846-e12e6c",
+          "assignedAt": "2026-12-17T15:08:46.287Z"
+        },
         {
           "articleId": "bb6231aae382",
           "slug": "2026-12-10-appeal-no-7183-of-2026-filed-by-sristi-nimodia-bb6231",
