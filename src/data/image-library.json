@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-15T19:36:58.922Z",
+  "updatedAt": "2026-12-17T05:58:55.426Z",
   "totalImages": 80,
   "images": [
     {
@@ -31,9 +31,15 @@
       "attribution": "Anurag Vijay 03 (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_Of_India_-_RBI_Mumbai.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-15T19:36:58.922Z",
-      "usageCount": 12,
+      "lastUsedAt": "2026-12-17T05:58:55.426Z",
+      "usageCount": 13,
       "usedInArticles": [
+        {
+          "articleId": "0ad48016579b",
+          "slug": "2026-12-15-reserve-bank-of-india-small-finance-banks-branch-authorisati-0ad480",
+          "batchId": "batch-2026-12-17T055855-5add77",
+          "assignedAt": "2026-12-17T05:58:55.426Z"
+        },
         {
           "articleId": "95104cf10c66",
           "slug": "2026-12-14-auction-of-government-of-india-dated-securities-95104c",
@@ -87,12 +93,6 @@
           "slug": "2026-12-07-money-market-operations-as-on-december-04-2026-14239d",
           "batchId": "batch-2026-12-07T091238-3a6a4c",
           "assignedAt": "2026-12-07T09:12:38.971Z"
-        },
-        {
-          "articleId": "293e91018f2f",
-          "slug": "2026-12-07-23-hour-us-stock-trading-begins-opportunities-and-risks-for-293e91",
-          "batchId": "2026-12-07T08:35",
-          "assignedAt": "2026-12-07T08:44:21.468Z"
         }
       ],
       "region": "India",
@@ -132,9 +132,15 @@
       "attribution": "Federalreserve (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-15T19:36:58.922Z",
-      "usageCount": 8,
+      "lastUsedAt": "2026-12-17T05:58:55.426Z",
+      "usageCount": 9,
       "usedInArticles": [
+        {
+          "articleId": "86c4ab8f0464",
+          "slug": "2026-12-16-formations-of-acquisitions-by-and-mergers-of-bank-holding-co-86c4ab",
+          "batchId": "batch-2026-12-17T055855-5add77",
+          "assignedAt": "2026-12-17T05:58:55.426Z"
+        },
         {
           "articleId": "f6441516cd0e",
           "slug": "2026-12-15-sunshine-act-meetings-notice-of-meeting-to-be-held-with-less-f64415",
@@ -319,9 +325,15 @@
       "attribution": "Dietmar Rabich (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Wall_Street_--_2012_--_6614.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-15T19:36:58.922Z",
-      "usageCount": 9,
+      "lastUsedAt": "2026-12-17T05:58:55.426Z",
+      "usageCount": 10,
       "usedInArticles": [
+        {
+          "articleId": "de03c936d8f1",
+          "slug": "2026-12-16-statement-on-onchain-lending-pools-de03c9",
+          "batchId": "batch-2026-12-17T055855-5add77",
+          "assignedAt": "2026-12-17T05:58:55.426Z"
+        },
         {
           "articleId": "8226eb1011fa",
           "slug": "2026-12-15-self-regulatory-organizations-nasdaq-phlx-llc-notice-of-fili-8226eb",
@@ -417,9 +429,15 @@
       "attribution": "Anne and David (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:HSBC_Bank_Interior_Carved_Columns.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-15T19:36:58.922Z",
-      "usageCount": 12,
+      "lastUsedAt": "2026-12-17T05:58:55.426Z",
+      "usageCount": 13,
       "usedInArticles": [
+        {
+          "articleId": "e827141bfe0a",
+          "slug": "2026-12-15-reserve-bank-of-india-local-area-banks-branch-authorisation-e82714",
+          "batchId": "batch-2026-12-17T055855-5add77",
+          "assignedAt": "2026-12-17T05:58:55.426Z"
+        },
         {
           "articleId": "44629ff46743",
           "slug": "2026-12-15-uniform-financial-institutions-rating-system-44629f",
@@ -473,12 +491,6 @@
           "slug": "2026-11-26-payments-systems-memorandum-of-understanding-92ff0d",
           "batchId": "batch-2026-12-08T181421-27e447",
           "assignedAt": "2026-12-08T18:14:21.736Z"
-        },
-        {
-          "articleId": "92a448b3b213",
-          "slug": "2026-11-26-financial-policy-committee-record-november-2026-92a448",
-          "batchId": "batch-2026-12-08T175751-2f47d0",
-          "assignedAt": "2026-12-08T17:57:51.830Z"
         }
       ],
       "region": "Neutral",
@@ -2176,9 +2188,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-15T19:36:58.922Z",
-      "usageCount": 7,
+      "lastUsedAt": "2026-12-17T05:58:55.426Z",
+      "usageCount": 8,
       "usedInArticles": [
+        {
+          "articleId": "3370ac5841ef",
+          "slug": "2026-12-16-agency-information-collection-activities-proposed-collection-3370ac",
+          "batchId": "batch-2026-12-17T055855-5add77",
+          "assignedAt": "2026-12-17T05:58:55.426Z"
+        },
         {
           "articleId": "6aa678f7c48c",
           "slug": "2026-12-15-self-regulatory-organizations-nyse-arca-inc-notice-of-filing-6aa678",
@@ -2261,9 +2279,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-15T19:36:58.922Z",
-      "usageCount": 7,
+      "lastUsedAt": "2026-12-17T05:58:55.426Z",
+      "usageCount": 8,
       "usedInArticles": [
+        {
+          "articleId": "ed77d9066bc3",
+          "slug": "2026-12-16-self-regulatory-organizations-nyse-arca-inc-notice-of-filing-ed77d9",
+          "batchId": "batch-2026-12-17T055855-5add77",
+          "assignedAt": "2026-12-17T05:58:55.426Z"
+        },
         {
           "articleId": "2de38a9d70d8",
           "slug": "2026-12-15-self-regulatory-organizations-nasdaq-ise-llc-notice-of-filin-2de38a",
@@ -2346,9 +2370,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-15T19:36:58.922Z",
-      "usageCount": 7,
+      "lastUsedAt": "2026-12-17T05:58:55.426Z",
+      "usageCount": 8,
       "usedInArticles": [
+        {
+          "articleId": "dedaf73397f7",
+          "slug": "2026-12-16-self-regulatory-organizations-nyse-american-llc-notice-of-fi-dedaf7",
+          "batchId": "batch-2026-12-17T055855-5add77",
+          "assignedAt": "2026-12-17T05:58:55.426Z"
+        },
         {
           "articleId": "c0e7c896c54c",
           "slug": "2026-12-15-self-regulatory-organizations-cboe-c2-exchange-inc-notice-of-c0e7c8",
@@ -2431,9 +2461,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-15T19:36:58.922Z",
-      "usageCount": 6,
+      "lastUsedAt": "2026-12-17T05:58:55.426Z",
+      "usageCount": 7,
       "usedInArticles": [
+        {
+          "articleId": "1c89645414a1",
+          "slug": "2026-12-16-self-regulatory-organizations-nyse-national-inc-notice-of-fi-1c8964",
+          "batchId": "batch-2026-12-17T055855-5add77",
+          "assignedAt": "2026-12-17T05:58:55.426Z"
+        },
         {
           "articleId": "72d36051350e",
           "slug": "2026-12-15-self-regulatory-organizations-investors-exchange-llc-notice-72d360",
@@ -2514,9 +2550,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-12T20:27:33.649Z",
-      "usageCount": 2,
+      "lastUsedAt": "2026-12-17T05:58:55.426Z",
+      "usageCount": 3,
       "usedInArticles": [
+        {
+          "articleId": "db44f869ecaa",
+          "slug": "2026-12-16-sec-charges-investment-adviser-rtw-with-repeat-beneficial-ow-db44f8",
+          "batchId": "batch-2026-12-17T055855-5add77",
+          "assignedAt": "2026-12-17T05:58:55.426Z"
+        },
         {
           "articleId": "f9d627b26fd3",
           "slug": "2026-12-11-federal-reserve-board-issues-enforcement-actions-with-former-f9d627",
@@ -2567,9 +2609,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-15T19:36:58.922Z",
-      "usageCount": 8,
+      "lastUsedAt": "2026-12-17T05:58:55.426Z",
+      "usageCount": 9,
       "usedInArticles": [
+        {
+          "articleId": "fc179a653f09",
+          "slug": "2026-12-15-framework-for-electronic-gold-receipts-and-standard-operatin-fc179a",
+          "batchId": "batch-2026-12-17T055855-5add77",
+          "assignedAt": "2026-12-17T05:58:55.426Z"
+        },
         {
           "articleId": "a17df327f842",
           "slug": "2026-12-13-appeal-no-7185-of-2026-filed-by-radheshyam-kusawaha-a17df3",
@@ -2849,9 +2897,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-15T19:36:58.922Z",
-      "usageCount": 3,
+      "lastUsedAt": "2026-12-17T05:58:55.426Z",
+      "usageCount": 4,
       "usedInArticles": [
+        {
+          "articleId": "b1eeb98def4e",
+          "slug": "2026-12-16-order-approving-public-company-accounting-oversight-board-bu-b1eeb9",
+          "batchId": "batch-2026-12-17T055855-5add77",
+          "assignedAt": "2026-12-17T05:58:55.426Z"
+        },
         {
           "articleId": "5c5df507b196",
           "slug": "2026-12-15-notice-of-ofac-sanctions-actions-5c5df5",
@@ -3884,9 +3938,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-17T05:58:55.426Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "e6278c0b6165",
+          "slug": "2026-12-15-reserve-bank-of-india-rural-co-operative-banks-branch-author-e6278c",
+          "batchId": "batch-2026-12-17T055855-5add77",
+          "assignedAt": "2026-12-17T05:58:55.426Z"
+        },
         {
           "articleId": "041c6705d2a6",
           "slug": "2026-12-01-piero-cipollone-interview-with-the-banker-041c67",
@@ -4418,9 +4478,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-12T20:27:33.649Z",
-      "lastUsedAt": "2026-12-12T20:27:33.649Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-17T05:58:55.426Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "4b7da1cc1783",
+          "slug": "2026-12-16-bowman-cross-currents-in-the-u-s-economy-and-outlook-for-mon-4b7da1",
+          "batchId": "batch-2026-12-17T055855-5add77",
+          "assignedAt": "2026-12-17T05:58:55.426Z"
+        },
         {
           "articleId": "c1bf95fb32cb",
           "slug": "2026-12-09-federal-reserve-issues-fomc-statement-c1bf95",

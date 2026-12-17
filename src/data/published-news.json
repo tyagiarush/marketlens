@@ -1,9 +1,1387 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-15T19:36:58.922Z",
+  "updatedAt": "2026-12-17T05:58:55.426Z",
   "maxItems": 200,
-  "totalItems": 157,
+  "totalItems": 170,
   "items": [
+    {
+      "id": "de03c936d8f1",
+      "slug": "2026-12-16-statement-on-onchain-lending-pools-de03c9",
+      "title": "Statement on Onchain Lending Pools",
+      "summary": "Division of Corporation Finance",
+      "detailedSummary": [
+        "US SEC Speeches & Statements issued this official announcement published on 17 December 2026 covering global business and central bank developments. Key topics referenced in the notice include Cryptocurrency. Because the source RSS feed supplies only the headline and link without a detailed abstract, readers should refer to the original document below for complete details."
+      ],
+      "summaryQuality": "metadata_only",
+      "summaryFingerprint": "b59f31c360ff",
+      "category": "global-stock-market",
+      "tags": [
+        "Cryptocurrency"
+      ],
+      "sourceId": "sec-speeches",
+      "sourceName": "US SEC Speeches & Statements",
+      "sourceUrl": "https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626",
+      "region": "Global",
+      "officialSource": true,
+      "publishedAt": "2026-12-16T20:53:42.000Z",
+      "fetchedAt": "2026-12-17T05:58:55.426Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "global-stock-market",
+        "cryptocurrency"
+      ],
+      "firstSeenAt": "2026-12-17T05:58:55.426Z",
+      "lastProcessedAt": "2026-12-17T05:58:55.426Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 871,
+      "primaryWordCount": 5413,
+      "primaryFactCount": 105,
+      "readingTimeMinutes": 5,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "US SEC Speeches & Statements issued this official announcement on 17 December 2026: \"Statement on Onchain Lending Pools.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to US SEC Speeches & Statements, division of Corporation Finance. The official record specifies that more in this Section Statement Statement on Onchain Lending Pools Division of Corporation Finance Washington D.C. Dec.",
+            "Reporting on the measure shows that 16, 2026 Introduction In continuation of our efforts to provide greater clarity on the application of the federal securities laws to crypto assets, [1] the Division of Corporation Finance is providing its views [2] regarding the activities of crypto asset lending pools, which are crypto applications that utilize smart contracts [3] to enable users [4] to supply or borrow crypto assets."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "As detailed in the filing, specifically, this statement addresses crypto asset lending pools that are designed to pool and lend non-security crypto assets [5] on a permissionless basis [6] through smart contracts. [7] We refer in this statement to such crypto applications as “Lending Pools.” Description of Lending Pools Lending Pools are created and deployed on crypto systems by various parties (each, a “Pool Provider”). Supervisory guidance notes that a separate Lending Pool typically is deployed for each distinct non-security crypto asset type. According to US SEC Speeches & Statements, so, for example, one Lending Pool may be deployed to lend bitcoin, and another Lending Pool may be deployed to lend ether.",
+            "The official record specifies that the non-security crypto assets held in a Lending Pool are isolated from other Lending Pools in that they cannot be reached by, lent through, or lost to any other Lending Pool. Reporting on the measure shows that as such, a Lending Pool does not realize the profits of and is not subject to the losses of other Lending Pools. As detailed in the filing, in a typical Lending Pool, Suppliers supply non-security crypto assets to the Lending Pool, the non-security crypto assets are pooled by a smart contract, [8] and the Lending Pool lends the non-security crypto assets to Borrowers who agree to (1) repay the borrowed non-security crypto assets, (2) provide collateral to secure their promise to repay in the form of a non-security crypto asset that is of a different type from the one borrowed, [9] and (3) pay interest to the Lending Pool in the same form of the non-security crypto asset being borrowed. [10] Interest accrues while the loan is outstanding and is paid upon repayment of the loan, whether in full or in part. [11] The Lending Pool may retain a portion of the interest paid to the Lending Pool to cover expenses and, in some cases, to fund a reserve that protects against losses resulting from defaulted loans and smart contract risks. [12] Upon supplying non-security crypto assets to a Lending Pool, a Supplier is entitled to a pro rata share of the Lending Pool’s total non-security crypto assets (i.e., all supplied and interest-accruing non-security crypto assets). [13] This pro rata share is represented through either newly minted crypto assets (“Pool Tokens”) [14] or a position ledger entry written to a smart contract that matches the Supplier’s wallet address to the Supplier’s pro rata share.",
+            "According to US SEC Speeches & Statements, the typical interest rate Borrowers agree to pay is variable. The official record specifies that the interest rate generally is calculated based on pool utilization, which means that the interest rate increases or decreases depending on the supply and demand dynamics of the Lending Pool: as fewer non-security crypto assets are lent out of the Lending Pool, the interest rate gradually decreases to incentivize borrowing; as more non-security crypto assets are lent out of the Lending Pool, the interest rate gradually increases to incentivize repayment. As detailed in the filing, the collateral that Borrowers provide is locked in a smart contract as security for the borrowed non-security crypto assets.",
+            "Supervisory guidance notes that the value of the collateral that must be supplied varies, but Lending Pools typically are designed to require over-collateralization such that the value of the collateral must be more than 100% of the value of the borrowed non-security crypto assets as of the date of the loan. According to US SEC Speeches & Statements, lending Pools are designed with an origination loan-to-value (“LTV”) ratio for each type of non-security crypto asset that is permitted to serve as collateral. As detailed in the filing, the liquidation LTV ratio is higher than the origination LTV ratio.",
+            "Supervisory guidance notes that for example, if the origination LTV ratio is 75%, the liquidation LTV ratio may be 85%. According to US SEC Speeches & Statements, when the liquidation LTV ratio is reached, an automated liquidation process is triggered through which the collateral is sold and the proceeds conveyed to the Lending Pool to repay the defaulted loan, including any interest-accrued interest (“Collateral Liquidation”). [19] Borrowers can avoid liquidation of their collateral either by repaying the loan (in full or in part) or by providing additional collateral before the liquidation LTV ratio is reached. The official record specifies that collateral Liquidation is designed to incentivize third parties (“Liquidators”) to purchase the collateral. [20] When collateral is liquidated, Liquidators purchase the collateral at a pre-defined discounted value through an automated process."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "More in this Section Statement Statement on Onchain Lending Pools Division of Corporation Finance Washington D.C. Dec.",
+        "Lending Pools also are designed with a target utilization rate, [17] typically around 80%, above which the interest rate will significantly increase to incentivize immediate repayment to prevent liquidity shortages.",
+        "For example, if the origination LTV ratio is 75% for a particular non-security crypto asset, the Borrower must provide collateral with a value of $100 for each $75 of that borrowed non-security crypto asset.",
+        "The effective LTV ratio can fluctuate once the loan is issued, such as from a decrease or increase in the value of the collateral. [18] As such, Lending Pools also are designed with a liquidation LTV ratio, which is a threshold at which point."
+      ],
+      "supportingSources": [
+        {
+          "title": "Statement on Onchain Lending Pools",
+          "sourceName": "US SEC Speeches & Statements",
+          "url": "https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626",
+          "publishedAt": "2026-12-16T20:53:42.000Z",
+          "role": "primary"
+        },
+        {
+          "title": "What Changes When Lending Moves Onchain?",
+          "sourceName": "US SEC Speeches & Statements",
+          "url": "https://www.sec.gov/newsroom/speeches-statements/abero-remarks-blockchain-association-120826",
+          "publishedAt": "2026-12-08T17:00:09.000Z",
+          "role": "related_official"
+        },
+        {
+          "title": "A Corp Fin Story",
+          "sourceName": "US SEC Speeches & Statements",
+          "url": "https://www.sec.gov/newsroom/speeches-statements/moloney-121126-holiday-corp-fin-story-corp-fin-story",
+          "publishedAt": "2026-12-11T17:45:00.000Z",
+          "role": "related_official"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": true,
+        "pdfAttempted": false,
+        "pdfExtracted": false,
+        "supportingCount": 3,
+        "primaryFactCount": 105,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-wall-street-nyse",
+      "image": "/images/photos/wall-street-nyse.webp",
+      "imageType": "photograph",
+      "imageFallback": "/images/category-global-markets.svg",
+      "imageAlt": "Wall Street financial district architecture in New York City — Statement on Onchain Lending Pools",
+      "imageCredit": "Dietmar Rabich (Wikimedia Commons)",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Wall_Street_--_2012_--_6614.jpg",
+      "imageBatchId": "batch-2026-12-17T055855-5add77"
+    },
+    {
+      "id": "db44f869ecaa",
+      "slug": "2026-12-16-sec-charges-investment-adviser-rtw-with-repeat-beneficial-ow-db44f8",
+      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+      "summary": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporat...",
+      "detailedSummary": [
+        "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…"
+      ],
+      "summaryQuality": "brief",
+      "summaryFingerprint": "e83c1c9665a7",
+      "category": "global-stock-market",
+      "tags": [
+        "SEC"
+      ],
+      "sourceId": "sec-press",
+      "sourceName": "US SEC Press Releases",
+      "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+      "region": "Global",
+      "officialSource": true,
+      "publishedAt": "2026-12-16T14:30:24.000Z",
+      "fetchedAt": "2026-12-17T05:58:55.426Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "global-stock-market",
+        "business-news"
+      ],
+      "firstSeenAt": "2026-12-17T05:58:55.426Z",
+      "lastProcessedAt": "2026-12-17T05:58:55.426Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 508,
+      "primaryWordCount": 417,
+      "primaryFactCount": 13,
+      "readingTimeMinutes": 3,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "US SEC Press Releases issued this official announcement on 16 December 2026: \"SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to US SEC Press Releases, the Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…. The official record specifies that more in this Section Press Release SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election For Immediate Release 2026-134 Washington D.C., Dec.",
+            "Reporting on the measure shows that 16, 2026 — The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose or effect of influencing control of the company during a contested election of directors."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "According to the SEC's order, RTW, a longtime Masimo shareholder, twice increased its beneficial ownership of Masimo shares from approximately 2.8 percent to nearly 10 percent in advance of the record dates for Masimo's 2024 annual shareholder meeting. Supervisory guidance notes that RTW acquired the additional shares for the specific purpose of acquiring voting power for a short period of time to support Masimo's chief executive officer and another company-nominated candidate in a contested election of directors. According to US SEC Press Releases, at the same time, RTW established corresponding short positions to fully hedge its economic exposure to the additional shares.",
+            "The official record specifies that after securing the right to vote those shares, RTW unwound its additional positions and returned to its original ownership level. Reporting on the measure shows that the SEC's order finds that RTW employed this strategy twice, including after Masimo postponed its annual meeting and established a new record date. As detailed in the filing, RTW's short-term holdings, the timing of its purchases, and its decision to hedge its economic exposure through short sales demonstrated that its acquisitions were made for the purpose or effect of influencing control of Masimo.",
+            "Supervisory guidance notes that accordingly, RTW was required to file beneficial ownership statements on Schedule 13D but failed to do so. “Shareholders are entitled to know when investors acquire significant stakes for the purpose of influencing corporate control,” said Stacy Bogert, Associate Director of the SEC's Division of Enforcement. “Today’s action sends a strong message about the importance of this requirement.” The SEC's order finds that RTW violated Section 13(d) of the Securities Exchange Act of 1934 and Rule 13d-1 thereunder. According to US SEC Press Releases, without admitting the SEC's findings, RTW agreed to a cease-and-desist order and a civil penalty of $200,000. The official record specifies that RTW previously settled charges with the Commission in 2023 involving violations of beneficial ownership reporting requirements.",
+            "Reporting on the measure shows that as part of this resolution, the Commission considered the remedial measures undertaken by RTW to improve its compliance with beneficial ownership filing requirements. ###."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose….",
+        "Accordingly, RTW was required to file beneficial ownership statements on Schedule 13D but failed to do so. “Shareholders are entitled to know when investors acquire significant stakes for the purpose of influencing corporate control,” said Stacy Bogert, Associate Director of the SEC's Division of Enforcement..",
+        "More in this Section Press Release SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election For Immediate Release 2026-134 Washington D.C., Dec.",
+        "RTW, a longtime Masimo shareholder, twice increased its beneficial ownership of Masimo shares from approximately 2.8 percent to nearly 10 percent in advance of the record dates for Masimo's 2024 annual shareholder meeting."
+      ],
+      "supportingSources": [
+        {
+          "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+          "sourceName": "US SEC Press Releases",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+          "publishedAt": "2026-12-16T14:30:24.000Z",
+          "role": "primary"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": true,
+        "pdfAttempted": false,
+        "pdfExtracted": false,
+        "supportingCount": 1,
+        "primaryFactCount": 13,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-legal-gavel",
+      "image": "/images/photos/legal-gavel.jpg",
+      "imageType": "photograph",
+      "imageFallback": "/images/category-global-markets.svg",
+      "imageAlt": "Wooden courtroom gavel representing financial regulation enforcement and legal rulings — SEC Charges Investment Adviser RTW with Repeat Beneficial Ownersh",
+      "imageCredit": "Photo: Santeri Viinamaki / Wikimedia Commons (CC BY-SA 4.0)",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Wooden_gavel_20170417.jpg",
+      "imageBatchId": "batch-2026-12-17T055855-5add77"
+    },
+    {
+      "id": "4b7da1cc1783",
+      "slug": "2026-12-16-bowman-cross-currents-in-the-u-s-economy-and-outlook-for-mon-4b7da1",
+      "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+      "summary": "Speech At \"Balancing Innovation with Ideals and Integrity: Evolution and Revolution with Lessons from Legacies\" Yale CEO Summit hosted by the Chief Executive Leadership Institute, Yale School of Management, New York,...",
+      "detailedSummary": [
+        "Speech At \"Balancing Innovation with Ideals and Integrity: Evolution and Revolution with Lessons from Legacies\" Yale CEO Summit hosted by the Chief Executive Leadership Institute, Yale School of Management, New York, New York"
+      ],
+      "summaryQuality": "brief",
+      "summaryFingerprint": "c8ee7025c4c0",
+      "category": "economy",
+      "tags": [
+        "Economy"
+      ],
+      "sourceId": "fed-speeches",
+      "sourceName": "US Federal Reserve (Speeches)",
+      "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+      "region": "Global",
+      "officialSource": true,
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "fetchedAt": "2026-12-17T05:58:55.426Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "economy",
+        "global-stock-market",
+        "banking-and-finance"
+      ],
+      "firstSeenAt": "2026-12-17T05:58:55.426Z",
+      "lastProcessedAt": "2026-12-17T05:58:55.426Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 831,
+      "primaryWordCount": 2478,
+      "primaryFactCount": 109,
+      "readingTimeMinutes": 5,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "US Federal Reserve (Speeches) issued this official announcement on 16 December 2026: \"Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to US Federal Reserve (Speeches), speech At \"Balancing Innovation with Ideals and Integrity: Evolution and Revolution with Lessons from Legacies\" Yale CEO Summit hosted by the Chief Executive Leadership Institute, Yale School of Management, New York, New York. The official record specifies that thank you for the invitation to join you today at the Yale CEO Summit.",
+            "Reporting on the measure shows that it is a pleasure to be with so many business leaders."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "As detailed in the filing, conversations with people who live the real economy are especially valuable for me as a policymaker. Supervisory guidance notes that this morning, I will share my outlook for the U.S. economy and monetary policy and provide a brief update on banking conditions. According to US Federal Reserve (Speeches), 1 Economic growth has gained momentum this year, and the labor market has improved.",
+            "The official record specifies that amid rapid technological change and ongoing geopolitical tensions, inflation pressures have persisted and have shown recent signs of broadening. Reporting on the measure shows that bringing inflation down remains my priority. Supervisory guidance notes that update on the Most Recent FOMC Meeting Beginning with the decision at last week's FOMC meeting, the Committee voted to raise the target range for the federal funds rate by 1/4 percentage point, bringing it to 4 to 4-1/4 percent, which I supported.",
+            "According to US Federal Reserve (Speeches), as I mentioned at the outset of my remarks, the labor market has improved since last year, but inflation remains elevated and more persistent than I expected. The official record specifies that it is important that price pressures do not intensify or spread more broadly across the economy. Reporting on the measure shows that as I look ahead, I will be paying close attention to how inflation pressures evolve.",
+            "Supervisory guidance notes that given recent developments, I will also be watching whether the strong pace of SI related investment spending can be sustained. The official record specifies that but economic growth has remained uneven, with interest rate sensitive sectors, like residential and commercial real estate investment, outside of power and data centers, continuing to decline. Reporting on the measure shows that and the recent rise in mortgage rates is dragging down home construction and sales even further.",
+            "As detailed in the filing, labor Market Conditions Labor market conditions have improved since last year, but the data have been volatile and challenging to interpret. Supervisory guidance notes that the unemployment rate edged down further to 4.0 percent in November. According to US Federal Reserve (Speeches), payroll employment ticked down in November after having surprised to the upside in October, but job gains have averaged above last year's anemic pace and have broadened across industries to an extent comparable to 2023.",
+            "The official record specifies that low household survey response rates make the unemployment data harder to interpret and reduce my confidence in their reliability. Reporting on the measure shows that in my view, the unemployment rate overstates the health of the labor market. As detailed in the filing, the job-finding rate remains very low, especially for new labor force entrants, and the share of long-term unemployed workers has moved up significantly.",
+            "Supervisory guidance notes that much of this year's decline in unemployment reflects lower layoffs in sectors that rely on foreign workers rather than a broad pickup in hiring. According to US Federal Reserve (Speeches), that, along with what I hear from business contacts, does not point to broad strength in labor demand. The official record specifies that although relatively stable, the labor market does not appear to be tight, as wage growth has slowed to a modest pace at or even below what would be expected given strong productivity gains.",
+            "Reporting on the measure shows that in other words, labor costs are not what is driving inflation today. As detailed in the filing, some workers appear to be taking on supplemental jobs to make ends meet, as the share of multiple job holders has increased back to levels seen in early 2025 and somewhat above pre-pandemic levels. Supervisory guidance notes that inflation Progress on lowering inflation has stalled over the past two years.",
+            "According to US Federal Reserve (Speeches), the latest consumer and producer price index data indicate that 12-month core personal consumption expenditures (PCE) inflation moved up further to 3.4 percent in November, with headline inflation at 3.7 percent. The official record specifies that in addition to a two-tenths upward bias implied by last year's government shutdown, this year's rise in PCE inflation through November can largely be explained by two factors: higher energy prices and higher prices for inputs used in the SI buildout. Reporting on the measure shows that as disruptions to energy markets have persisted, higher energy costs appear to be passing through to prices of the most exposed goods and services."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Conversations with people who live the real economy are especially valuable for me as a policymaker.",
+        "Despite the ongoing Middle East conflict, oil futures prices have declined well below $100 per barrel as crude oil flows in the Persian Gulf have recovered to near pre-conflict levels in recent weeks and global oil supply is now expected to outpace demand.",
+        "But I am also watching developments on energy prices and super intelligence—which I will refer to as SI—and how each will influence the risks to achieving the Federal Reserve's maximum employment and price stability mandates.",
+        "Speech At \"Balancing Innovation with Ideals and Integrity: Evolution and Revolution with Lessons from Legacies\" Yale CEO Summit hosted by the Chief Executive Leadership Institute, Yale School of Management, New York, New York."
+      ],
+      "supportingSources": [
+        {
+          "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+          "sourceName": "US Federal Reserve (Speeches)",
+          "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+          "publishedAt": "2026-12-16T14:00:00.000Z",
+          "role": "primary"
+        },
+        {
+          "title": "Edited Transcript of the Reserve Bank of India’s Post-Monetary Policy Press Conference: December 4, 2026 (Friday) -",
+          "sourceName": "Reserve Bank of India (Speeches)",
+          "url": "http://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1596",
+          "publishedAt": "2026-12-09T17:50:00.000Z",
+          "role": "related_official"
+        },
+        {
+          "title": "Edited Transcript of the Reserve Bank of India’s Post-Monetary Policy Press Conference: December 4, 2026 (Friday) -",
+          "sourceName": "Reserve Bank of India (Speeches)",
+          "url": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1596",
+          "publishedAt": "2026-12-09T17:50:00.000Z",
+          "role": "related_official"
+        },
+        {
+          "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
+          "sourceName": "Reserve Bank of Australia",
+          "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+          "publishedAt": "2026-12-08T04:30:00.000Z",
+          "role": "related_official"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": true,
+        "pdfAttempted": false,
+        "pdfExtracted": false,
+        "supportingCount": 4,
+        "primaryFactCount": 109,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-gen-economy-7c4dceb2",
+      "image": "/images/articles/economy/economy-editorial-v2-40-7c4dceb2.svg",
+      "imageType": "illustration",
+      "imageFallback": "/images/category-economy.svg",
+      "imageAlt": "Original MarketLens editorial illustration for US Federal Reserve (Speeches): Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+      "imageCredit": "MarketLens Editorial Illustration (Original SVG)",
+      "imageLicense": "Original MarketLens Asset",
+      "imageSourceUrl": "",
+      "imageBatchId": "batch-2026-12-17T055855-5add77"
+    },
+    {
+      "id": "1c89645414a1",
+      "slug": "2026-12-16-self-regulatory-organizations-nyse-national-inc-notice-of-fi-1c8964",
+      "title": "Self-Regulatory Organizations; NYSE National, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend the NYSE National Schedule of Fees and Rebates",
+      "summary": "",
+      "detailedSummary": [
+        "US Federal Register (SEC / Fed / Treasury) issued this official announcement published on 16 December 2026 covering global business and central bank developments. Because the source RSS feed supplies only the headline and link without a detailed abstract, readers should refer to the original document below for complete details."
+      ],
+      "summaryQuality": "metadata_only",
+      "summaryFingerprint": "9b6ccce87106",
+      "category": "global-stock-market",
+      "tags": [
+        "SEC"
+      ],
+      "sourceId": "federal-register-econ",
+      "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25543/self-regulatory-organizations-nyse-national-inc-notice-of-filing-and-immediate-effectiveness-of",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25543.pdf",
+      "region": "Global",
+      "officialSource": true,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "firstSeenAt": "2026-12-17T05:58:55.426Z",
+      "fetchedAt": "2026-12-17T05:58:55.426Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "global-stock-market",
+        "business-news"
+      ],
+      "lastProcessedAt": "2026-12-17T05:58:55.426Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 858,
+      "primaryWordCount": 2566,
+      "primaryFactCount": 74,
+      "readingTimeMinutes": 5,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "US Federal Register (SEC / Fed / Treasury) issued this official announcement on 16 December 2026: \"Self-Regulatory Organizations; NYSE National, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend the NYSE National Schedule of Fees and Rebates.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to US Federal Register (SEC / Fed / Treasury), 4 See Fee Schedule, Section I. The official record specifies that 5 See https://www.lseg.com/en/media-centre/ press-releases/ftse-russell/2026/ftse-russell- announces-december-2026-russell-us-indexes- reconstitution-schedule. determine whether the proposed rule change should be approved or disapproved.",
+            "Reporting on the measure shows that solicitation of Comments Interested persons are invited to submit written data, views and arguments concerning the foregoing, including whether the proposed rule change is consistent with the Act."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "Supervisory guidance notes that please include file number SR– NYSEARCA–2026–122 on the subject line. The official record specifies that all submissions should refer to file number SR–NYSEARCA–2026–122. Reporting on the measure shows that this file number should be included on the subject line if email is used.",
+            "As detailed in the filing, to help the Commission process and review your comments more efficiently, please use only one method. Supervisory guidance notes that the Commission will post all comments on the Commission’s internet website (https:// www.sec.gov/rules/sro.shtml). The official record specifies that do not include personal identifiable information in submissions; you should submit only information that you wish to make available publicly.",
+            "Reporting on the measure shows that we may redact in part or withhold entirely from publication submitted material that is obscene or subject to copyright protection. As detailed in the filing, all submissions should refer to file number SR–NYSEARCA–2026–122 and should be submitted on or before January 6, 2027. Supervisory guidance notes that for the Commission, by the Division of Trading and Markets, pursuant to delegated authority.16 Sherry R.",
+            "According to US Federal Register (SEC / Fed / Treasury), haywood, Assistant Secretary. [FR Doc. Reporting on the measure shows that pursuant to Section 19(b)(1) 1 of the Securities Exchange Act of 1934 (‘‘Act’’) 2 and Rule 19b–4 thereunder,3 notice is hereby given that on December 1, 2026, NYSE National, Inc. (‘‘NYSE National’’ or the ‘‘Exchange’’) filed with the Securities and Exchange Commission (‘‘Commission’’) the proposed rule change as described in Items I, II, and III below, which Items have been prepared by the Exchange. As detailed in the filing, the Commission is publishing this notice to solicit comments on the proposed rule change from interested persons.",
+            "Supervisory guidance notes that self-Regulatory Organization’s Statement of the Terms of Substance of the Proposed Rule Change The Exchange proposes to amend the NYSE National Schedule of Fees and Rebates (‘‘Fee Schedule’’) to exclude from its average daily volume and quoting calculations the date of the semi-annual reconstitution of the Russell Investments Indexes. According to US Federal Register (SEC / Fed / Treasury), the proposed change is available on the Exchange’s website at www.nyse.com and at the principal office of the Exchange. The official record specifies that self-Regulatory Organization’s Statement of the Purpose of, and Statutory Basis for, the Proposed Rule Change In its filing with the Commission, the self-regulatory organization included statements concerning the purpose of, and basis for, the proposed rule change and discussed any comments it received on the proposed rule change.",
+            "Reporting on the measure shows that the text of those statements may be examined at the places specified in Item IV below. As detailed in the filing, the Exchange has prepared summaries, set forth in sections A, B, and C below, of the most significant parts of such statements. Supervisory guidance notes that self-Regulatory Organization’s Statement of the Purpose of, and the Statutory Basis for, the Proposed Rule Change.",
+            "According to US Federal Register (SEC / Fed / Treasury), purpose The Exchange proposes to amend its Fee Schedule to exclude from its average daily volume and quoting calculations the date of the semi-annual reconstitution of the Russell Investments Indexes (the ‘‘Russell Rebalance’’). The official record specifies that proposed Rule Change The Exchange’s Fee Schedule currently provides that, for purposes of determining transaction fees and credits based on quoting levels, average daily volume (‘‘ADV’’), and consolidated ADV (‘‘CADV’’), the Exchange may exclude shares traded any day that (1) the Exchange is not open for the entire trading day, (2) is the date of the annual reconstitution of the Russell Investments Indexes, or (3) a disruption affects an Exchange system that lasts for more than 60 minutes during regular trading hours.4 FTSE Russell recently announced that a second rebalance of 2026 is set to occur in December and that the Russell Rebalance will occur on a semi-annual basis going forward.5 As a result of the FTSE Russell announcement, the Exchange proposes to amend its Fee Schedule to specify that the Exchange may also exclude from its quoting levels, ADV, and CADV calculations the date of the semi-annual Russell Rebalance, currently set to occur on December 11, 2026. Reporting on the measure shows that the Russell Rebalance, which for decades has occurred in June each year, is characterized by high trading volumes, much of which derive from market participants who are not generally as active entering the market to rebalance their holdings in-line with the Russell Rebalance."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Please include file number SR– NYSEARCA–2026–122 on the subject line.",
+        "Pursuant to Section 19(b)(1) 1 of the Securities Exchange Act of 1934 (‘‘Act’’) 2 and Rule 19b–4 thereunder,3 notice is hereby given that on December 1, 2026, NYSE National, Inc. (‘‘NYSE National’’ or the ‘‘Exchange’’) filed with the Securities and Exchange Commission (‘‘Commission’’) the proposed.",
+        "Paper Comments • Send paper comments in triplicate to Secretary, Securities and Exchange Commission, 100 F Street NE, Washington, DC 20549–1090.",
+        "Comments may be submitted by any of the following methods: Electronic Comments • Use the Commission’s internet comment form (https://www.sec.gov/ rules/sro.shtml); or • Send an email to rule-comments@ sec.gov."
+      ],
+      "supportingSources": [
+        {
+          "title": "Self-Regulatory Organizations; NYSE National, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend the NYSE National Schedule of Fees and Rebates",
+          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+          "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25543/self-regulatory-organizations-nyse-national-inc-notice-of-filing-and-immediate-effectiveness-of",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "role": "primary"
+        },
+        {
+          "title": "Self-Regulatory Organizations; NYSE National, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend the NYSE National Schedule of Fees and Rebates (Official PDF Attachment)",
+          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25543.pdf",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "role": "primary_document"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": true,
+        "pdfExtracted": true,
+        "pdfDocumentUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25543.pdf",
+        "supportingCount": 2,
+        "primaryFactCount": 74,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-us-sec-dc",
+      "image": "/images/photos/us-sec-dc.jpg",
+      "imageType": "photograph",
+      "imageFallback": "/images/category-global-markets.svg",
+      "imageAlt": "U.S. Securities and Exchange Commission headquarters building in Washington, D.C. — Self-Regulatory Organizations; NYSE National, Inc.; Notice of Fil",
+      "imageCredit": "Photo: Don Ramey Logan / Wikimedia Commons (CC BY 4.0)",
+      "imageLicense": "CC BY 4.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:US_Security_and_Exchange_Commission_Office_photo_Don_Ramey_Logan.jpg",
+      "imageBatchId": "batch-2026-12-17T055855-5add77"
+    },
+    {
+      "id": "dedaf73397f7",
+      "slug": "2026-12-16-self-regulatory-organizations-nyse-american-llc-notice-of-fi-dedaf7",
+      "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Modify the NYSE American Options Fee Schedule To Amend the Monthly American Trading Permit Fees",
+      "summary": "",
+      "detailedSummary": [
+        "US Federal Register (SEC / Fed / Treasury) issued this official announcement published on 16 December 2026 covering global business and central bank developments. Because the source RSS feed supplies only the headline and link without a detailed abstract, readers should refer to the original document below for complete details."
+      ],
+      "summaryQuality": "metadata_only",
+      "summaryFingerprint": "03b906e72293",
+      "category": "global-stock-market",
+      "tags": [
+        "SEC"
+      ],
+      "sourceId": "federal-register-econ",
+      "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25544/self-regulatory-organizations-nyse-american-llc-notice-of-filing-and-immediate-effectiveness-of-a",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25544.pdf",
+      "region": "Global",
+      "officialSource": true,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "firstSeenAt": "2026-12-17T05:58:55.426Z",
+      "fetchedAt": "2026-12-17T05:58:55.426Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "global-stock-market",
+        "business-news"
+      ],
+      "lastProcessedAt": "2026-12-17T05:58:55.426Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 818,
+      "primaryWordCount": 4016,
+      "primaryFactCount": 121,
+      "readingTimeMinutes": 5,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "US Federal Register (SEC / Fed / Treasury) issued this official announcement on 16 December 2026: \"Self-Regulatory Organizations; NYSE American LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Modify the NYSE American Options Fee Schedule To Amend the Monthly American Trading Permit Fees.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to US Federal Register (SEC / Fed / Treasury), 4 Pursuant to Rule 900.2NYP, the term ‘‘ATP Holder’’ refers to a natural person, sole proprietorship, partnership, corporation, limited liability company or other organization, in good standing, that has been issued an ATP. The official record specifies that an ATP Holder must be a registered broker or dealer pursuant to Section 15 of the Securities Exchange Act of 1934.",
+            "Reporting on the measure shows that an ATP Holder has status as a ‘‘member’’ of the Exchange as that term is defined in Section 3 of the Securities Exchange Act of 1934, as amended."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "According to US Federal Register (SEC / Fed / Treasury), SR–NYSEAMER–2026– 102 was withdrawn on November 16, 2026 and replaced by SR–NYSEAMER–2026–107. The official record specifies that SR– NYSEAMER–2026–107 was withdrawn on November 27, 2026 and replaced by this filing. Reporting on the measure shows that 6 See Fee Schedule, Section III.A. 7 A similar change is being made regarding Reserve Floor Market Makers who are not permit holders but merely fill in for the full-time Floor Market Maker.",
+            "As detailed in the filing, apart from these ATP fees, a Market Maker’s Floor-related costs are limited to negligible monthly communication, connectivity, equipment, and booth or podia fees charged to all Trading Floor participants. Supervisory guidance notes that see Fee Schedule, Section IV. The official record specifies that pursuant to Section 19(b)(1) 1 of the Securities Exchange Act of 1934 (‘‘Act’’) 2 and Rule 19b–4 thereunder,3 notice is hereby given that, on November 27, 2026, NYSE American LLC (‘‘NYSE American’’ or the ‘‘Exchange’’) filed with the Securities and Exchange Commission (the ‘‘Commission’’) the proposed rule change as described in Items I and II below, which Items have been prepared by the self-regulatory organization.",
+            "Reporting on the measure shows that the Commission is publishing this notice to solicit comments on the proposed rule change from interested persons. As detailed in the filing, self-Regulatory Organization’s Statement of the Terms of Substance of the Proposed Rule Change The Exchange proposes to modify the NYSE American Options Fee Schedule (‘‘Fee Schedule’’) to amend Monthly American Trading Permit (‘‘ATP’’) Fees. According to US Federal Register (SEC / Fed / Treasury), the proposed rule change is available on the Exchange’s website at www.nyse.com and at the principal office of the Exchange.",
+            "The official record specifies that self-Regulatory Organization’s Statement of the Purpose of, and Statutory Basis for, the Proposed Rule Change In its filing with the Commission, the self-regulatory organization included statements concerning the purpose of, and basis for, the proposed rule change and discussed any comments it received on the proposed rule change. Reporting on the measure shows that the text of those statements may be examined at the places specified in Item IV below. As detailed in the filing, the Exchange has prepared summaries, set forth in sections A, B, and C below, of the most significant parts of such statements.",
+            "Supervisory guidance notes that self-Regulatory Organization’s Statement of the Purpose of, and the Statutory Basis for, the Proposed Rule Change. According to US Federal Register (SEC / Fed / Treasury), purpose The Exchange proposes to modify the Fee Schedule to amend Monthly ATP 4 Fees to introduce a distinct Floor Market Maker permit fee that is assessed in addition to, and not in place of, NYSE American Options Market Maker ATP fees. Reporting on the measure shows that the Exchange employs a sliding scale for the cost to each Market Maker per ATP, with the amount for each additional ATP decreasing as the number of ATPs utilized increases, as follows: 6 ATP type Monthly fee per ATP Number of issues permitted in a market makers quoting assignment Floor Broker ................................................................................",
+            "As detailed in the filing, order Flow Provider .................................................................... Supervisory guidance notes that clearing Member ........................................................................ According to US Federal Register (SEC / Fed / Treasury), NYSE American Options Market Maker 1st ATP .......................",
+            "The official record specifies that 8,000 60 plus the Bottom 45%. Reporting on the measure shows that 6,000 150 plus the Bottom 45%. As detailed in the filing, 5,000 500 plus the Bottom 45%.",
+            "Supervisory guidance notes that 4,000 1,100 plus the Bottom 45%. According to US Federal Register (SEC / Fed / Treasury), 3,000 All issues traded on the Exchange. The official record specifies that NYSE American Options Market Maker 6th to 9th ATP ............",
+            "Reporting on the measure shows that NYSE American Options Market Maker 10th or more ATPs ..... As detailed in the filing, 500 All issues traded on the Exchange. Supervisory guidance notes that NYSE American Options Floor Market Maker 2nd ATP ............"
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "The term ‘‘ATP’’ refers to an American Trading Permit issued by the Exchange for effecting approved securities transactions on the Exchange.",
+        "4 Pursuant to Rule 900.2NYP, the term ‘‘ATP Holder’’ refers to a natural person, sole proprietorship, partnership, corporation, limited liability company or other organization, in good standing, that has been issued an ATP.",
+        "An ATP Holder must be a registered broker or dealer pursuant to Section 15 of the Securities Exchange Act of 1934.",
+        "The Exchange proposes implementing the fee change effective November 16, 2026."
+      ],
+      "supportingSources": [
+        {
+          "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Modify the NYSE American Options Fee Schedule To Amend the Monthly American Trading Permit Fees",
+          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+          "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25544/self-regulatory-organizations-nyse-american-llc-notice-of-filing-and-immediate-effectiveness-of-a",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "role": "primary"
+        },
+        {
+          "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Modify the NYSE American Options Fee Schedule To Amend the Monthly American Trading Permit Fees (Official PDF Attachment)",
+          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25544.pdf",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "role": "primary_document"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": true,
+        "pdfExtracted": true,
+        "pdfDocumentUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25544.pdf",
+        "supportingCount": 2,
+        "primaryFactCount": 121,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-us-capitol",
+      "image": "/images/photos/us-capitol.jpg",
+      "imageType": "photograph",
+      "imageFallback": "/images/category-economy.svg",
+      "imageAlt": "United States Capitol building in Washington, D.C. at dusk, representing federal legislation and fiscal policy",
+      "imageCredit": "Photo: Martin Falbisoner / Wikimedia Commons (CC BY-SA 3.0)",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg",
+      "imageBatchId": "batch-2026-12-17T055855-5add77"
+    },
+    {
+      "id": "ed77d9066bc3",
+      "slug": "2026-12-16-self-regulatory-organizations-nyse-arca-inc-notice-of-filing-ed77d9",
+      "title": "Self-Regulatory Organizations; NYSE Arca, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Modify the NYSE Arca Options Fee Schedule To Decrease the Maximum Credit Applied to Professional Customer Executions",
+      "summary": "",
+      "detailedSummary": [
+        "US Federal Register (SEC / Fed / Treasury) issued this official announcement published on 16 December 2026 covering global business and central bank developments. Because the source RSS feed supplies only the headline and link without a detailed abstract, readers should refer to the original document below for complete details."
+      ],
+      "summaryQuality": "metadata_only",
+      "summaryFingerprint": "7f5e82796f51",
+      "category": "global-stock-market",
+      "tags": [
+        "SEC"
+      ],
+      "sourceId": "federal-register-econ",
+      "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25547/self-regulatory-organizations-nyse-arca-inc-notice-of-filing-and-immediate-effectiveness-of-a",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25547.pdf",
+      "region": "Global",
+      "officialSource": true,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "firstSeenAt": "2026-12-17T05:58:55.426Z",
+      "fetchedAt": "2026-12-17T05:58:55.426Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "global-stock-market",
+        "business-news"
+      ],
+      "lastProcessedAt": "2026-12-17T05:58:55.426Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 823,
+      "primaryWordCount": 2836,
+      "primaryFactCount": 84,
+      "readingTimeMinutes": 5,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "US Federal Register (SEC / Fed / Treasury) issued this official announcement on 16 December 2026: \"Self-Regulatory Organizations; NYSE Arca, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Modify the NYSE Arca Options Fee Schedule To Decrease the Maximum Credit Applied to Professional Customer Executions.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to US Federal Register (SEC / Fed / Treasury), 4 For options traded on the Exchange, the term ‘‘Customer’’ does not include a broker or dealer and, unless otherwise specified, includes a ‘‘Professional Customer.’’ For options traded on the Exchange, the term ‘‘Professional Customer’’ means an individual or organization that (i) is not a broker or dealer, as defined Sections 3(a)(4) and 3(a)(5) of the Exchange Act and rules thereunder, and (ii) places more than 390 orders in listed options per day on average during a calendar month for its own beneficial account(s). The official record specifies that 5 The Exchange originally filed to amend the Fee Schedule to decrease the maximum per contract credit applied to Professional Customer executions on December 1, 2026 (SR–NYSEARCA–2026–119).",
+            "Reporting on the measure shows that SR–NYSEARCA–2026–119 was withdrawn on December 9, 2026 and replaced by this filing."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "Supervisory guidance notes that 8 See Fee Schedule, Endnote. Reporting on the measure shows that pursuant to Section 19(b)(1) 1 of the Securities Exchange Act of 1934 (‘‘Act’’),2 and Rule 19b–4 thereunder,3 notice is hereby given that on December 9, 2026, NYSE Arca, Inc. (‘‘NYSE Arca’’ or the ‘‘Exchange’’) filed with the Securities and Exchange Commission (the ‘‘Commission’’) the proposed rule change as described in Items I and II below, which Items have been prepared by the self-regulatory organization. As detailed in the filing, the Commission is publishing this notice to solicit comments on the proposed rule change from interested persons.",
+            "Supervisory guidance notes that self-Regulatory Organization’s Statement of the Terms of Substance of the Proposed Rule Change The Exchange proposes to modify the NYSE Arca Options Fee Schedule (‘‘Fee Schedule’’) to decrease the maximum per contract credit applied to Professional Customer executions for both Penny and non-Penny issues. The official record specifies that the proposed rule change is available on the Exchange’s website at www.nyse.com and at the principal office of the Exchange. Reporting on the measure shows that self-Regulatory Organization’s Statement of the Purpose of, and Statutory Basis for, the Proposed Rule Change In its filing with the Commission, the self-regulatory organization included statements concerning the purpose of, and basis for, the proposed rule change and discussed any comments it received on the proposed rule change.",
+            "As detailed in the filing, the text of those statements may be examined at the places specified in Item IV below. Supervisory guidance notes that the Exchange has prepared summaries, set forth in sections A, B, and C below, of the most significant parts of such statements. According to US Federal Register (SEC / Fed / Treasury), self-Regulatory Organization’s Statement of the Purpose of, and the Statutory Basis for, the Proposed Rule Change.",
+            "The official record specifies that purpose The Exchange proposes to amend the Fee Schedule to decrease the maximum per contract credit applied to Professional Customer 4 executions for both Penny and non-Penny issues. As detailed in the filing, the proposed change is the result of the Exchange’s ongoing reassessment and rebalancing of its fee structure overall. Supervisory guidance notes that while the proposal reduces the applicable credit available to OTP Holders and OTP Firms, the Exchange believes that the existing credits will continue to encourage OTP Holders and OTP Firms to execute transactions on the Exchange.",
+            "According to US Federal Register (SEC / Fed / Treasury), the proposed change takes into account the fact that OTP Holders and OTP Firms benefit from the credits offered by the Exchange for Customer executions and, therefore, will not discourage them from affecting transactions on the Exchange. The official record specifies that the Exchange believes all market participants stand to benefit from the continuing increased order flow, which promotes market depth, facilitates tighter spreads and enhances price discovery. Reporting on the measure shows that increased order flow promotes market depth, facilitates tighter spreads and enhances price discovery, which enhances market quality for all participants.",
+            "As detailed in the filing, moreover, the proposed change will apply equally to similarly situated market participants. Supervisory guidance notes that statutory Basis The Exchange believes that the proposed rule change is consistent with Section 6(b) of the Act,9 in general, and furthers the objectives of Sections 6(b)(4) and (5) of the Act,10 in particular, because it provides for the equitable allocation of reasonable dues, fees, and other charges among its members, issuers and other persons using its facilities and does not unfairly discriminate between customers, issuers, brokers or dealers. According to US Federal Register (SEC / Fed / Treasury), as a threshold matter, the Exchange is subject to significant competitive forces in the market for options securities transaction services that constrain its pricing determinations in that market."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "4 For options traded on the Exchange, the term ‘‘Customer’’ does not include a broker or dealer and, unless otherwise specified, includes a ‘‘Professional Customer.’’ For options traded on the Exchange, the term ‘‘Professional Customer’’ means an individual or organization that (i) is not.",
+        "Pursuant to Section 19(b)(1) 1 of the Securities Exchange Act of 1934 (‘‘Act’’),2 and Rule 19b–4 thereunder,3 notice is hereby given that on December 9, 2026, NYSE Arca, Inc. (‘‘NYSE Arca’’ or the ‘‘Exchange’’) filed with the Securities and Exchange Commission (the ‘‘Commission’’) the proposed.",
+        "5 The Exchange originally filed to amend the Fee Schedule to decrease the maximum per contract credit applied to Professional Customer executions on December 1, 2026 (SR–NYSEARCA–2026–119).",
+        "The Exchange proposes to implement the fee changes effective December 9, 2026."
+      ],
+      "supportingSources": [
+        {
+          "title": "Self-Regulatory Organizations; NYSE Arca, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Modify the NYSE Arca Options Fee Schedule To Decrease the Maximum Credit Applied to Professional Customer Executions",
+          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+          "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25547/self-regulatory-organizations-nyse-arca-inc-notice-of-filing-and-immediate-effectiveness-of-a",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "role": "primary"
+        },
+        {
+          "title": "Self-Regulatory Organizations; NYSE Arca, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Modify the NYSE Arca Options Fee Schedule To Decrease the Maximum Credit Applied to Professional Customer Executions (Official PDF Attachment)",
+          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25547.pdf",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "role": "primary_document"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": true,
+        "pdfExtracted": true,
+        "pdfDocumentUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25547.pdf",
+        "supportingCount": 2,
+        "primaryFactCount": 84,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-us-treasury",
+      "image": "/images/photos/us-treasury.jpg",
+      "imageType": "photograph",
+      "imageFallback": "/images/category-economy.svg",
+      "imageAlt": "United States Department of the Treasury building exterior in Washington, D.C. — Self-Regulatory Organizations; NYSE Arca, Inc.; Notice of Filing ",
+      "imageCredit": "Photo: MeanieHyaena / Wikimedia Commons (CC BY 4.0)",
+      "imageLicense": "CC BY 4.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Us-treasury-building.jpg",
+      "imageBatchId": "batch-2026-12-17T055855-5add77"
+    },
+    {
+      "id": "3370ac5841ef",
+      "slug": "2026-12-16-agency-information-collection-activities-proposed-collection-3370ac",
+      "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Extension: Rule 34b-1",
+      "summary": "",
+      "detailedSummary": [
+        "US Federal Register (SEC / Fed / Treasury) issued this official announcement published on 16 December 2026 covering global business and central bank developments. Because the source RSS feed supplies only the headline and link without a detailed abstract, readers should refer to the original document below for complete details."
+      ],
+      "summaryQuality": "metadata_only",
+      "summaryFingerprint": "40869f136b59",
+      "category": "global-stock-market",
+      "tags": [
+        "SEC"
+      ],
+      "sourceId": "federal-register-econ",
+      "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25550/agency-information-collection-activities-proposed-collection-comment-request-extension-rule-34b-1",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25550.pdf",
+      "region": "Global",
+      "officialSource": true,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "firstSeenAt": "2026-12-17T05:58:55.426Z",
+      "fetchedAt": "2026-12-17T05:58:55.426Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "global-stock-market"
+      ],
+      "lastProcessedAt": "2026-12-17T05:58:55.426Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 858,
+      "primaryWordCount": 2170,
+      "primaryFactCount": 62,
+      "readingTimeMinutes": 5,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "US Federal Register (SEC / Fed / Treasury) issued this official announcement on 16 December 2026: \"Agency Information Collection Activities; Proposed Collection; Comment Request; Extension: Rule 34b-1.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to US Federal Register (SEC / Fed / Treasury), 1 These provisions of rule 34b–1 apply to any registered investment company or business development company advertisement, pamphlet, circular, form letter, or other sales literature addressed to or intended for distribution to prospective investors in connection with a public offering. The official record specifies that 2 The estimated average number of responses to Rule 34b–1 for the three-year period from October 1, 2023, to October 1, 2026, comprises 28,630 filings submitted to FINRA and 731 filings submitted to the Commission (the filings submitted to FINRA cover the period from October 1, 2023, to October 1, 2026, and the filings submitted to the Commission cover the years 2023 to 2025).",
+            "Reporting on the measure shows that 3 Previous PRA extensions for rule 34b–1 assumed an estimated annual burden of 6 hours per response in complying with paragraphs a and b of rule 34b–1, 3 hours per response in complying with the fee and expense figure disclosure requirements of paragraph c, and 2 hours for the fee waivers/ expense reimbursement arrangements disclosure requirements of paragraph c, while estimating that only 96% of relevant responses would need to comply with all of the paragraph c requirements."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "As detailed in the filing, for purposes of this extension, we are assuming that 100% of the responsive filings identified will incur burdens for all of the rule’s requirements, such that a total of 11 hours per response per year (6 + 3+2 = 11). Supervisory guidance notes that we recognize that this might overstate the total burden. The official record specifies that at any time within 60 days of the filing of the proposed rule change, the Commission summarily may temporarily suspend such rule change if it appears to the Commission that such action is necessary or appropriate in the public interest, for the protection of investors, or otherwise in furtherance of the purposes of the Act.",
+            "Reporting on the measure shows that solicitation of Comments Interested persons are invited to submit written data, views and arguments concerning the foregoing, including whether the proposed rule change is consistent with the Act. Supervisory guidance notes that please include file number SR– NYSENAT–2026–31 on the subject line. The official record specifies that all submissions should refer to file number SR–NYSENAT–2026–31.",
+            "Reporting on the measure shows that this file number should be included on the subject line if email is used. As detailed in the filing, to help the Commission process and review your comments more efficiently, please use only one method. Supervisory guidance notes that the Commission will post all comments on the Commission’s internet website (https://www.sec.gov/ rules/sro.shtml).",
+            "The official record specifies that do not include personal identifiable information in submissions; you should submit only information that you wish to make available publicly. Reporting on the measure shows that we may redact in part or withhold entirely from publication submitted material that is obscene or subject to copyright protection. As detailed in the filing, all submissions should refer to file number SR–NYSENAT–2026–31 and should be submitted on or before January 6, 2027.",
+            "Supervisory guidance notes that for the Commission, by the Division of Trading and Markets, pursuant to delegated authority.11 Sherry R. According to US Federal Register (SEC / Fed / Treasury), haywood, Assistant Secretary. [FR Doc. As detailed in the filing, the Commission plans to submit this existing collection of information to the Office of Management and Budget (‘‘OMB’’) for extension and approval.",
+            "Supervisory guidance notes that rule 34b–1 under the Investment Company Act (17 CFR 270.34b–1) governs sales material that accompanies or follows the delivery of a statutory prospectus (‘‘sales literature’’). According to US Federal Register (SEC / Fed / Treasury), rule 34b–1 deems to be materially misleading any investment company (‘‘fund’’) sales literature required to be filed with the Securities and Exchange Commission by Section 24(b) of the Investment Company Act (15 U.S.C. The official record specifies that 80a–24(b)) that includes performance data, unless the sales literature also includes the appropriate uniformly computed data and the legend disclosure required in investment company advertisements by rule 482 under the Securities Act of 1933 (17 CFR 230.482) (‘‘rule 482’’).",
+            "Reporting on the measure shows that additionally, rule 34b–1 deems to be materially misleading any fund sales literature intended for distribution to prospective investors that includes fee and expense information, unless that sales literature complies with the disclosure and timeliness requirements of rule 482.1 These requirements are designed to prevent misleading performance claims by funds and to enable investors to make meaningful comparisons among funds. As detailed in the filing, the Commission estimates that on average approximately 29,361 2 responses that include the information required by rule 34b–1 each year. Supervisory guidance notes that the burden resulting from the collection of information requirements of rule 34b–1 is estimated to be 11 hours per response.3 The total hourly burden for rule 34b–1 is approximately 322,971 hours per year in the aggregate.4 The collection of information under rule 34b–1 is mandatory."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "2026–25543 Filed 12–15–26; 8:45 am] BILLING CODE 8011–01–P SECURITIES AND EXCHANGE COMMISSION [OMB Control No. 3235–0346] Agency Information Collection Activities; Proposed Collection; Comment Request; Extension: Rule 34b–1 Upon Written Request, Copies Available From: Securities and Exchange Commission, Office of FOIA Services, 100 F Street NE.",
+        "2 The estimated average number of responses to Rule 34b–1 for the three-year period from October 1, 2023, to October 1, 2026, comprises 28,630 filings submitted to FINRA and 731 filings submitted to the Commission (the filings submitted to FINRA cover the period from October.",
+        "Date of Effectiveness of the Proposed Rule Change and Timing for Commission Action Pursuant to Section 19(b)(3)(A)(ii) of the Act,9 and Rule 19b–4(f)(2) thereunder 10 the Exchange has designated this proposal as establishing or changing a due, fee, or other charge imposed on any person.",
+        "Comments may be submitted by any of the following methods: Electronic Comments • Use the Commission’s internet comment form (https://www.sec.gov/ rules/sro.shtml); or • Send an email to rule-comments@ sec.gov."
+      ],
+      "supportingSources": [
+        {
+          "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Extension: Rule 34b-1",
+          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+          "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25550/agency-information-collection-activities-proposed-collection-comment-request-extension-rule-34b-1",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "role": "primary"
+        },
+        {
+          "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Extension: Rule 34b-1 (Official PDF Attachment)",
+          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25550.pdf",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "role": "primary_document"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": true,
+        "pdfExtracted": true,
+        "pdfDocumentUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25550.pdf",
+        "supportingCount": 2,
+        "primaryFactCount": 62,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-canary-wharf",
+      "image": "/images/photos/canary-wharf.jpg",
+      "imageType": "photograph",
+      "imageFallback": "/images/category-global-markets.svg",
+      "imageAlt": "Canary Wharf financial district skyline in London, United Kingdom — Agency Information Collection Activities; Proposed Collection; Co",
+      "imageCredit": "Photo: Diliff / Wikimedia Commons (CC BY-SA 3.0)",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Canary_Wharf_Skyline_2,_London_UK_-_Oct_2012.jpg",
+      "imageBatchId": "batch-2026-12-17T055855-5add77"
+    },
+    {
+      "id": "b1eeb98def4e",
+      "slug": "2026-12-16-order-approving-public-company-accounting-oversight-board-bu-b1eeb9",
+      "title": "Order Approving Public Company Accounting Oversight Board Budget and Annual Accounting Support Fee for Fiscal Year 2027",
+      "summary": "",
+      "detailedSummary": [
+        "US Federal Register (SEC / Fed / Treasury) issued this official announcement published on 16 December 2026 covering global business and central bank developments. Key topics referenced in the notice include Corporate Governance, Economy. Because the source RSS feed supplies only the headline and link without a detailed abstract, readers should refer to the original document below for complete details."
+      ],
+      "summaryQuality": "metadata_only",
+      "summaryFingerprint": "4527ae25b2d3",
+      "category": "global-stock-market",
+      "tags": [
+        "Corporate Governance",
+        "Economy"
+      ],
+      "sourceId": "federal-register-econ",
+      "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25599/order-approving-public-company-accounting-oversight-board-budget-and-annual-accounting-support-fee",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25599.pdf",
+      "region": "Global",
+      "officialSource": true,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "firstSeenAt": "2026-12-17T05:58:55.426Z",
+      "fetchedAt": "2026-12-17T05:58:55.426Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "global-stock-market"
+      ],
+      "lastProcessedAt": "2026-12-17T05:58:55.426Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 827,
+      "primaryWordCount": 1027,
+      "primaryFactCount": 37,
+      "readingTimeMinutes": 5,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "US Federal Register (SEC / Fed / Treasury) issued this official announcement on 16 December 2026: \"Order Approving Public Company Accounting Oversight Board Budget and Annual Accounting Support Fee for Fiscal Year 2027.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to US Federal Register (SEC / Fed / Treasury), 2 Public Law 111–203, 124 Stat. The official record specifies that 4 OMB Report to the Congress on the BBEDCA 251A Sequestration for Fiscal Year 2027 (April 3, 2026), available at https://www.whitehouse.gov/wp- content/uploads/2026/04/FY_2027_BBEDCA_ Sequestration.pdf.",
+            "Reporting on the measure shows that for the Commission, by the Division of Trading and Markets, pursuant to delegated authority.26 Sherry R."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "As detailed in the filing, haywood, Assistant Secretary. [FR Doc. Reporting on the measure shows that the PCAOB is subject to the comprehensive oversight of the Commission. As detailed in the filing, section 109 of the Sarbanes-Oxley Act provides that the PCAOB shall establish a reasonable annual accounting support fee, as may be necessary or appropriate to establish and maintain the PCAOB.",
+            "Supervisory guidance notes that under Section 109(f) of the Sarbanes- Oxley Act, the aggregate annual accounting support fee shall not exceed the PCAOB’s aggregate ‘‘recoverable budget expenses,’’ which may include operating, capital, and accrued items. According to US Federal Register (SEC / Fed / Treasury), the PCAOB’s annual budget and accounting support fee are subject to approval by the Commission. The official record specifies that in addition, the PCAOB must allocate the annual accounting support fee among issuers and registered brokers and dealers.",
+            "Reporting on the measure shows that section 109(b) of the Sarbanes-Oxley Act directs the PCAOB to establish a budget for each fiscal year in accordance with the PCAOB’s internal procedures, subject to approval by the Commission. As detailed in the filing, rule 190 of Regulation P (the ‘‘Budget Rule’’) governs the Commission’s review and approval of PCAOB budgets and annual accounting support fees.3 The Budget Rule provides, among other things, a timetable for the preparation and submission of the PCAOB budget and for Commission actions related to each budget, a description of the information that should be included in each budget submission, limits on the PCAOB’s ability to incur expenses and obligations except as provided in the approved budget, procedures relating to supplemental budget requests, requirements for the PCAOB to provide on a quarterly basis certain budget- related information, and a list of definitions that apply to the rule and to general discussions of PCAOB budget matters. Supervisory guidance notes that in accordance with the Budget Rule, in March 2026 the PCAOB provided the Commission with a narrative description of its program issues and outlook for the 2027 budget year.",
+            "According to US Federal Register (SEC / Fed / Treasury), in response, the Commission provided the PCAOB with general budgetary guidance for the 2027 budget year. The official record specifies that the PCAOB subsequently delivered a preliminary budget and budget justification to the Commission. Reporting on the measure shows that commission staff dedicated a substantial amount of time to the review and analysis of the PCAOB’s programs, projects, and budget estimates and participated in a number of meetings with staff of the PCAOB to further develop an understanding of the PCAOB’s budget and operations.",
+            "As detailed in the filing, during the course of this review, Commission staff relied upon representations and supporting documentation from the PCAOB. Based on this review, the Commission issued a ‘‘passback’’ letter to the PCAOB on October 28, 2026. According to US Federal Register (SEC / Fed / Treasury), on November 19, 2026, the PCAOB adopted its 2027 budget and accounting support fee during an open meeting and subsequently submitted that budget to the Commission for approval.",
+            "The official record specifies that after considering the above, the Commission did not identify any proposed disbursements in the 2027 budget adopted by the PCAOB that are not properly recoverable through the annual accounting support fee, and the Commission believes that the aggregate proposed 2027 annual accounting support fee does not exceed the PCAOB’s aggregate recoverable budget expenses for 2027. Reporting on the measure shows that the Commission continues to emphasize the importance of the PCAOB’s identification of efficiencies and process improvements. As detailed in the filing, accordingly, the Commission requests that the PCAOB continue to evaluate its operational efficiency, improvements, and budgetary needs and submit such assessments to the Commission in connection with the 2028 budget cycle.",
+            "Supervisory guidance notes that coordination between the Commission and PCAOB continues to be important. According to US Federal Register (SEC / Fed / Treasury), the Commission directs the PCAOB, during 2027, to continue to hold quarterly meetings, as necessary, with Commission staff to discuss important policy initiatives, changes related to program areas, and significant impacts to the PCAOB’s 2027 budget, including significant differences between actual and budgeted amounts and anticipated cost-savings. The official record specifies that separately, the Commission directs the PCAOB to continue its written quarterly updates on recent activities, including strategic initiatives and additional categories of information requested in the ‘‘passback’’ letter."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "4 OMB Report to the Congress on the BBEDCA 251A Sequestration for Fiscal Year 2027 (April 3, 2026), available at https://www.whitehouse.gov/wp- content/uploads/2026/04/FY_2027_BBEDCA_ Sequestration.pdf.",
+        "Section 982 of the Dodd- Frank Wall Street Reform and Consumer Protection Act 2 amended the Sarbanes- Oxley Act to provide the PCAOB with explicit authority to oversee auditors of broker-dealers registered with the Securities and Exchange Commission (the ‘‘Commission’’).",
+        "2026–25545 Filed 12–15–26; 8:45 am] BILLING CODE 8011–01–P SECURITIES AND EXCHANGE COMMISSION [Securities Act of 1933, Release No. 11460/ December 14, 2026; Securities Exchange Act of 1934, Release No. 107144/December 14, 2026] Order Approving Public Company Accounting Oversight Board Budget and Annual Accounting Support Fee.",
+        "2 Public Law 111–203, 124 Stat."
+      ],
+      "supportingSources": [
+        {
+          "title": "Order Approving Public Company Accounting Oversight Board Budget and Annual Accounting Support Fee for Fiscal Year 2027",
+          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+          "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25599/order-approving-public-company-accounting-oversight-board-budget-and-annual-accounting-support-fee",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "role": "primary"
+        },
+        {
+          "title": "Order Approving Public Company Accounting Oversight Board Budget and Annual Accounting Support Fee for Fiscal Year 2027 (Official PDF Attachment)",
+          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25599.pdf",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "role": "primary_document"
+        },
+        {
+          "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+          "sourceName": "European Central Bank",
+          "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+          "publishedAt": "2026-12-04T13:00:00.000Z",
+          "role": "related_official"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": true,
+        "pdfExtracted": true,
+        "pdfDocumentUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25599.pdf",
+        "supportingCount": 3,
+        "primaryFactCount": 37,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-gen-regulation-5fd23e2c",
+      "image": "/images/articles/regulation/regulation-editorial-v2-01-5fd23e2c.svg",
+      "imageType": "illustration",
+      "imageFallback": "/images/category-indian-markets.svg",
+      "imageAlt": "Original MarketLens editorial illustration for US Federal Register (SEC / Fed / Treasury): Order Approving Public Company Accounting Oversight Board Budget and Annual Accounting Sup",
+      "imageCredit": "MarketLens Editorial Illustration (Original SVG)",
+      "imageLicense": "Original MarketLens Asset",
+      "imageSourceUrl": "",
+      "imageBatchId": "batch-2026-12-17T055855-5add77"
+    },
+    {
+      "id": "86c4ab8f0464",
+      "slug": "2026-12-16-formations-of-acquisitions-by-and-mergers-of-bank-holding-co-86c4ab",
+      "title": "Formations of, Acquisitions by, and Mergers of Bank Holding Companies",
+      "summary": "",
+      "detailedSummary": [
+        "US Federal Register (SEC / Fed / Treasury) issued this official announcement published on 16 December 2026 covering global business and central bank developments. Because the source RSS feed supplies only the headline and link without a detailed abstract, readers should refer to the original document below for complete details."
+      ],
+      "summaryQuality": "metadata_only",
+      "summaryFingerprint": "3bcda7d7f979",
+      "category": "global-stock-market",
+      "tags": [
+        "RBI",
+        "Corporate Governance",
+        "Federal Reserve",
+        "SEC"
+      ],
+      "sourceId": "federal-register-econ",
+      "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25610/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25610.pdf",
+      "region": "Global",
+      "officialSource": true,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "firstSeenAt": "2026-12-17T05:58:55.426Z",
+      "fetchedAt": "2026-12-17T05:58:55.426Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "global-stock-market"
+      ],
+      "lastProcessedAt": "2026-12-17T05:58:55.426Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 684,
+      "primaryWordCount": 787,
+      "primaryFactCount": 31,
+      "readingTimeMinutes": 4,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "US Federal Register (SEC / Fed / Treasury) issued this official announcement on 16 December 2026: \"Formations of, Acquisitions by, and Mergers of Bank Holding Companies.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to US Federal Register (SEC / Fed / Treasury), 83026 Federal Register / Vol. 91, No. 240 / Wednesday, December 16, 2026 / Notices Federal Communications Commission. The official record specifies that marlene Dortch, Secretary, Office of the Secretary. [FR Doc.",
+            "Reporting on the measure shows that 2026–25605 Filed 12–14–26; 4:15 pm] BILLING CODE 6712–01–P FEDERAL RESERVE SYSTEM Formations of, Acquisitions by, and Mergers of Bank Holding Companies The companies listed in this notice have applied to the Board for approval, pursuant to the Bank Holding Company Act of 1956 (12 U.S.C."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "As detailed in the filing, 1841 et seq.) (BHC Act), Regulation Y (12 CFR part 225), and all other applicable statutes and regulations to become a bank holding company or to acquire the assets or the ownership of, control of, or the power to vote shares of a bank or bank holding company and all of the banks and nonbanking companies owned by the bank holding company, including the companies listed below. Supervisory guidance notes that the public portions of the applications listed below, as well as other related filings required by the Board, if any, are available for immediate inspection at the Federal Reserve Bank(s) indicated below and at the offices of the Board of Governors. According to US Federal Register (SEC / Fed / Treasury), this information may also be obtained on an expedited basis, upon request, by contacting the appropriate Federal Reserve Bank and from the Board’s Freedom of Information Office at https://www.federalreserve.gov/foia/ request.htm.",
+            "The official record specifies that interested persons may express their views in writing on the standards enumerated in the BHC Act (12 U.S.C. Reporting on the measure shows that comments received are subject to public disclosure. As detailed in the filing, in general, comments received will be made available without change and will not be modified to remove personal or business information including confidential, contact, or other identifying information.",
+            "Supervisory guidance notes that comments should not include any information such as confidential information that would not be appropriate for public disclosure. According to US Federal Register (SEC / Fed / Treasury), comments regarding each of these applications must be received at the Reserve Bank indicated or the offices of the Board of Governors, Benjamin W. The official record specifies that mcDonough, Secretary of the Board, 20th Street and Constitution Avenue NW, Washington DC 20551–0001, not later than January 15, 2027.",
+            "Reporting on the measure shows that Federal Reserve Bank of Atlanta (Erien O. As detailed in the filing, terry, Assistant Vice President) 1000 Peachtree Street NE, Atlanta, Georgia 30309. Supervisory guidance notes that comments can also be sent electronically to Applications.Comments@atl.frb.org:.",
+            "According to US Federal Register (SEC / Fed / Treasury), hancock Whitney Corporation, Gulfport, Mississippi; to acquire Trustmark Corporation, and thereby indirectly acquire Trustmark Bank, both of Jackson Mississippi. The official record specifies that Federal Reserve Bank of St. Louis (Winchell S. Reporting on the measure shows that carroll, Jr., Assistant Vice President) P.O. Box 442, St. Louis, Missouri 63166–2034.",
+            "As detailed in the filing, farmers Bank and Trust Company 401(k) Employee Stock Ownership Plan, Marion, Kentucky; to become a bank holding company by acquiring up to 27 percent of the voting shares of Farmers Bancorp, Inc., and thereby indirectly acquiring voting shares of Farmers Bank & Trust Company, both of Marion, Kentucky. Supervisory guidance notes that michele Taylor Fennell, Associate Secretary of the Board. [FR Doc. According to US Federal Register (SEC / Fed / Treasury), 2026–25610 Filed 12–15–26; 8:45 am] BILLING CODE 6210–01–P FEDERAL RESERVE SYSTEM Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company The notificants listed below have applied under the Change in Bank Control Act (Act) (12 U.S.C.",
+            "The official record specifies that 1817(j)) and § 225.41 of the Board’s Regulation Y (12 CFR 225.41) to acquire shares of a bank or bank holding company. Reporting on the measure shows that the factors that are considered in acting on the applications are set forth in paragraph 7 of the Act (12 U.S.C. As detailed in the filing, mcDonough, Secretary of the Board, 20th Street and Constitution Avenue NW, Washington DC 20551–0001, not later than December 31, 2026.",
+            "Supervisory guidance notes that Federal Reserve Bank of Minneapolis (Mark Nagle, Assistant Vice President) 90 Hennepin Avenue, Minneapolis, Minnesota 55480–0291. According to US Federal Register (SEC / Fed / Treasury), comments can also be sent electronically to MA@mpls.frb.org:. The official record specifies that barthlolmew Schouweiler, Sartell, Minnesota;to acquire voting shares of Dakotah Bankshares, Inc. (‘‘Company’’), and thereby indirectly acquire voting shares of Peoples State Bank (‘‘Bank’’), both of Fairmount, North Dakota."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "2026–25605 Filed 12–14–26; 4:15 pm] BILLING CODE 6712–01–P FEDERAL RESERVE SYSTEM Formations of, Acquisitions by, and Mergers of Bank Holding Companies The companies listed in this notice have applied to the Board for approval, pursuant to the Bank Holding Company Act of 1956.",
+        "1841 et seq.) (BHC Act), Regulation Y (12 CFR part 225), and all other applicable statutes and regulations to become a bank holding company and/or to acquire the assets or the ownership of, control of, or the power to vote shares of a bank.",
+        "83026 Federal Register / Vol. 91, No. 240 / Wednesday, December 16, 2026 / Notices Federal Communications Commission.",
+        "Marlene Dortch, Secretary, Office of the Secretary. [FR Doc."
+      ],
+      "supportingSources": [
+        {
+          "title": "Formations of, Acquisitions by, and Mergers of Bank Holding Companies",
+          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+          "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25610/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "role": "primary"
+        },
+        {
+          "title": "Formations of, Acquisitions by, and Mergers of Bank Holding Companies (Official PDF Attachment)",
+          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25610.pdf",
+          "publishedAt": "2026-12-16T00:00:00.000Z",
+          "role": "primary_document"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": true,
+        "pdfExtracted": true,
+        "pdfDocumentUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25610.pdf",
+        "supportingCount": 2,
+        "primaryFactCount": 31,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-fed-eccles",
+      "image": "/images/photos/fed-eccles.webp",
+      "imageType": "photograph",
+      "imageFallback": "/images/topic-rbi.svg",
+      "imageAlt": "Marriner S. Eccles Federal Reserve Board Building in Washington, D.C. — Formations of, Acquisitions by, and Mergers of Bank Holding Compa",
+      "imageCredit": "Federalreserve (Wikimedia Commons)",
+      "imageLicense": "Public domain",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
+      "imageBatchId": "batch-2026-12-17T055855-5add77"
+    },
+    {
+      "id": "0ad48016579b",
+      "slug": "2026-12-15-reserve-bank-of-india-small-finance-banks-branch-authorisati-0ad480",
+      "title": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026",
+      "summary": "RBI/2026-27/333 DOR.LIC.REC.No.277/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Small Fin...",
+      "detailedSummary": [
+        "RBI/2026-27/333 DOR.LIC.REC.No.277/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Small Finance Banks - Branch Authorisation) Directions, 2025 dated November 28, 2025 (Updated as on October 01, 2026) (hereinafte..."
+      ],
+      "summaryQuality": "brief",
+      "summaryFingerprint": "0a82d8a30f1a",
+      "category": "banking-and-finance",
+      "tags": [
+        "RBI",
+        "Annual Report",
+        "M&A",
+        "Corporate Governance",
+        "Banking",
+        "Mutual Funds"
+      ],
+      "sourceId": "rbi-notifications",
+      "sourceName": "Reserve Bank of India (Notifications)",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
+      "region": "India",
+      "officialSource": true,
+      "publishedAt": "2026-12-15T19:20:00.000Z",
+      "fetchedAt": "2026-12-17T05:58:55.426Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "banking-and-finance",
+        "indian-stock-market"
+      ],
+      "firstSeenAt": "2026-12-17T05:58:55.426Z",
+      "lastProcessedAt": "2026-12-17T05:58:55.426Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 801,
+      "primaryWordCount": 5132,
+      "primaryFactCount": 146,
+      "readingTimeMinutes": 5,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "Reserve Bank of India (Notifications) issued this official announcement on 16 December 2026: \"Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to Reserve Bank of India (Notifications), RBI/2026-27/333 DOR.LIC.REC.No.277/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Small Finance Banks - Branch Authorisation) Directions, 2025 dated November 28, 2025 (Updated as on October 01, 2026) (hereinafter referred to as 'the Directions'). The official record specifies that on a review of extant instructions on 'Business Facilitators / Business Correspondents Model' as contained in Chapter V of the aforesaid directions, and in exercise of the powers conferred by section 23 and Section 35 A of the Banking Regulation Act, 1949 and all other laws enabling the Reserve Bank of India (RBI) in this regard, RBI being satisfied that it is necessary and expedient in public interest to do so, hereby issues the Amendment Directions hereinafter specified.",
+            "Reporting on the measure shows that the Amendment Directions shall come into effect from April 01, 2027."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "As detailed in the filing, the Amendment Directions shall modify the aforesaid 'Directions' as under: (1) In paragraph 4, sub-paragraph (3) shall be substituted with the following: \"(3) 'Banking Outlet (BO)' includes a Branch manned by the bank's employees, a BC-BO and a Digital Banking Unit, unless the context otherwise requires.\" (2) In paragraph 4, the following definitions shall be inserted after sub-paragraph 3, namely: (3a) 'Branch' has the same meaning as assigned in Section 5(cc) of the Banking Regulation Act, 1949. Supervisory guidance notes that (3b) 'Business Correspondent (BC)' means a natural person, other than an employee of a bank ('Individual BC'), or a juridical person ('Juridical BC'), engaged by a bank to act on its behalf in delivering such banking and other financial services and undertaking such activities incidental or ancillary thereto, as are authorised by the bank and permitted to the bank under applicable laws, rules, regulations and directions. According to Reserve Bank of India (Notifications), (3c) Business Correspondent - Banking Outlet (BC-BO)' means a fixed-point service delivery unit operated by a BC or, where the BC is a Juridical BC, by its BC sub-agent, through which a bank provides services specified in paragraph 76M of these Directions, subject to the other applicable requirements of these Directions (3d) Business Correspondent - Banking Touchpoint (BC-BT)' means a service delivery point operated by a BC or, where the BC is a Juridical BC, by its BC sub-agent, through which a bank provides services specified in paragraph 76N of these Directions, subject to the other applicable requirements of these Directions.",
+            "The official record specifies that explanations: (i) Extension Counters, Satellite Offices, Part-shifted Branches, Ultra Small Branches and Specialised Branches, shall be classified as independent branches manned by bank's employee. Reporting on the measure shows that (ii) ATMs, E- lobbies, Bunch Note Acceptor Machines (BNAM), Cash Deposit Machines (CDM) / Recyclers, Point of Sale (PoS) terminals, E- Kiosks and Mobile Branches shall not be treated as 'BO' or 'BC-BT'. Supervisory guidance notes that (ii) The Board, or any committee to which power has been delegated by the Board, shall review the operations of BCs and BC sub-agents.",
+            "According to Reserve Bank of India (Notifications), the review shall, inter alia, include the position of payments made to BCs and BC sub-agents for services rendered and establish a framework for monitoring such payments by the top management of the bank. The official record specifies that the nature, frequency and intensity of monitoring and oversight shall be commensurate with the risks involved in the services delivered.\" (5) In Chapter III paragraph 9, sub-paragraph (2) shall be deleted. Reporting on the measure shows that (6) In paragraph 9, sub-paragraph (3), the words \"/part time banking outlets\" shall be deleted.\" (7) In paragraph 9, sub-paragraph (4) shall be substituted with the following: \"(4) An employee manned branch opened in a rural (Tier 5 and 6) centre which is already being served by a BC-BO of any commercial bank (including Small Finance Bank, Payments Bank, Regional Rural Bank and Local Area Bank) or by an employee manned branch of a Payments bank shall also be eligible to be treated as equivalent to opening a BO in a URC.\" (8) In paragraph 9, sub-paragraph (5) shall be deleted.",
+            "As detailed in the filing, (9) Paragraph 11 shall be substituted with the following: \"11. Supervisory guidance notes that the State Level Bankers' Committee (SLBC) / Union Territory Level Bankers' Committee (UTLBC) shall maintain an updated list of all URCs in the State / Union Territory (UT) and display the same on its website. According to Reserve Bank of India (Notifications), this list shall facilitate a bank to choose/indicate the place where it wishes to open a BO."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "RBI/2026-27/333 DOR.LIC.REC.No.277/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Small Finance Banks - Branch Authorisation) Directions, 2025 dated November 28, 2025 (Updated as on October 01, 2026) (hereinafter.",
+        "On a review of extant instructions on 'Business Facilitators / Business Correspondents Model' as contained in Chapter V of the aforesaid directions, and in exercise of the powers conferred by section 23 and Section 35 A of the Banking Regulation Act, 1949 and all other.",
+        "(3e) 'Business Correspondent Sub-agent (BC sub-agent)' means a natural person engaged by a Juridical BC and authorised by the bank to deliver such banking and other financial services and undertake such activities incidental or ancillary thereto, from among those entrusted to the Juridical BC.",
+        "The bank shall adopt technology-based solutions for managing risks and increasing the outreach in a secure, efficient and cost-effective manner."
+      ],
+      "supportingSources": [
+        {
+          "title": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026",
+          "sourceName": "Reserve Bank of India (Notifications)",
+          "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
+          "publishedAt": "2026-12-15T19:20:00.000Z",
+          "role": "primary"
+        },
+        {
+          "title": "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026",
+          "sourceName": "Reserve Bank of India (Notifications)",
+          "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0",
+          "publishedAt": "2026-12-15T19:20:00.000Z",
+          "role": "related_official"
+        },
+        {
+          "title": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026",
+          "sourceName": "Reserve Bank of India (Notifications)",
+          "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
+          "publishedAt": "2026-12-15T19:20:00.000Z",
+          "role": "related_official"
+        },
+        {
+          "title": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026",
+          "sourceName": "Reserve Bank of India (Notifications)",
+          "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0",
+          "publishedAt": "2026-12-15T19:20:00.000Z",
+          "role": "related_official"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": false,
+        "pdfExtracted": false,
+        "supportingCount": 4,
+        "primaryFactCount": 146,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-rbi-mumbai",
+      "image": "/images/photos/rbi-mumbai.webp",
+      "imageType": "photograph",
+      "imageFallback": "/images/topic-rbi.svg",
+      "imageAlt": "Reserve Bank of India headquarters building in Mumbai — Reserve Bank of India (Small Finance Banks - Branch Authorisation",
+      "imageCredit": "Anurag Vijay 03 (Wikimedia Commons)",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_Of_India_-_RBI_Mumbai.jpg",
+      "imageBatchId": "batch-2026-12-17T055855-5add77"
+    },
+    {
+      "id": "e827141bfe0a",
+      "slug": "2026-12-15-reserve-bank-of-india-local-area-banks-branch-authorisation-e82714",
+      "title": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026",
+      "summary": "RBI/2026-27/335 DOR.LIC.REC.No.279/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Local Area B...",
+      "detailedSummary": [
+        "RBI/2026-27/335 DOR.LIC.REC.No.279/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Local Area Banks - Branch Authorisation) Directions, 2025 dated November 28, 2025 (Updated as on October 01, 2026) (hereinafter refe..."
+      ],
+      "summaryQuality": "brief",
+      "summaryFingerprint": "8f9c12e06dec",
+      "category": "banking-and-finance",
+      "tags": [
+        "RBI",
+        "Annual Report",
+        "M&A",
+        "Corporate Governance",
+        "Banking",
+        "Mutual Funds"
+      ],
+      "sourceId": "rbi-notifications",
+      "sourceName": "Reserve Bank of India (Notifications)",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
+      "region": "India",
+      "officialSource": true,
+      "publishedAt": "2026-12-15T19:20:00.000Z",
+      "fetchedAt": "2026-12-17T05:58:55.426Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "banking-and-finance",
+        "indian-stock-market"
+      ],
+      "firstSeenAt": "2026-12-17T05:58:55.426Z",
+      "lastProcessedAt": "2026-12-17T05:58:55.426Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 832,
+      "primaryWordCount": 4835,
+      "primaryFactCount": 144,
+      "readingTimeMinutes": 5,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "Reserve Bank of India (Notifications) issued this official announcement on 16 December 2026: \"Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to Reserve Bank of India (Notifications), RBI/2026-27/335 DOR.LIC.REC.No.279/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Local Area Banks - Branch Authorisation) Directions, 2025 dated November 28, 2025 (Updated as on October 01, 2026) (hereinafter referred to as 'the Directions'). The official record specifies that on a review of extant instructions on 'Business Facilitators / Business Correspondents Model' as contained in Chapter IV of the aforesaid directions, and in exercise of the powers conferred by Section 23 and Section 35 A of the Banking Regulation Act, 1949 and all other laws enabling the Reserve Bank of India (RBI) in this regard, RBI being satisfied that it is necessary and expedient in public interest to do so, hereby issues the Amendment Directions hereinafter specified.",
+            "Reporting on the measure shows that these Directions shall be called the Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "As detailed in the filing, the Amendment Directions shall come into effect from April 01, 2027. Supervisory guidance notes that the Amendment Directions shall modify the aforesaid 'Directions' as under (1) In paragraph 4, sub-paragraph (3) shall be substituted with the following, namely: \"(3) 'Banking Outlet (BO)' includes a Branch manned by the bank's employees and a BC-BO unless the context otherwise requires. According to Reserve Bank of India (Notifications), (2) In paragraph 4, following definitions shall be inserted after sub-paragraph 3, namely: \"(3a) 'Branch' has the same meaning as assigned in Section 5(cc) of the Banking Regulation Act, 1949.",
+            "The official record specifies that (3b) 'Business Correspondent (BC)' means a natural person, other than an employee of a bank ('Individual BC'), or a juridical person ('Juridical BC'), engaged by a bank to act on its behalf in delivering such banking and other financial services and undertaking such activities incidental or ancillary thereto, as are authorised by the bank and permitted to the bank under applicable laws, rules, regulations and directions. Reporting on the measure shows that (3c) 'Business Correspondent - Banking Outlet (BC-BO)' means a fixed-point service delivery unit operated by a BC or, where the BC is a Juridical BC, by its BC sub-agent, through which a bank provides services specified in paragraph 54M of these Directions, subject to the other applicable requirements of these Directions. As detailed in the filing, explanations: (i) Extension Counters, Satellite Offices, Part-shifted Branches, Ultra Small Branches and Specialised Branches shall be classified as independent branches manned by bank's employee.",
+            "Supervisory guidance notes that (ii) ATMs, E- lobbies, Bunch Note Acceptor Machines (BNAM), Cash Deposit Machines (CDM) / Recyclers, Point of Sale (PoS) terminals, E- Kiosks and Mobile Branches shall not be treated as 'BO' or 'BC-BT'. The official record specifies that (ii) The Board, or any committee to which power has been delegated by the Board, shall review the operations of BCs and BC sub-agents. Reporting on the measure shows that the review shall, inter alia, include the position of payments made to BCs and BC sub-agents for services rendered and establish a framework for monitoring such payments by the top management of the bank.",
+            "As detailed in the filing, the nature, frequency and intensity of monitoring and oversight shall be commensurate with the risks involved in the services delivered.\". Supervisory guidance notes that 5) In Chapter III, paragraph 9, sub-paragraph (ii) shall be deleted. According to Reserve Bank of India (Notifications), 6) In paragraph 9, in sub-paragraph (iii), \"/part time banking outlets\" shall be deleted.",
+            "The official record specifies that 7) In paragraph 9, sub-paragraph (iv) shall be substituted with the following, namely: \"(iv) An employee manned branch opened in a rural (Tier 5 and 6) centre which is already being served by a BC-BO of any commercial bank (including Small Finance Bank, Payments Bank, Regional Rural Bank and Local Area Bank) or by an employee manned branch of a Payments bank shall also be eligible to be treated as equivalent to opening a BO in a URC.\" 8) In paragraph 9, sub-paragraph (v) shall be deleted. Reporting on the measure shows that 9) Paragraph 11 shall be substituted with the following, namely: \"11. As detailed in the filing, the State Level Bankers' Committee (SLBC) / Union Territory Level Bankers' Committee (UTLBC) shall maintain an updated list of all URCs in the State / Union Territory (UT) and display the same on its website.",
+            "Supervisory guidance notes that this list shall facilitate a bank to choose/indicate the place where it wishes to open a BO. According to Reserve Bank of India (Notifications), the bank shall inform and coordinate with the SLBC / UTLBC Convenor bank to earmark the centre identified by it. As detailed in the filing, 11) In Chapter III, the following paragraph shall be inserted after paragraph 12, namely: \"12A."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "RBI/2026-27/335 DOR.LIC.REC.No.279/22.01.001/2026-27 December 15, 2026 Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Local Area Banks - Branch Authorisation) Directions, 2025 dated November 28, 2025 (Updated as on October 01, 2026) (hereinafter.",
+        "On a review of extant instructions on 'Business Facilitators / Business Correspondents Model' as contained in Chapter IV of the aforesaid directions, and in exercise of the powers conferred by Section 23 and Section 35 A of the Banking Regulation Act, 1949 and all other.",
+        "These Directions shall be called the Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026.",
+        "The bank shall adopt technology-based solutions for managing risks and increasing the outreach in a secure, efficient and cost-effective manner."
+      ],
+      "supportingSources": [
+        {
+          "title": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026",
+          "sourceName": "Reserve Bank of India (Notifications)",
+          "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
+          "publishedAt": "2026-12-15T19:20:00.000Z",
+          "role": "primary"
+        },
+        {
+          "title": "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026",
+          "sourceName": "Reserve Bank of India (Notifications)",
+          "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0",
+          "publishedAt": "2026-12-15T19:20:00.000Z",
+          "role": "related_official"
+        },
+        {
+          "title": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026",
+          "sourceName": "Reserve Bank of India (Notifications)",
+          "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0",
+          "publishedAt": "2026-12-15T19:20:00.000Z",
+          "role": "related_official"
+        },
+        {
+          "title": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026",
+          "sourceName": "Reserve Bank of India (Notifications)",
+          "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
+          "publishedAt": "2026-12-15T19:20:00.000Z",
+          "role": "related_official"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": false,
+        "pdfExtracted": false,
+        "supportingCount": 4,
+        "primaryFactCount": 144,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-banking-institution",
+      "image": "/images/photos/banking-institution.webp",
+      "imageType": "photograph",
+      "imageFallback": "/images/category-banking.svg",
+      "imageAlt": "Classical carved columns inside a major banking hall — Reserve Bank of India (Local Area Banks - Branch Authorisation) A",
+      "imageCredit": "Anne and David (Wikimedia Commons)",
+      "imageLicense": "Public domain",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:HSBC_Bank_Interior_Carved_Columns.jpg",
+      "imageBatchId": "batch-2026-12-17T055855-5add77"
+    },
+    {
+      "id": "e6278c0b6165",
+      "slug": "2026-12-15-reserve-bank-of-india-rural-co-operative-banks-branch-author-e6278c",
+      "title": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+      "summary": "RBI/2026-27/338 DOR.LIC.REC.No.282/07-01-000/2026-27 December 15, 2026 Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Rura...",
+      "detailedSummary": [
+        "RBI/2026-27/338 DOR.LIC.REC.No.282/07-01-000/2026-27 December 15, 2026 Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Directions, 2025 dated December 04, 2025 (hereinafter referred to as 'the D...",
+        "On a review, it has been decided to permit Rural Co-operative Banks to engage Business Correspondents (BCs)."
+      ],
+      "summaryQuality": "detailed",
+      "summaryFingerprint": "6cdaa2b80e15",
+      "category": "banking-and-finance",
+      "tags": [
+        "RBI",
+        "Annual Report",
+        "Corporate Governance",
+        "Banking"
+      ],
+      "sourceId": "rbi-notifications",
+      "sourceName": "Reserve Bank of India (Notifications)",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0",
+      "region": "India",
+      "officialSource": true,
+      "publishedAt": "2026-12-15T19:20:00.000Z",
+      "fetchedAt": "2026-12-17T05:58:55.426Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "banking-and-finance",
+        "indian-stock-market"
+      ],
+      "firstSeenAt": "2026-12-17T05:58:55.426Z",
+      "lastProcessedAt": "2026-12-17T05:58:55.426Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 792,
+      "primaryWordCount": 3209,
+      "primaryFactCount": 107,
+      "readingTimeMinutes": 4,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "Reserve Bank of India (Notifications) issued this official announcement on 16 December 2026: \"Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to Reserve Bank of India (Notifications), RBI/2026-27/338 DOR.LIC.REC.No.282/07-01-000/2026-27 December 15, 2026 Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Directions, 2025 dated December 04, 2025 (hereinafter referred to as 'the Directions'). The official record specifies that on a review, it has been decided to permit Rural Co-operative Banks to engage Business Correspondents (BCs).",
+            "Reporting on the measure shows that in exercise of the powers conferred by Section 35A and Section 23 read with Section 56 of the Banking Regulation Act, 1949 and all other laws enabling the Reserve Bank of India (RBI) in this regard, RBI being satisfied that it is necessary and expedient in public interest to do so, hereby issues the Amendment Directions hereinafter specified."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "Supervisory guidance notes that the above amendments shall come into effect from April 01, 2027. According to Reserve Bank of India (Notifications), the Amendment Directions shall modify the aforesaid 'Directions' as under: (1) In paragraph 4, following definitions shall be inserted after sub-paragraph 3, namely: \"(4) 'Branch' will have the same meaning as assigned in Section 5(cc) of the Banking Regulation Act, 1949. The official record specifies that (5) 'Business Correspondent (BC)' means a natural person, other than an employee of a bank ('Individual BC'), or a juridical person ('Juridical BC'), engaged by a bank to act on its behalf in delivering such banking and other financial services and undertaking such activities incidental or ancillary thereto, as are authorised by the bank and permitted to the bank under applicable laws, rules, regulations and directions.",
+            "Reporting on the measure shows that (6) 'Business Correspondent - Banking Touchpoint (BC-BT)' means a service delivery point operated by a BC or, where the BC is a Juridical BC, by its BC sub-agent, through which a bank provides services specified in these Directions, subject to the other applicable requirements of these Directions. As detailed in the filing, explanation: Extension Counters, ATMs, E- lobbies, Bunch Note Acceptor Machines (BNAM), Cash Deposit Machines (CDM) / Recyclers, Point of Sale (PoS) terminals and E- Kiosks shall not be treated as 'BC-BT'. Supervisory guidance notes that (7) 'Business Correspondent Sub-agent (BC sub-agent)' means a natural person engaged by a Juridical BC and authorised by the bank to deliver such banking and other financial services and undertake such activities incidental or ancillary thereto, from among those entrusted to the Juridical BC by the bank, in accordance with these Directions.\" (2) After paragraph 5 of Chapter I, the following new chapter and paragraphs shall be inserted, namely: \"Chapter IA - Role of Board of Directors A.",
+            "The official record specifies that the policy shall be updated periodically to keep it aligned with revised RBI guidelines. Supervisory guidance notes that use of Business Correspondents: The Board, or any committee to which power has been delegated by the Board, shall review the operations of BCs and BC sub-agents. According to Reserve Bank of India (Notifications), the review shall, inter alia, include the position of payments made to BCs and BC sub-agents for services rendered and establish a framework for monitoring such payments by the top management of the bank.",
+            "The official record specifies that the nature, frequency and intensity of monitoring and oversight shall be commensurate with the risks involved in the services delivered.\" (3) After paragraph 42 of Chapter II, the following new chapter, and paragraphs shall be inserted, namely: \"Chapter IIA - Use of Business Correspondents by RCBs A. Reporting on the measure shows that a bank, which satisfies the eligibility criteria for business authorization (ECBA) as laid down in para 7 of Chapter-II of the Directions is eligible to engage the services of Business Correspondents (BCs), subject to compliance with the guidelines contained in these Directions. As detailed in the filing, a bank fulfilling the aforesaid conditions may approach the concerned Regional Office of RBI through PRAVAAH portal ( https://pravaah.rbi.org.in ) for permission to engage BCs.",
+            "Supervisory guidance notes that guidelines for engaging Business Correspondents (BCs) B.1 Eligible persons for engagement as BCs 42B. According to Reserve Bank of India (Notifications), a bank may engage a natural person, other than its own employees, or a juridical person as its BC, subject to these Directions. The official record specifies that however, the following entities shall not be engaged as BCs: (1) Commercial bank (including Small Finance Bank, Regional Rural Bank and Local Area Bank), except Payments Bank, (2) A co-operative bank, (3) Deposit taking Non-Banking Finance Companies, and (4) Primary Agricultural Credit Society, whose byelaws allow it to accept deposits."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "RBI/2026-27/338 DOR.LIC.REC.No.282/07-01-000/2026-27 December 15, 2026 Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 Please refer to the Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Directions, 2025 dated December 04, 2025 (hereinafter referred to as 'the Directions').",
+        "In exercise of the powers conferred by Section 35A and Section 23 read with Section 56 of the Banking Regulation Act, 1949 and all other laws enabling the Reserve Bank of India (RBI) in this regard, RBI being satisfied that it is necessary and expedient.",
+        "On a review, it has been decided to permit Rural Co-operative Banks to engage Business Correspondents (BCs).",
+        "(2) Engagement of Business Correspondents (BCs) with the objectives of adequate oversight of the BCs as well as provision of services to customers, putting in place an effective grievance redressal system."
+      ],
+      "supportingSources": [
+        {
+          "title": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+          "sourceName": "Reserve Bank of India (Notifications)",
+          "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0",
+          "publishedAt": "2026-12-15T19:20:00.000Z",
+          "role": "primary"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": false,
+        "pdfExtracted": false,
+        "supportingCount": 1,
+        "primaryFactCount": 107,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-gen-banking-bd0d80db",
+      "image": "/images/articles/banking/banking-editorial-v2-26-bd0d80db.svg",
+      "imageType": "illustration",
+      "imageFallback": "/images/category-banking.svg",
+      "imageAlt": "Original MarketLens editorial illustration for Reserve Bank of India (Notifications): Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directio",
+      "imageCredit": "MarketLens Editorial Illustration (Original SVG)",
+      "imageLicense": "Original MarketLens Asset",
+      "imageSourceUrl": "",
+      "imageBatchId": "batch-2026-12-17T055855-5add77"
+    },
+    {
+      "id": "fc179a653f09",
+      "slug": "2026-12-15-framework-for-electronic-gold-receipts-and-standard-operatin-fc179a",
+      "title": "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments",
+      "summary": "",
+      "detailedSummary": [
+        "SEBI issued this official announcement published on 16 December 2026 covering Indian financial markets and regulation. Because the source RSS feed supplies only the headline and link without a detailed abstract, readers should refer to the original document below for complete details."
+      ],
+      "summaryQuality": "metadata_only",
+      "summaryFingerprint": "348e81e5abde",
+      "category": "indian-stock-market",
+      "tags": [
+        "SEBI",
+        "Corporate Governance"
+      ],
+      "sourceId": "sebi-updates",
+      "sourceName": "SEBI",
+      "sourceUrl": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
+      "region": "India",
+      "officialSource": true,
+      "publishedAt": "2026-12-15T18:30:00.000Z",
+      "fetchedAt": "2026-12-17T05:58:55.426Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "indian-stock-market"
+      ],
+      "firstSeenAt": "2026-12-17T05:58:55.426Z",
+      "lastProcessedAt": "2026-12-17T05:58:55.426Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 682,
+      "primaryWordCount": 2967,
+      "primaryFactCount": 101,
+      "readingTimeMinutes": 4,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "SEBI issued this official announcement on 16 December 2026: \"Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to SEBI, dec 16, 2026 | Circular No.: HO/47/16/13(18)2026-MRD-POD1/I/27778/2026​. The official record specifies that CIRCULAR HO/47/16/13(18)2026-MRD-POD1/I/27778/2026 December 1 6 , 2026 To, All Recognised Stock Exchanges and Clearing Corporations All Depositories All registered Vault Managers All Asset Management Companies (AMCs) All Custodians Dear Sir / Madam, Subject: Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion r e l a t e d instruments.",
+            "Reporting on the measure shows that SEBI Board in its meeting held on September 24, 2026 approved amendments to the SEBI (Vault Managers) Regulations, 2021 (hereafter referred as “VM Regulations” ) to expand its scope to vaulting services provided by Vault Managers ( VMs ) for all SEBI specified bullion related instruments."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "Supervisory guidance notes that accordingly, the framework for EGRs, as prescribed under SEBI Master Circular for Electronic Gold Receipts dated June 24, 2024 (hereinafter referred to as “Master Circular for EGRs” ) and modified to the extent of the amended SEBI (Vault Manager) Regulations, along with standard operating procedures for providing vaulting services in respect of SEBI specified bullion related instruments, is enclosed as Annexure-I . According to SEBI, the provisions prescribed in this circular shall come into effect from Jan 07, 2027. As detailed in the filing, the Circular is issued with the approval of the competent authority.",
+            "According to SEBI, yours faithfully, Neetika Rajpal Deputy General Manager Market Regulation Department Email: neetikar@sebi.gov.in Phone Number: 022-26449628 Annexure - I Table of Contents Chapter Details Page Number Chapter 1 - Electronic Gold Receipts (EGRs) 4 Chapter 2 - Standard Operating Procedures for providing vaulting services for storage of bullion underlying Derivatives contracts 10 Chapter 3 - Standard Operating Procedures for Vault Managers (VMs) for all SEBI Specified Bullion related instruments 13 Chapter 4 - Infrastructure Requirements for Vault Managers (VMs) 16 Chapter 5 - Procedure for seeking prior approval for change in control of Vault Managers 22 Annexure A- Format for disclosure of Complaint received and Redressal thereof by Vault Manager 24 Annexure B – Declaration-Cum-Undertaking for change in control of Vault Managers 25 Chapter 1 – Electronic Gold Receipts (EGRs) 1.1. The official record specifies that framework for operationalizing trading of Electronic Gold Receipts 1.1.1. Reporting on the measure shows that ( As prescribed under para 1.1 of Chapter 1 of Master Circular for EGRs) 1.1.2.",
+            "As detailed in the filing, the stock exchange/s desirous of trading in electronic gold receipts (EGRs) may apply to SEBI for approval of trading of EGRs in new segment. Supervisory guidance notes that the Stock Exchanges shall, for this purpose, empanel refineries (hereinafter referred to as “accredited refineries”) which meet the Bullion Delivery Standards as specified in this framework. According to SEBI, bullion Delivery Standards : For the purpose of EGRs, Bullion Delivery Standards shall mean the standard of ‘ gold ’ which complies either with LBMA Good Delivery Standards or norms prescribed by SEBI or Stock Exchanges.",
+            "The official record specifies that first Tranche  Creation of EGR: 1.1.7.4.1. Reporting on the measure shows that the EGR shall reflect in the demat account of the beneficial owner maintained with the Depository Participant. As detailed in the filing, for the purpose of EGRs, “Beneficial Owner” means a person whose name is recorded as such with a depository/ depository participant.",
+            "Supervisory guidance notes that product Specifications 1.3.1. According to SEBI, in addition to ISIN norms specified in this chapter, the ISINs of EGRs shall also contain details of deposit unit and trading unit, for the purpose of easy identification by the investors. The official record specifies that comprehensive Risk Management Framework Margins 1.4.1.",
+            "Reporting on the measure shows that (As prescribed under para 5.8 of Chapter 5 of Master Circular for EGRs) Reporting and Verification of Margins 1.4.9. As detailed in the filing, (As prescribed under para 5.17 of Chapter 5 of Master Circular for EGRs) Activity Schedule 1.4.18. Supervisory guidance notes that (As prescribed under para 5.22 of Chapter 5 of Master Circular for EGRs) EGR Pay-in Shortages 1.4.23.",
+            "According to SEBI, standard Operating Guidelines for Vault Managers and Depositories A. The official record specifies that modalities for Vault Managers and Depositories 1.5.8. Reporting on the measure shows that the Vault Manager shall accept deposits coming only through accredited refineries or nominated agencies [as nominated by the Directorate General of Foreign Trade for Import of gold under the Foreign Trade (Development and Regulation) Act, 1992).",
+            "As detailed in the filing, on acceptance of the gold, the Vault Manager shall furnish a physical or electronic receipt to the depositor or its authorized representative. Supervisory guidance notes that the Vault Manager shall also ensure that at the time of the deposit, it has furnished acknowledgment receipt to the depositor and has collected all the necessary documentation to ensure that the gold is traceable. According to SEBI, (As prescribed under para 3.16.1.8.10 of Chapter 3 of Master Circular for EGRs) 1.5.10.1.8.11."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "CIRCULAR HO/47/16/13(18)2026-MRD-POD1/I/27778/2026 December 1 6 , 2026 To, All Recognised Stock Exchanges and Clearing Corporations All Depositories All registered Vault Managers All Asset Management Companies (AMCs) All Custodians Dear Sir / Madam, Subject: Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting.",
+        "This Circular is issued in exercise of the powers conferred under Section 11 (1) of the Securities and Exchange Board of India Act, 1992, read with Regulation 51 of the Securities Contracts (Regulation) (Stock Exchange and Clearing Corporations) Regulations, 2018 and Section 26(3).",
+        "Amendments to SEBI (Vault Managers) Regulations, 2021, have been published in the Official Gazette on Oct 09, 2026, bringing the vaulting services provided by the VMs for SEBI specified bullion related instruments including derivatives on bullion, and bullion Exchange Traded Funds (ETFs), under the regulatory.",
+        "The Stock Exchanges, Clearing Corporations, Depositories, Vault Managers, Asset Management Companies and Custodians are advised to make necessary changes to their systems for implementation of provisions prescribed in this circular."
+      ],
+      "supportingSources": [
+        {
+          "title": "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments",
+          "sourceName": "SEBI",
+          "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
+          "publishedAt": "2026-12-15T18:30:00.000Z",
+          "role": "primary"
+        },
+        {
+          "title": "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments (Official PDF Attachment)",
+          "sourceName": "SEBI",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797421603889.pdf",
+          "publishedAt": "2026-12-15T18:30:00.000Z",
+          "role": "primary_document"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": true,
+        "pdfAttempted": true,
+        "pdfExtracted": true,
+        "pdfDocumentUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797421603889.pdf",
+        "supportingCount": 2,
+        "primaryFactCount": 101,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-sebi-bhavan",
+      "image": "/images/photos/sebi-bhavan.jpg",
+      "imageType": "photograph",
+      "imageFallback": "/images/category-indian-markets.svg",
+      "imageAlt": "SEBI Bhavan, headquarters of the Securities and Exchange Board of India at Bandra-Kurla Complex, Mumbai",
+      "imageCredit": "Photo: Jimmy vikas / Wikimedia Commons (CC BY-SA 3.0)",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:SEBI_Bhavan.jpg",
+      "imageBatchId": "batch-2026-12-17T055855-5add77"
+    },
     {
       "id": "2dfc2b06868c",
       "slug": "2026-12-15-bowman-introductory-remarks-2dfc2b",
