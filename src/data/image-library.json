@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-17T15:08:46.287Z",
-  "totalImages": 80,
+  "updatedAt": "2026-12-18T20:34:35.520Z",
+  "totalImages": 83,
   "images": [
     {
       "id": "img-rbi-mumbai",
@@ -132,9 +132,15 @@
       "attribution": "Federalreserve (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-17T15:08:46.287Z",
-      "usageCount": 10,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 11,
       "usedInArticles": [
+        {
+          "articleId": "f09d78329ce0",
+          "slug": "2026-12-18-bowman-opening-remarks-f09d78",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "3e3745dbc2b7",
           "slug": "2026-12-17-regulation-a-extensions-of-credit-by-federal-reserve-banks-3e3745",
@@ -188,12 +194,6 @@
           "slug": "2026-12-07-global-markets-5-key-triggers-investors-will-track-this-week-f05350",
           "batchId": "2026-12-07T08:35",
           "assignedAt": "2026-12-07T08:44:21.468Z"
-        },
-        {
-          "articleId": "2a7655e4368f",
-          "slug": "2026-12-06-us-markets-week-ahead-federal-reserve-rate-decision-november-2a7655",
-          "batchId": "2026-12-06T19:59",
-          "assignedAt": "2026-12-07T08:44:21.468Z"
         }
       ],
       "region": "Global",
@@ -235,9 +235,15 @@
       "attribution": "Niyantha Shekhar (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-17T15:08:46.287Z",
-      "usageCount": 10,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 11,
       "usedInArticles": [
+        {
+          "articleId": "fe8c4c65434a",
+          "slug": "2026-12-16-order-in-respect-of-vijay-chemical-industries-india-p-ltd-is-fe8c4c",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "8d55b1fb011e",
           "slug": "2026-12-15-settlement-order-in-the-matter-of-aavishkaar-india-micro-ven-8d55b1",
@@ -290,12 +296,6 @@
           "articleId": "6212ad9c4827",
           "slug": "2026-12-02-settlement-order-in-the-matter-of-irregularities-in-the-ipo-6212ad",
           "batchId": "2026-12-06T20:09",
-          "assignedAt": "2026-12-07T08:44:21.468Z"
-        },
-        {
-          "articleId": "83d299f724b2",
-          "slug": "2026-12-06-stock-market-outlook-us-fed-meeting-to-fii-flows-5-factors-t-83d299",
-          "batchId": "2026-12-06T19:59",
           "assignedAt": "2026-12-07T08:44:21.468Z"
         }
       ],
@@ -543,9 +543,15 @@
       "attribution": "Ronakshah1990 (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_Block,_Secretariat_Building,_New_Delhi_-_1.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-12T20:27:33.649Z",
-      "usageCount": 8,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 9,
       "usedInArticles": [
+        {
+          "articleId": "381d6f80a4de",
+          "slug": "2026-12-17-common-advertisement-code-for-specified-sebi-regulated-entit-381d6f",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "d6832d9f2820",
           "slug": "2026-12-10-appeal-no-7180-of-2026-filed-by-ajay-pratap-singh-d6832d",
@@ -632,9 +638,15 @@
       "attribution": "Rakesh from Bangalore (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bandra_Kurla_Complex_2006.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-17T15:08:46.287Z",
-      "usageCount": 11,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 12,
       "usedInArticles": [
+        {
+          "articleId": "e6251f12bef7",
+          "slug": "2026-12-17-appeal-no-7194-7195-of-2026-filed-by-vinod-kumar-jain-e6251f",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "cec1dc5db799",
           "slug": "2026-12-16-appeal-no-7187-of-2026-filed-by-akshay-naresh-sikchi-cec1dc",
@@ -688,12 +700,6 @@
           "slug": "2026-12-04-sec-charges-freedom-holding-corp-and-ceo-timur-turlov-with-f-cf8185",
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-08T17:57:51.830Z"
-        },
-        {
-          "articleId": "008035a2aff4",
-          "slug": "2026-12-02-additional-measures-to-strengthen-business-continuity-plan-b-008035",
-          "batchId": "2026-12-06T20:09",
-          "assignedAt": "2026-12-07T08:44:21.468Z"
         }
       ],
       "region": "India",
@@ -929,9 +935,15 @@
       "attribution": "Bertrand SOUBEYRAND (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porte-conteneurs_Maersk_Congo_Tanger_med.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-08T19:12:23.092Z",
-      "usageCount": 6,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 7,
       "usedInArticles": [
+        {
+          "articleId": "04885af4c972",
+          "slug": "2026-12-18-self-regulatory-organizations-the-nasdaq-stock-market-llc-no-04885a",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "417992022ab5",
           "slug": "2026-12-07-establishment-of-the-conneaut-creek-viticultural-area-417992",
@@ -2086,9 +2098,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-17T15:08:46.287Z",
-      "usageCount": 4,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 5,
       "usedInArticles": [
+        {
+          "articleId": "e0f9f99a1324",
+          "slug": "2026-12-18-ecb-wage-tracker-at-2-7-in-2027-e0f9f9",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "faf1d5b3f20c",
           "slug": "2026-12-17-monetary-policy-decisions-faf1d5",
@@ -2152,9 +2170,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-17T15:08:46.287Z",
-      "usageCount": 4,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 5,
       "usedInArticles": [
+        {
+          "articleId": "c66a5244d451",
+          "slug": "2026-12-17-monetary-policy-committee-dates-for-2028-c66a52",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "797f38d15381",
           "slug": "2026-12-17-exchange-of-letters-between-the-governor-and-the-chancellor-797f38",
@@ -2218,9 +2242,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-17T15:08:46.287Z",
-      "usageCount": 9,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 10,
       "usedInArticles": [
+        {
+          "articleId": "ed985c838e75",
+          "slug": "2026-12-18-sec-publishes-updated-market-statistics-highlighting-increas-ed985c",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "9e2b4bb945b0",
           "slug": "2026-12-17-self-regulatory-organizations-investors-exchange-llc-notice-9e2b4b",
@@ -2315,9 +2345,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-17T15:08:46.287Z",
-      "usageCount": 9,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 10,
       "usedInArticles": [
+        {
+          "articleId": "7e82bc97bccb",
+          "slug": "2026-12-18-agency-information-collection-activities-proposed-collection-7e82bc",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "49cda9688766",
           "slug": "2026-12-17-self-regulatory-organizations-texas-stock-exchange-llc-notic-49cda9",
@@ -2412,9 +2448,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-17T15:08:46.287Z",
-      "usageCount": 9,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 10,
       "usedInArticles": [
+        {
+          "articleId": "63b47f5b6375",
+          "slug": "2026-12-18-self-regulatory-organizations-cboe-edgx-exchange-inc-notice-63b47f",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "0adb219d14c4",
           "slug": "2026-12-17-self-regulatory-organizations-the-nasdaq-stock-market-llc-no-0adb21",
@@ -2509,9 +2551,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-17T15:08:46.287Z",
-      "usageCount": 8,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 9,
       "usedInArticles": [
+        {
+          "articleId": "1a68472ee3dd",
+          "slug": "2026-12-18-marshall-wace-llp-1a6847",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "85eee8b78be5",
           "slug": "2026-12-17-self-regulatory-organizations-nasdaq-phlx-llc-notice-of-fili-85eee8",
@@ -2604,9 +2652,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-17T05:58:55.426Z",
-      "usageCount": 3,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 4,
       "usedInArticles": [
+        {
+          "articleId": "be44cde3264c",
+          "slug": "2026-12-17-federal-reserve-board-announces-termination-of-enforcement-a-be44cd",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "db44f869ecaa",
           "slug": "2026-12-16-sec-charges-investment-adviser-rtw-with-repeat-beneficial-ow-db44f8",
@@ -2663,9 +2717,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-17T15:08:46.287Z",
-      "usageCount": 10,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 11,
       "usedInArticles": [
+        {
+          "articleId": "b44b2f026459",
+          "slug": "2026-12-16-order-in-respect-of-gharda-chemicals-ltd-issued-under-rc-374-b44b2f",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "ae248f808d9e",
           "slug": "2026-12-15-settlement-order-in-the-matter-of-stakeboat-capital-trust-ii-ae248f",
@@ -2719,12 +2779,6 @@
           "slug": "2026-12-07-sebi-holds-interaction-with-csr-heads-to-promote-participati-cb9eed",
           "batchId": "batch-2026-12-08T181421-27e447",
           "assignedAt": "2026-12-08T19:12:23.092Z"
-        },
-        {
-          "articleId": "cd836b9c4874",
-          "slug": "2026-12-07-sebi-and-whatsapp-strengthen-collaboration-on-investment-sca-cd836b",
-          "batchId": "batch-2026-12-08T175751-2f47d0",
-          "assignedAt": "2026-12-08T19:12:23.092Z"
         }
       ]
     },
@@ -2767,9 +2821,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-17T15:08:46.287Z",
-      "usageCount": 6,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 7,
       "usedInArticles": [
+        {
+          "articleId": "b81b6c925381",
+          "slug": "2026-12-17-appeal-no-7191-of-2026-filed-by-sawai-ram-b81b6c",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "3c0de7e2e2b6",
           "slug": "2026-12-16-appeal-no-7188-of-2026-filed-by-hemant-chhajer-3c0de7",
@@ -2898,9 +2958,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-15T19:36:58.922Z",
-      "usageCount": 6,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 7,
       "usedInArticles": [
+        {
+          "articleId": "fb039b6b3868",
+          "slug": "2026-12-17-appeal-no-7196-of-2026-filed-by-pulkit-prashant-fb039b",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "1e486b4458b1",
           "slug": "2026-12-15-scheduled-banks-statement-of-position-in-india-as-on-novembe-1e486b",
@@ -2963,9 +3029,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-17T05:58:55.426Z",
-      "usageCount": 4,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 5,
       "usedInArticles": [
+        {
+          "articleId": "d7e159de8a0d",
+          "slug": "2026-12-18-agency-information-collection-activities-submission-for-omb-d7e159",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "b1eeb98def4e",
           "slug": "2026-12-16-order-approving-public-company-accounting-oversight-board-bu-b1eeb9",
@@ -3112,9 +3184,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-14T03:50:01.937Z",
-      "usageCount": 2,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 3,
       "usedInArticles": [
+        {
+          "articleId": "bff5164470f1",
+          "slug": "2026-12-18-imara-calculation-for-calendar-year-2027-under-the-terrorism-bff516",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "3f631f3b7ae3",
           "slug": "2026-12-14-sunshine-act-meetings-3f631f",
@@ -3154,9 +3232,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-15T19:36:58.922Z",
-      "usageCount": 2,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 3,
       "usedInArticles": [
+        {
+          "articleId": "c7fa3e1b75ec",
+          "slug": "2026-12-17-appeal-no-7198-of-2026-filed-by-sanjaykumar-laxmanbhai-praja-c7fa3e",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "964609a2f1df",
           "slug": "2026-12-15-self-regulatory-organizations-nyse-american-llc-notice-of-fi-964609",
@@ -3242,9 +3326,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "eae5ca7daece",
+          "slug": "2026-12-17-appeal-no-7190-of-2026-filed-by-praveen-kumar-jain-eae5ca",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "da5228aaa099",
           "slug": "2026-12-07-statement-on-the-commencement-of-overnight-trading-on-u-s-ex-da5228",
@@ -4429,9 +4519,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-12T20:27:33.649Z",
-      "usageCount": 2,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 3,
       "usedInArticles": [
+        {
+          "articleId": "49a9e78b1ad4",
+          "slug": "2026-12-18-pra-fca-and-lloyd-s-implement-coordinated-approach-to-appoin-49a9e7",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "3ea8f396b33a",
           "slug": "2026-12-11-new-rules-ensure-safeguards-for-insurers-use-of-funded-reins-3ea8f3",
@@ -4471,9 +4567,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-12T20:27:33.649Z",
-      "usageCount": 2,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 3,
       "usedInArticles": [
+        {
+          "articleId": "af8518b9595e",
+          "slug": "2026-12-17-federal-reserve-board-invites-comment-on-proposal-to-update-af8518",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "d30b425e0cdf",
           "slug": "2026-12-09-federal-reserve-board-and-federal-open-market-committee-rele-d30b42",
@@ -4621,9 +4723,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-12T20:27:33.649Z",
-      "lastUsedAt": "2026-12-15T19:36:58.922Z",
-      "usageCount": 2,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 3,
       "usedInArticles": [
+        {
+          "articleId": "2dbeacafdfa6",
+          "slug": "2026-12-17-federal-reserve-board-issues-enforcement-action-with-former-2dbeac",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "bc04b83bb983",
           "slug": "2026-12-15-change-in-bank-control-notices-acquisitions-of-shares-of-a-b-bc04b8",
@@ -4662,9 +4770,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-12T20:27:33.649Z",
-      "lastUsedAt": "2026-12-15T19:36:58.922Z",
-      "usageCount": 2,
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 3,
       "usedInArticles": [
+        {
+          "articleId": "f81f4b87c425",
+          "slug": "2026-12-17-appeal-no-7199-of-2026-filed-by-manoj-jain-f81f4b",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        },
         {
           "articleId": "b3ac7f1993c4",
           "slug": "2026-12-15-agency-information-collection-activities-information-collect-b3ac7f",
@@ -4679,6 +4793,108 @@
         }
       ],
       "exclusiveInstitution": null
+    },
+    {
+      "id": "img-gen-regulation-4b168ae9",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-43-4b168ae9.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "corporate governance"
+      ],
+      "description": "Original MarketLens editorial illustration depicting regulatory enforcement & compliance",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-18T20:34:35.520Z",
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "3e81bf25919b",
+          "slug": "2026-12-17-appeal-no-7200-7201-of-2026-filed-by-haribhajan-meena-3e81bf",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-b757e303",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-44-b757e303.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "corporate governance"
+      ],
+      "description": "Original MarketLens editorial illustration depicting regulatory enforcement & compliance",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-18T20:34:35.520Z",
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "3a6da79dcd7e",
+          "slug": "2026-12-17-appeal-no-7202-of-2026-filed-by-v-kamatchisundaram-3a6da7",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-46d42e96",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-45-46d42e96.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "corporate governance"
+      ],
+      "description": "Original MarketLens editorial illustration depicting capital markets regulation",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-18T20:34:35.520Z",
+      "lastUsedAt": "2026-12-18T20:34:35.520Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "65452622fe5a",
+          "slug": "2026-12-17-settlement-order-in-the-matter-of-suumaya-industries-limited-654526",
+          "batchId": "batch-2026-12-18T203435-d9c7da",
+          "assignedAt": "2026-12-18T20:34:35.520Z"
+        }
+      ]
     }
   ]
 }
