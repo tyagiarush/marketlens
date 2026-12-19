@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-18T20:34:35.520Z",
+  "updatedAt": "2026-12-19T05:21:03.586Z",
   "totalImages": 83,
   "images": [
     {
@@ -2551,9 +2551,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-18T20:34:35.520Z",
-      "usageCount": 9,
+      "lastUsedAt": "2026-12-19T05:21:03.586Z",
+      "usageCount": 10,
       "usedInArticles": [
+        {
+          "articleId": "e0c22c5200c7",
+          "slug": "2026-12-18-sec-rescinds-regulation-nms-rules-611-and-610-e-e0c22c",
+          "batchId": "batch-2026-12-19T052103-895169",
+          "assignedAt": "2026-12-19T05:21:03.586Z"
+        },
         {
           "articleId": "1a68472ee3dd",
           "slug": "2026-12-18-marshall-wace-llp-1a6847",
@@ -4808,7 +4814,7 @@
         "regulation",
         "corporate governance"
       ],
-      "description": "Original MarketLens editorial illustration depicting regulatory enforcement & compliance",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -4826,7 +4832,8 @@
           "batchId": "batch-2026-12-18T203435-d9c7da",
           "assignedAt": "2026-12-18T20:34:35.520Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-b757e303",
@@ -4842,7 +4849,7 @@
         "regulation",
         "corporate governance"
       ],
-      "description": "Original MarketLens editorial illustration depicting regulatory enforcement & compliance",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -4860,7 +4867,8 @@
           "batchId": "batch-2026-12-18T203435-d9c7da",
           "assignedAt": "2026-12-18T20:34:35.520Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-46d42e96",
@@ -4876,7 +4884,7 @@
         "regulation",
         "corporate governance"
       ],
-      "description": "Original MarketLens editorial illustration depicting capital markets regulation",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -4894,7 +4902,8 @@
           "batchId": "batch-2026-12-18T203435-d9c7da",
           "assignedAt": "2026-12-18T20:34:35.520Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     }
   ]
 }
