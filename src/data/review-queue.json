@@ -1,8 +1,67 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-19T14:15:20.924Z",
+  "updatedAt": "2026-12-19T19:51:40.551Z",
   "totalItems": 200,
   "items": [
+    {
+      "id": "e69bb78f6c2f",
+      "slug": "2026-12-19-tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-e69bb7",
+      "title": "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
+      "summary": "Tech Mahindra overtook Wipro in market capitalisation, closing at ₹1.88 lakh crore against Wipro’s ₹1.85 lakh crore. Tech Mahindra shares have outperformed over the past year, while the companies reported contrasting...",
+      "sourceId": "livemint-markets",
+      "sourceName": "Mint Markets",
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html",
+      "officialSource": false,
+      "category": "technology-stocks",
+      "tags": [],
+      "publishedAt": "2026-12-19T14:41:42.000Z",
+      "firstSeenAt": "2026-12-19T19:51:40.551Z",
+      "wordCount": 0,
+      "reason": "commercial_discovery_no_official_source",
+      "heldAt": "2026-12-19T19:51:40.551Z",
+      "lastCheckedSchema": 8
+    },
+    {
+      "id": "cca93c46e219",
+      "slug": "2026-12-19-171-st-special-slbc-meeting-for-the-state-of-rajasthan-cca93c",
+      "title": "171 st Special SLBC Meeting for the State of Rajasthan",
+      "summary": "Shri Sanjay Malhotra, Governor, Reserve Bank of India, presided over the 171 st Special State Level Bankers' Committee (SLBC) meeting for Rajasthan, held at Jaipur on December 19, 2026. The meeting was attended by Shr...",
+      "sourceId": "rbi-press",
+      "sourceName": "Reserve Bank of India",
+      "sourceUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225",
+      "officialSource": true,
+      "category": "banking-and-finance",
+      "tags": [
+        "RBI",
+        "Banking"
+      ],
+      "publishedAt": "2026-12-19T17:25:00.000Z",
+      "firstSeenAt": "2026-12-19T19:51:40.551Z",
+      "wordCount": 255,
+      "reason": "below_min_word_count:255",
+      "heldAt": "2026-12-19T19:51:40.551Z",
+      "lastCheckedSchema": 8
+    },
+    {
+      "id": "6a38a75eb504",
+      "slug": "2026-12-16-announcement-of-the-publication-of-the-governor-s-interview-6a38a7",
+      "title": "Announcement of the publication of the Governor's interview transcript",
+      "summary": "Statement from the Bank of England",
+      "sourceId": "boe-news",
+      "sourceName": "Bank of England",
+      "sourceUrl": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
+      "officialSource": true,
+      "category": "global-stock-market",
+      "tags": [
+        "Bank of England"
+      ],
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "firstSeenAt": "2026-12-17T05:58:55.426Z",
+      "wordCount": 244,
+      "reason": "below_min_word_count:244",
+      "heldAt": "2026-12-19T19:51:40.551Z",
+      "lastCheckedSchema": 8
+    },
     {
       "id": "c287fd61c837",
       "slug": "2026-12-19-gold-silver-prices-buy-range-gold-near-1-23-lk-10g-silver-at-c287fd",
@@ -225,26 +284,6 @@
       "firstSeenAt": "2026-12-17T05:58:55.426Z",
       "wordCount": 218,
       "reason": "below_min_word_count:218",
-      "heldAt": "2026-12-19T14:15:20.924Z",
-      "lastCheckedSchema": 8
-    },
-    {
-      "id": "6a38a75eb504",
-      "slug": "2026-12-16-announcement-of-the-publication-of-the-governor-s-interview-6a38a7",
-      "title": "Announcement of the publication of the Governor's interview transcript",
-      "summary": "Statement from the Bank of England",
-      "sourceId": "boe-news",
-      "sourceName": "Bank of England",
-      "sourceUrl": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
-      "officialSource": true,
-      "category": "global-stock-market",
-      "tags": [
-        "Bank of England"
-      ],
-      "publishedAt": "2026-12-16T10:00:00.000Z",
-      "firstSeenAt": "2026-12-17T05:58:55.426Z",
-      "wordCount": 214,
-      "reason": "below_min_word_count:214",
       "heldAt": "2026-12-19T14:15:20.924Z",
       "lastCheckedSchema": 8
     },
@@ -3790,46 +3829,6 @@
         "RBI"
       ],
       "publishedAt": "2026-12-15T19:20:00.000Z",
-      "firstSeenAt": "2026-12-15T19:36:58.922Z",
-      "wordCount": 0,
-      "reason": "insufficient_primary_evidence_for_300_words",
-      "heldAt": "2026-12-15T19:36:58.922Z",
-      "lastCheckedSchema": 8
-    },
-    {
-      "id": "2ec198d45880",
-      "slug": "2026-12-14-money-market-operations-as-on-december-12-2026-2ec198",
-      "title": "Money Market Operations as on December 12, 2026",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ -- Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 0.00 - - I. Call Money 0.00 - - II. Triparty Repo 0.00 - - III....",
-      "sourceId": "rbi-press",
-      "sourceName": "Reserve Bank of India",
-      "sourceUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64192",
-      "officialSource": true,
-      "category": "banking-and-finance",
-      "tags": [
-        "RBI"
-      ],
-      "publishedAt": "2026-12-14T11:40:00.000Z",
-      "firstSeenAt": "2026-12-15T19:36:58.922Z",
-      "wordCount": 0,
-      "reason": "insufficient_primary_evidence_for_300_words",
-      "heldAt": "2026-12-15T19:36:58.922Z",
-      "lastCheckedSchema": 8
-    },
-    {
-      "id": "98694dc4fe13",
-      "slug": "2026-12-14-money-market-operations-as-on-december-13-2026-98694d",
-      "title": "Money Market Operations as on December 13, 2026",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ -- Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 0.00 - - I. Call Money 0.00 - - II. Triparty Repo 0.00 - - III....",
-      "sourceId": "rbi-press",
-      "sourceName": "Reserve Bank of India",
-      "sourceUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64193",
-      "officialSource": true,
-      "category": "banking-and-finance",
-      "tags": [
-        "RBI"
-      ],
-      "publishedAt": "2026-12-14T11:45:00.000Z",
       "firstSeenAt": "2026-12-15T19:36:58.922Z",
       "wordCount": 0,
       "reason": "insufficient_primary_evidence_for_300_words",
