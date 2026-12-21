@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-19T05:21:03.586Z",
-  "totalImages": 83,
+  "updatedAt": "2026-12-21T17:57:35.712Z",
+  "totalImages": 86,
   "images": [
     {
       "id": "img-rbi-mumbai",
@@ -235,9 +235,15 @@
       "attribution": "Niyantha Shekhar (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-18T20:34:35.520Z",
-      "usageCount": 11,
+      "lastUsedAt": "2026-12-21T17:57:35.712Z",
+      "usageCount": 12,
       "usedInArticles": [
+        {
+          "articleId": "8c2260cf809a",
+          "slug": "2026-12-20-cautionary-notice-to-public-regarding-unregulated-platforms-8c2260",
+          "batchId": "batch-2026-12-21T175735-1ea577",
+          "assignedAt": "2026-12-21T17:57:35.712Z"
+        },
         {
           "articleId": "fe8c4c65434a",
           "slug": "2026-12-16-order-in-respect-of-vijay-chemical-industries-india-p-ltd-is-fe8c4c",
@@ -290,12 +296,6 @@
           "articleId": "b986d5a26300",
           "slug": "2026-12-07-oyo-parent-seeks-2-5-billion-valuation-in-ipo-steep-cut-from-b986d5",
           "batchId": "2026-12-07T08:35",
-          "assignedAt": "2026-12-07T08:44:21.468Z"
-        },
-        {
-          "articleId": "6212ad9c4827",
-          "slug": "2026-12-02-settlement-order-in-the-matter-of-irregularities-in-the-ipo-6212ad",
-          "batchId": "2026-12-06T20:09",
           "assignedAt": "2026-12-07T08:44:21.468Z"
         }
       ],
@@ -441,9 +441,15 @@
       "attribution": "Anne and David (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:HSBC_Bank_Interior_Carved_Columns.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-17T15:08:46.287Z",
-      "usageCount": 14,
+      "lastUsedAt": "2026-12-21T17:57:35.712Z",
+      "usageCount": 15,
       "usedInArticles": [
+        {
+          "articleId": "d5b5a9dc6482",
+          "slug": "2026-12-21-ecb-updates-macroprudential-policy-strategy-for-banking-sect-d5b5a9",
+          "batchId": "batch-2026-12-21T175735-1ea577",
+          "assignedAt": "2026-12-21T17:57:35.712Z"
+        },
         {
           "articleId": "f2c36ca2b40e",
           "slug": "2026-12-17-transcript-of-the-governor-s-pooled-broadcast-interview-give-f2c36c",
@@ -497,12 +503,6 @@
           "slug": "2026-12-08-federal-scholarship-tax-credit-hearing-80ccec",
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-08T19:12:23.092Z"
-        },
-        {
-          "articleId": "ee64a2d5e52b",
-          "slug": "2026-12-03-update-to-notice-of-financial-institutions-for-which-the-fed-ee64a2",
-          "batchId": "batch-2026-12-08T184738-bdd39b",
-          "assignedAt": "2026-12-08T18:47:38.319Z"
         }
       ],
       "region": "Neutral",
@@ -638,9 +638,15 @@
       "attribution": "Rakesh from Bangalore (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bandra_Kurla_Complex_2006.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-18T20:34:35.520Z",
-      "usageCount": 12,
+      "lastUsedAt": "2026-12-21T17:57:35.712Z",
+      "usageCount": 13,
       "usedInArticles": [
+        {
+          "articleId": "9b8e8f7c8dd6",
+          "slug": "2026-12-20-appeal-no-7203-of-2026-filed-by-utkarsh-chheda-9b8e8f",
+          "batchId": "batch-2026-12-21T175735-1ea577",
+          "assignedAt": "2026-12-21T17:57:35.712Z"
+        },
         {
           "articleId": "e6251f12bef7",
           "slug": "2026-12-17-appeal-no-7194-7195-of-2026-filed-by-vinod-kumar-jain-e6251f",
@@ -694,12 +700,6 @@
           "slug": "2026-12-03-appeal-no-7175-of-2026-filed-by-narendran-k-2e087c",
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-08T19:12:23.092Z"
-        },
-        {
-          "articleId": "cf8185934477",
-          "slug": "2026-12-04-sec-charges-freedom-holding-corp-and-ceo-timur-turlov-with-f-cf8185",
-          "batchId": "batch-2026-12-08T175751-2f47d0",
-          "assignedAt": "2026-12-08T17:57:51.830Z"
         }
       ],
       "region": "India",
@@ -2034,9 +2034,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-17T15:08:46.287Z",
-      "usageCount": 4,
+      "lastUsedAt": "2026-12-21T17:57:35.712Z",
+      "usageCount": 5,
       "usedInArticles": [
+        {
+          "articleId": "4822b6d5fa8e",
+          "slug": "2026-12-21-eurosystem-position-paper-outlines-concrete-proposals-relate-4822b6",
+          "batchId": "batch-2026-12-21T175735-1ea577",
+          "assignedAt": "2026-12-21T17:57:35.712Z"
+        },
         {
           "articleId": "d99fc6599906",
           "slug": "2026-12-17-christine-lagarde-boris-vuj-i-monetary-policy-statement-d99fc6",
@@ -2098,9 +2104,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-18T20:34:35.520Z",
-      "usageCount": 5,
+      "lastUsedAt": "2026-12-21T17:57:35.712Z",
+      "usageCount": 6,
       "usedInArticles": [
+        {
+          "articleId": "a1db7398ec4e",
+          "slug": "2026-12-21-philip-r-lane-the-december-2026-monetary-policy-decision-a1db73",
+          "batchId": "batch-2026-12-21T175735-1ea577",
+          "assignedAt": "2026-12-21T17:57:35.712Z"
+        },
         {
           "articleId": "e0f9f99a1324",
           "slug": "2026-12-18-ecb-wage-tracker-at-2-7-in-2027-e0f9f9",
@@ -2170,9 +2182,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-18T20:34:35.520Z",
-      "usageCount": 5,
+      "lastUsedAt": "2026-12-21T17:57:35.712Z",
+      "usageCount": 6,
       "usedInArticles": [
+        {
+          "articleId": "3893e65503aa",
+          "slug": "2026-12-21-minutes-of-the-money-market-committee-meeting-december-2026-3893e6",
+          "batchId": "batch-2026-12-21T175735-1ea577",
+          "assignedAt": "2026-12-21T17:57:35.712Z"
+        },
         {
           "articleId": "c66a5244d451",
           "slug": "2026-12-17-monetary-policy-committee-dates-for-2028-c66a52",
@@ -2345,9 +2363,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-18T20:34:35.520Z",
-      "usageCount": 10,
+      "lastUsedAt": "2026-12-21T17:57:35.712Z",
+      "usageCount": 11,
       "usedInArticles": [
+        {
+          "articleId": "d0f0c1a66f0b",
+          "slug": "2026-12-21-self-regulatory-organizations-texas-stock-exchange-llc-notic-d0f0c1",
+          "batchId": "batch-2026-12-21T175735-1ea577",
+          "assignedAt": "2026-12-21T17:57:35.712Z"
+        },
         {
           "articleId": "7e82bc97bccb",
           "slug": "2026-12-18-agency-information-collection-activities-proposed-collection-7e82bc",
@@ -2401,12 +2425,6 @@
           "slug": "2026-12-08-axonic-alternative-income-fund-et-al-c56446",
           "batchId": "batch-2026-12-08T182056-3f6a9a",
           "assignedAt": "2026-12-08T19:12:23.092Z"
-        },
-        {
-          "articleId": "8804a244ad68",
-          "slug": "2026-12-08-self-regulatory-organizations-cboe-edgx-exchange-inc-notice-8804a2",
-          "batchId": "batch-2026-12-08T175751-2f47d0",
-          "assignedAt": "2026-12-08T19:12:23.092Z"
         }
       ]
     },
@@ -2448,9 +2466,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-18T20:34:35.520Z",
-      "usageCount": 10,
+      "lastUsedAt": "2026-12-21T17:57:35.712Z",
+      "usageCount": 11,
       "usedInArticles": [
+        {
+          "articleId": "2d29181fe68c",
+          "slug": "2026-12-21-self-regulatory-organizations-investors-exchange-llc-notice-2d2918",
+          "batchId": "batch-2026-12-21T175735-1ea577",
+          "assignedAt": "2026-12-21T17:57:35.712Z"
+        },
         {
           "articleId": "63b47f5b6375",
           "slug": "2026-12-18-self-regulatory-organizations-cboe-edgx-exchange-inc-notice-63b47f",
@@ -2504,12 +2528,6 @@
           "slug": "2026-12-03-opening-remarks-at-the-investor-advisory-committee-meeting-568e07",
           "batchId": "batch-2026-12-08T181421-27e447",
           "assignedAt": "2026-12-08T19:12:23.092Z"
-        },
-        {
-          "articleId": "a3c1be56cbb5",
-          "slug": "2026-12-08-remarks-at-the-blockchain-association-policy-summit-a3c1be",
-          "batchId": "batch-2026-12-08T175751-2f47d0",
-          "assignedAt": "2026-12-08T19:12:23.092Z"
         }
       ]
     },
@@ -2551,9 +2569,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-19T05:21:03.586Z",
-      "usageCount": 10,
+      "lastUsedAt": "2026-12-21T17:57:35.712Z",
+      "usageCount": 11,
       "usedInArticles": [
+        {
+          "articleId": "63293e441e9c",
+          "slug": "2026-12-21-stone-point-credit-corporation-et-al-63293e",
+          "batchId": "batch-2026-12-21T175735-1ea577",
+          "assignedAt": "2026-12-21T17:57:35.712Z"
+        },
         {
           "articleId": "e0c22c5200c7",
           "slug": "2026-12-18-sec-rescinds-regulation-nms-rules-611-and-610-e-e0c22c",
@@ -2607,12 +2631,6 @@
           "slug": "2026-12-08-sec-proposes-amendments-to-broker-dealer-financial-responsib-202cb8",
           "batchId": "batch-2026-12-08T181421-27e447",
           "assignedAt": "2026-12-08T19:12:23.092Z"
-        },
-        {
-          "articleId": "0b3bbef6dddc",
-          "slug": "2026-12-08-what-changes-when-lending-moves-onchain-0b3bbe",
-          "batchId": "batch-2026-12-08T175751-2f47d0",
-          "assignedAt": "2026-12-08T19:12:23.092Z"
         }
       ]
     },
@@ -2658,9 +2676,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-18T20:34:35.520Z",
-      "usageCount": 4,
+      "lastUsedAt": "2026-12-21T17:57:35.712Z",
+      "usageCount": 5,
       "usedInArticles": [
+        {
+          "articleId": "e77b3a185a98",
+          "slug": "2026-12-21-sec-charges-broad-street-capital-markets-its-ceo-and-head-tr-e77b3a",
+          "batchId": "batch-2026-12-21T175735-1ea577",
+          "assignedAt": "2026-12-21T17:57:35.712Z"
+        },
         {
           "articleId": "be44cde3264c",
           "slug": "2026-12-17-federal-reserve-board-announces-termination-of-enforcement-a-be44cd",
@@ -2723,9 +2747,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-18T20:34:35.520Z",
-      "usageCount": 11,
+      "lastUsedAt": "2026-12-21T17:57:35.712Z",
+      "usageCount": 12,
       "usedInArticles": [
+        {
+          "articleId": "a515c603a739",
+          "slug": "2026-12-17-judgment-dated-18-12-2026-passed-by-the-hon-ble-sebi-special-a515c6",
+          "batchId": "batch-2026-12-21T175735-1ea577",
+          "assignedAt": "2026-12-21T17:57:35.712Z"
+        },
         {
           "articleId": "b44b2f026459",
           "slug": "2026-12-16-order-in-respect-of-gharda-chemicals-ltd-issued-under-rc-374-b44b2f",
@@ -2779,12 +2809,6 @@
           "slug": "2026-12-06-adjudication-order-in-the-matter-of-trading-activities-of-ja-9440e3",
           "batchId": "batch-2026-12-08T184738-bdd39b",
           "assignedAt": "2026-12-08T19:12:23.092Z"
-        },
-        {
-          "articleId": "cb9eed08edfe",
-          "slug": "2026-12-07-sebi-holds-interaction-with-csr-heads-to-promote-participati-cb9eed",
-          "batchId": "batch-2026-12-08T181421-27e447",
-          "assignedAt": "2026-12-08T19:12:23.092Z"
         }
       ]
     },
@@ -2827,9 +2851,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-18T20:34:35.520Z",
-      "usageCount": 7,
+      "lastUsedAt": "2026-12-21T17:57:35.712Z",
+      "usageCount": 8,
       "usedInArticles": [
+        {
+          "articleId": "fdb2aeffda1e",
+          "slug": "2026-12-20-appeal-no-7204-of-2026-filed-by-dharmesh-mukesh-sarwan-fdb2ae",
+          "batchId": "batch-2026-12-21T175735-1ea577",
+          "assignedAt": "2026-12-21T17:57:35.712Z"
+        },
         {
           "articleId": "b81b6c925381",
           "slug": "2026-12-17-appeal-no-7191-of-2026-filed-by-sawai-ram-b81b6c",
@@ -4823,9 +4853,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-18T20:34:35.520Z",
-      "lastUsedAt": "2026-12-18T20:34:35.520Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-21T17:57:35.712Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "54fbcbde1043",
+          "slug": "2026-12-20-appeal-no-7205-of-2026-filed-by-nitin-goel-54fbcb",
+          "batchId": "batch-2026-12-21T175735-1ea577",
+          "assignedAt": "2026-12-21T17:57:35.712Z"
+        },
         {
           "articleId": "3e81bf25919b",
           "slug": "2026-12-17-appeal-no-7200-7201-of-2026-filed-by-haribhajan-meena-3e81bf",
@@ -4904,6 +4940,111 @@
         }
       ],
       "exclusiveInstitution": null
+    },
+    {
+      "id": "img-gen-regulation-49ab4b52",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-46-49ab4b52.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "treasury"
+      ],
+      "description": "Original MarketLens editorial illustration depicting fiscal policy & treasury rule",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-21T17:57:35.712Z",
+      "lastUsedAt": "2026-12-21T17:57:35.712Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "381f67d635bf",
+          "slug": "2026-12-21-self-regulatory-organizations-memx-llc-notice-of-filing-and-381f67",
+          "batchId": "batch-2026-12-21T175735-1ea577",
+          "assignedAt": "2026-12-21T17:57:35.712Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-3dfc6b96",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-47-3dfc6b96.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "mutual funds",
+        "etf",
+        "treasury"
+      ],
+      "description": "Original MarketLens editorial illustration depicting fiscal policy & treasury rule",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-21T17:57:35.712Z",
+      "lastUsedAt": "2026-12-21T17:57:35.712Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "42e25b354ec8",
+          "slug": "2026-12-21-dodge-cox-funds-and-dodge-cox-42e25b",
+          "batchId": "batch-2026-12-21T175735-1ea577",
+          "assignedAt": "2026-12-21T17:57:35.712Z"
+        }
+      ]
+    },
+    {
+      "id": "img-gen-regulation-b68d2512",
+      "filename": "/images/articles/regulation/regulation-editorial-v2-48-b68d2512.svg",
+      "fallbackFilename": "/images/category-indian-markets.svg",
+      "category": "regulation",
+      "imageType": "illustration",
+      "svgStyle": "editorial-v2",
+      "region": "Neutral",
+      "width": 800,
+      "height": 450,
+      "keywords": [
+        "regulation",
+        "etf",
+        "treasury"
+      ],
+      "description": "Original MarketLens editorial illustration depicting fiscal policy & treasury rule",
+      "source": "MarketLens Generator",
+      "generationMethod": "local_svg_generator",
+      "license": "Original MarketLens Asset",
+      "licenseUrl": "",
+      "attribution": "MarketLens Editorial Illustration (Original SVG)",
+      "sourceUrl": "",
+      "verificationStatus": "verified",
+      "createdAt": "2026-12-21T17:57:35.712Z",
+      "lastUsedAt": "2026-12-21T17:57:35.712Z",
+      "usageCount": 1,
+      "usedInArticles": [
+        {
+          "articleId": "6fc96a908144",
+          "slug": "2026-12-21-tengrove-etf-trust-and-tengrove-llc-6fc96a",
+          "batchId": "batch-2026-12-21T175735-1ea577",
+          "assignedAt": "2026-12-21T17:57:35.712Z"
+        }
+      ]
     }
   ]
 }

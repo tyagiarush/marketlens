@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" fill="none" data-marketlens-style="editorial-v2">
+  <rect width="800" height="450" fill="#F8FAFC"/>
+  <rect width="800" height="74" fill="#1E293B"/>
+  <rect x="40" y="22" width="8" height="30" rx="3" fill="#1D4ED8"/>
+  <text x="60" y="42" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" letter-spacing="1.2">FISCAL POLICY &amp; TREASURY RULE</text>
+  <text x="760" y="42" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#93C5FD">ORIGINAL EDITORIAL ILLUSTRATION</text>
+  <rect x="40" y="96" width="720" height="314" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  
+  <circle cx="181" cy="240" r="92" fill="#FEF3C7" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="175" y="172" width="12" height="122" rx="4" fill="#1E293B"/>
+  <rect x="138" y="292" width="86" height="14" rx="4" fill="#1E293B"/>
+  <line x1="122" y1="196" x2="240" y2="196" stroke="#B45309" stroke-width="5" stroke-linecap="round"/>
+  <path d="M122 196L106 244H138L122 196Z" fill="#1D4ED8" fill-opacity="0.25" stroke="#1D4ED8" stroke-width="2"/>
+  <path d="M240 196L224 244H256L240 196Z" fill="#B45309" fill-opacity="0.25" stroke="#B45309" stroke-width="2"/>
+  <circle cx="181" cy="196" r="9" fill="#1D4ED8"/>
+  <line x1="286" y1="130" x2="286" y2="376" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="314" y="132" width="16" height="4" rx="2" fill="#1D4ED8"/>
+  <text x="338" y="138" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#B45309" letter-spacing="0.8">US FEDERAL REGISTER (SEC / FED / TREAS</text>
+  <text x="314" y="196" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" fill="#0F172A">Dodge &amp; Cox Funds and Dodge &amp; Cox</text>
+  
+  <rect x="314" y="260" width="412" height="58" rx="8" fill="#FEF3C7" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="332" y="285" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#475569">VERIFIED SUBJECT FOCUS</text>
+  <text x="332" y="305" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#B45309">MUTUAL FUNDS · ETF · TREASURY</text>
+  <rect x="314" y="338" width="170" height="28" rx="14" fill="#1E293B"/>
+  <text x="399" y="356" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">MARKETLENS BRIEF</text>
+  <text x="726" y="356" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" fill="#475569">Source-Verified Editorial Graphic</text>
+</svg>

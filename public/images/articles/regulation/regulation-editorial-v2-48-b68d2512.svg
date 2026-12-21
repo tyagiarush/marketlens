@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" fill="none" data-marketlens-style="editorial-v2">
+  <rect width="800" height="450" fill="#F5F3FF"/>
+  <rect width="800" height="74" fill="#0B1F33"/>
+  <rect x="40" y="22" width="8" height="30" rx="3" fill="#0D9488"/>
+  <text x="60" y="42" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" letter-spacing="1.2">FISCAL POLICY &amp; TREASURY RULE</text>
+  <text x="760" y="42" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#93C5FD">ORIGINAL EDITORIAL ILLUSTRATION</text>
+  <rect x="40" y="96" width="720" height="314" rx="14" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="2"/>
+  
+  <circle cx="169" cy="240" r="92" fill="#EDE9FE" stroke="#DDD6FE" stroke-width="2"/>
+  <rect x="163" y="172" width="12" height="122" rx="4" fill="#0B1F33"/>
+  <rect x="126" y="292" width="86" height="14" rx="4" fill="#0B1F33"/>
+  <line x1="110" y1="196" x2="228" y2="196" stroke="#4338CA" stroke-width="5" stroke-linecap="round"/>
+  <path d="M110 196L94 244H126L110 196Z" fill="#0D9488" fill-opacity="0.25" stroke="#0D9488" stroke-width="2"/>
+  <path d="M228 196L212 244H244L228 196Z" fill="#4338CA" fill-opacity="0.25" stroke="#4338CA" stroke-width="2"/>
+  <circle cx="169" cy="196" r="9" fill="#0D9488"/>
+  <line x1="286" y1="130" x2="286" y2="376" stroke="#DDD6FE" stroke-width="1.5"/>
+  <rect x="314" y="132" width="16" height="4" rx="2" fill="#0D9488"/>
+  <text x="338" y="138" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#4338CA" letter-spacing="0.8">US FEDERAL REGISTER (SEC / FED / TREAS</text>
+  <text x="314" y="196" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" fill="#0F172A">TenGrove ETF Trust and TenGrove</text>
+  <text x="314" y="228" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" fill="#0F172A">LLC</text>
+  <rect x="314" y="260" width="412" height="58" rx="8" fill="#EDE9FE" stroke="#DDD6FE" stroke-width="1.2"/>
+  <text x="332" y="285" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#475569">VERIFIED SUBJECT FOCUS</text>
+  <text x="332" y="305" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#4338CA">ETF · TREASURY</text>
+  <rect x="314" y="338" width="170" height="28" rx="14" fill="#0B1F33"/>
+  <text x="399" y="356" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">MARKETLENS BRIEF</text>
+  <text x="726" y="356" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" fill="#475569">Source-Verified Editorial Graphic</text>
+</svg>

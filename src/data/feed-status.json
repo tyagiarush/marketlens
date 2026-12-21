@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-19T05:21:03.586Z",
+  "lastRunAt": "2026-12-21T17:57:35.712Z",
   "feeds": [
     {
       "id": "nse-announcements",
@@ -13,7 +13,7 @@
       "publishedCount": 0,
       "rejectedCount": 0,
       "duplicateCount": 0,
-      "checkedAt": "2026-12-19T05:21:03.586Z"
+      "checkedAt": "2026-12-21T17:57:35.712Z"
     },
     {
       "id": "bs-markets",
@@ -27,7 +27,7 @@
       "publishedCount": 0,
       "rejectedCount": 0,
       "duplicateCount": 0,
-      "checkedAt": "2026-12-19T05:21:03.586Z"
+      "checkedAt": "2026-12-21T17:57:35.712Z"
     },
     {
       "id": "nasdaq-markets",
@@ -41,7 +41,7 @@
       "publishedCount": 0,
       "rejectedCount": 0,
       "duplicateCount": 0,
-      "checkedAt": "2026-12-19T05:21:03.586Z"
+      "checkedAt": "2026-12-21T17:57:35.712Z"
     },
     {
       "id": "rbi-press",
@@ -50,25 +50,26 @@
       "status": "ok",
       "reachable": true,
       "httpStatus": 200,
-      "fetchedCount": 11,
-      "itemsDiscovered": 10,
-      "eligibleCount": 10,
-      "newItems": 8,
+      "fetchedCount": 10,
+      "itemsDiscovered": 8,
+      "eligibleCount": 8,
+      "newItems": 7,
       "publishedCount": 0,
       "enrichedCount": 0,
-      "heldCount": 8,
+      "heldCount": 7,
       "rejectedCount": 9,
       "duplicateCount": 1,
       "pdfAttempted": 0,
       "pdfExtracted": 0,
       "pdfFailures": 0,
-      "newestPublicationDate": "2026-12-18T19:05:00.000Z",
+      "newestPublicationDate": "2026-12-21T17:55:00.000Z",
       "rejectionBreakdown": {
-        "insufficient_primary_evidence_for_300_words": 7,
-        "below_min_word_count:261": 1,
-        "copied_verbatim_source_paragraph": 1
+        "future_publication_date": 2,
+        "below_min_word_count:226": 1,
+        "insufficient_primary_evidence_for_300_words": 5,
+        "below_min_word_count:255": 1
       },
-      "checkedAt": "2026-12-19T05:21:03.586Z"
+      "checkedAt": "2026-12-21T17:57:35.712Z"
     },
     {
       "id": "rbi-notifications",
@@ -80,20 +81,20 @@
       "fetchedCount": 10,
       "itemsDiscovered": 10,
       "eligibleCount": 10,
-      "newItems": 1,
+      "newItems": 2,
       "publishedCount": 0,
       "enrichedCount": 0,
-      "heldCount": 1,
-      "rejectedCount": 1,
-      "duplicateCount": 9,
+      "heldCount": 2,
+      "rejectedCount": 2,
+      "duplicateCount": 8,
       "pdfAttempted": 0,
       "pdfExtracted": 0,
       "pdfFailures": 0,
-      "newestPublicationDate": "2026-12-15T19:20:00.000Z",
+      "newestPublicationDate": "2026-12-21T17:40:00.000Z",
       "rejectionBreakdown": {
-        "insufficient_primary_evidence_for_300_words": 1
+        "insufficient_primary_evidence_for_300_words": 2
       },
-      "checkedAt": "2026-12-19T05:21:03.586Z"
+      "checkedAt": "2026-12-21T17:57:35.712Z"
     },
     {
       "id": "rbi-speeches",
@@ -103,23 +104,23 @@
       "reachable": true,
       "httpStatus": 200,
       "fetchedCount": 10,
-      "itemsDiscovered": 3,
-      "eligibleCount": 3,
+      "itemsDiscovered": 2,
+      "eligibleCount": 2,
       "newItems": 1,
       "publishedCount": 0,
       "enrichedCount": 0,
       "heldCount": 1,
-      "rejectedCount": 8,
-      "duplicateCount": 2,
+      "rejectedCount": 9,
+      "duplicateCount": 1,
       "pdfAttempted": 0,
       "pdfExtracted": 0,
       "pdfFailures": 0,
       "newestPublicationDate": "2026-12-11T11:00:00.000Z",
       "rejectionBreakdown": {
-        "stale_story_age": 7,
+        "stale_story_age": 8,
         "insufficient_primary_evidence_for_300_words": 1
       },
-      "checkedAt": "2026-12-19T05:21:03.586Z"
+      "checkedAt": "2026-12-21T17:57:35.712Z"
     },
     {
       "id": "sebi-updates",
@@ -129,24 +130,24 @@
       "reachable": true,
       "httpStatus": 200,
       "fetchedCount": 31,
-      "itemsDiscovered": 21,
-      "eligibleCount": 21,
-      "newItems": 1,
-      "publishedCount": 0,
-      "enrichedCount": 0,
+      "itemsDiscovered": 25,
+      "eligibleCount": 25,
+      "newItems": 6,
+      "publishedCount": 5,
+      "enrichedCount": 5,
       "heldCount": 1,
-      "rejectedCount": 11,
-      "duplicateCount": 19,
-      "pdfAttempted": 0,
-      "pdfExtracted": 0,
+      "rejectedCount": 7,
+      "duplicateCount": 18,
+      "pdfAttempted": 5,
+      "pdfExtracted": 5,
       "pdfFailures": 0,
-      "newestPublicationDate": "2026-12-17T18:30:00.000Z",
+      "newestPublicationDate": "2026-12-20T18:30:00.000Z",
       "rejectionBreakdown": {
-        "personal_identifier_pan": 9,
+        "personal_identifier_pan": 5,
         "below_min_word_count:279": 1,
         "boilerplate_in_key_takeaway:1": 1
       },
-      "checkedAt": "2026-12-19T05:21:03.586Z"
+      "checkedAt": "2026-12-21T17:57:35.712Z"
     },
     {
       "id": "pib-finance",
@@ -171,7 +172,7 @@
       "rejectionBreakdown": {
         "missing_publication_date": 20
       },
-      "checkedAt": "2026-12-19T05:21:03.586Z"
+      "checkedAt": "2026-12-21T17:57:35.712Z"
     },
     {
       "id": "fed-press",
@@ -196,7 +197,7 @@
       "rejectionBreakdown": {
         "stale_story_age": 13
       },
-      "checkedAt": "2026-12-19T05:21:03.586Z"
+      "checkedAt": "2026-12-21T17:57:35.712Z"
     },
     {
       "id": "fed-speeches",
@@ -222,7 +223,7 @@
         "stale_story_age": 11,
         "ungrounded_key_takeaway:2": 1
       },
-      "checkedAt": "2026-12-19T05:21:03.586Z"
+      "checkedAt": "2026-12-21T17:57:35.712Z"
     },
     {
       "id": "sec-press",
@@ -243,13 +244,13 @@
       "pdfAttempted": 0,
       "pdfExtracted": 0,
       "pdfFailures": 0,
-      "newestPublicationDate": "2026-12-18T21:12:39.000Z",
+      "newestPublicationDate": "2026-12-21T16:52:41.000Z",
       "rejectionBreakdown": {
         "stale_story_age": 11,
         "ungrounded_key_takeaway:2": 1,
         "ungrounded_key_takeaway:3": 1
       },
-      "checkedAt": "2026-12-19T05:21:03.586Z"
+      "checkedAt": "2026-12-21T17:57:35.712Z"
     },
     {
       "id": "sec-speeches",
@@ -258,9 +259,9 @@
       "status": "ok",
       "reachable": true,
       "httpStatus": 200,
-      "fetchedCount": 29,
-      "itemsDiscovered": 19,
-      "eligibleCount": 19,
+      "fetchedCount": 30,
+      "itemsDiscovered": 20,
+      "eligibleCount": 20,
       "newItems": 0,
       "publishedCount": 0,
       "enrichedCount": 0,
@@ -270,12 +271,12 @@
       "pdfAttempted": 0,
       "pdfExtracted": 0,
       "pdfFailures": 0,
-      "newestPublicationDate": "2026-12-18T21:44:35.000Z",
+      "newestPublicationDate": "2026-12-20T13:30:00.000Z",
       "rejectionBreakdown": {
-        "stale_story_age": 6,
-        "ungrounded_key_takeaway:3": 4
+        "stale_story_age": 5,
+        "ungrounded_key_takeaway:3": 5
       },
-      "checkedAt": "2026-12-19T05:21:03.586Z"
+      "checkedAt": "2026-12-21T17:57:35.712Z"
     },
     {
       "id": "ecb-press",
@@ -285,22 +286,22 @@
       "reachable": true,
       "httpStatus": 200,
       "fetchedCount": 15,
-      "itemsDiscovered": 9,
-      "eligibleCount": 9,
-      "newItems": 0,
-      "publishedCount": 0,
-      "enrichedCount": 0,
+      "itemsDiscovered": 12,
+      "eligibleCount": 12,
+      "newItems": 3,
+      "publishedCount": 3,
+      "enrichedCount": 3,
       "heldCount": 0,
-      "rejectedCount": 6,
+      "rejectedCount": 3,
       "duplicateCount": 9,
-      "pdfAttempted": 0,
-      "pdfExtracted": 0,
+      "pdfAttempted": 1,
+      "pdfExtracted": 1,
       "pdfFailures": 0,
-      "newestPublicationDate": "2026-12-18T14:00:00.000Z",
+      "newestPublicationDate": "2026-12-21T11:00:00.000Z",
       "rejectionBreakdown": {
-        "stale_story_age": 6
+        "stale_story_age": 3
       },
-      "checkedAt": "2026-12-19T05:21:03.586Z"
+      "checkedAt": "2026-12-21T17:57:35.712Z"
     },
     {
       "id": "boe-news",
@@ -312,22 +313,22 @@
       "fetchedCount": 50,
       "itemsDiscovered": 10,
       "eligibleCount": 10,
-      "newItems": 2,
-      "publishedCount": 0,
-      "enrichedCount": 0,
+      "newItems": 3,
+      "publishedCount": 1,
+      "enrichedCount": 1,
       "heldCount": 2,
       "rejectedCount": 42,
-      "duplicateCount": 8,
+      "duplicateCount": 7,
       "pdfAttempted": 0,
       "pdfExtracted": 0,
       "pdfFailures": 0,
-      "newestPublicationDate": "2026-12-18T10:00:00.000Z",
+      "newestPublicationDate": "2026-12-21T12:38:39.000Z",
       "rejectionBreakdown": {
         "stale_story_age": 40,
-        "insufficient_primary_evidence_for_300_words": 1,
-        "below_min_word_count:244": 1
+        "below_min_word_count:216": 1,
+        "below_min_word_count:242": 1
       },
-      "checkedAt": "2026-12-19T05:21:03.586Z"
+      "checkedAt": "2026-12-21T17:57:35.712Z"
     },
     {
       "id": "federal-register-econ",
@@ -336,25 +337,21 @@
       "status": "ok",
       "reachable": true,
       "httpStatus": 200,
-      "fetchedCount": 19,
+      "fetchedCount": 15,
       "itemsDiscovered": 15,
       "eligibleCount": 15,
-      "newItems": 0,
-      "publishedCount": 0,
-      "enrichedCount": 0,
+      "newItems": 6,
+      "publishedCount": 6,
+      "enrichedCount": 6,
       "heldCount": 0,
-      "rejectedCount": 4,
-      "duplicateCount": 11,
-      "pdfAttempted": 0,
-      "pdfExtracted": 0,
+      "rejectedCount": 0,
+      "duplicateCount": 9,
+      "pdfAttempted": 6,
+      "pdfExtracted": 6,
       "pdfFailures": 0,
-      "newestPublicationDate": "2026-12-18T00:00:00.000Z",
-      "rejectionBreakdown": {
-        "unsafe_html_detected": 2,
-        "ungrounded_key_takeaway:3": 1,
-        "boilerplate_in_key_takeaway:1": 1
-      },
-      "checkedAt": "2026-12-19T05:21:03.586Z"
+      "newestPublicationDate": "2026-12-21T00:00:00.000Z",
+      "rejectionBreakdown": {},
+      "checkedAt": "2026-12-21T17:57:35.712Z"
     },
     {
       "id": "federal-register-treasury",
@@ -364,24 +361,24 @@
       "reachable": true,
       "httpStatus": 200,
       "fetchedCount": 14,
-      "itemsDiscovered": 8,
-      "eligibleCount": 8,
+      "itemsDiscovered": 9,
+      "eligibleCount": 9,
       "newItems": 0,
       "publishedCount": 0,
       "enrichedCount": 0,
       "heldCount": 0,
-      "rejectedCount": 6,
-      "duplicateCount": 4,
+      "rejectedCount": 5,
+      "duplicateCount": 5,
       "pdfAttempted": 0,
       "pdfExtracted": 0,
       "pdfFailures": 0,
-      "newestPublicationDate": "2026-12-18T00:00:00.000Z",
+      "newestPublicationDate": "2026-12-21T00:00:00.000Z",
       "rejectionBreakdown": {
-        "non_financial_regulatory_notice": 2,
+        "non_financial_regulatory_notice": 1,
         "unsafe_html_detected": 2,
         "ungrounded_key_takeaway:3": 2
       },
-      "checkedAt": "2026-12-19T05:21:03.586Z"
+      "checkedAt": "2026-12-21T17:57:35.712Z"
     },
     {
       "id": "uk-fca-news",
@@ -406,7 +403,7 @@
       "rejectionBreakdown": {
         "invalid_publication_date": 20
       },
-      "checkedAt": "2026-12-19T05:21:03.586Z"
+      "checkedAt": "2026-12-21T17:57:35.712Z"
     },
     {
       "id": "au-rba-media",
@@ -431,7 +428,7 @@
       "rejectionBreakdown": {
         "below_min_word_count:259": 1
       },
-      "checkedAt": "2026-12-19T05:21:03.586Z"
+      "checkedAt": "2026-12-21T17:57:35.712Z"
     },
     {
       "id": "ca-boc-press",
@@ -456,7 +453,7 @@
       "rejectionBreakdown": {
         "stale_story_age": 9
       },
-      "checkedAt": "2026-12-19T05:21:03.586Z"
+      "checkedAt": "2026-12-21T17:57:35.712Z"
     },
     {
       "id": "et-markets",
@@ -466,27 +463,27 @@
       "reachable": true,
       "httpStatus": 200,
       "fetchedCount": 50,
-      "itemsDiscovered": 43,
-      "eligibleCount": 43,
-      "newItems": 33,
+      "itemsDiscovered": 38,
+      "eligibleCount": 38,
+      "newItems": 23,
       "publishedCount": 0,
       "enrichedCount": 0,
-      "heldCount": 33,
-      "rejectedCount": 40,
-      "duplicateCount": 10,
+      "heldCount": 23,
+      "rejectedCount": 35,
+      "duplicateCount": 15,
       "pdfAttempted": 0,
       "pdfExtracted": 0,
       "pdfFailures": 0,
-      "newestPublicationDate": "2026-12-19T04:57:13.000Z",
+      "newestPublicationDate": "2026-12-21T16:04:48.000Z",
       "rejectionBreakdown": {
-        "stock_tip_or_watchlist": 1,
-        "price_milestone": 2,
+        "price_milestone": 3,
+        "stock_tip_or_watchlist": 5,
         "price_chart_or_technical": 2,
         "index_value_or_point_movement": 1,
-        "share_price_movement": 1,
-        "commercial_discovery_no_official_source": 33
+        "gainers_or_losers_list": 1,
+        "commercial_discovery_no_official_source": 23
       },
-      "checkedAt": "2026-12-19T05:21:03.586Z"
+      "checkedAt": "2026-12-21T17:57:35.712Z"
     },
     {
       "id": "livemint-markets",
@@ -496,28 +493,27 @@
       "reachable": true,
       "httpStatus": 200,
       "fetchedCount": 35,
-      "itemsDiscovered": 18,
-      "eligibleCount": 18,
-      "newItems": 16,
+      "itemsDiscovered": 14,
+      "eligibleCount": 14,
+      "newItems": 10,
       "publishedCount": 0,
       "enrichedCount": 0,
-      "heldCount": 16,
-      "rejectedCount": 33,
-      "duplicateCount": 2,
+      "heldCount": 10,
+      "rejectedCount": 31,
+      "duplicateCount": 4,
       "pdfAttempted": 0,
       "pdfExtracted": 0,
       "pdfFailures": 0,
-      "newestPublicationDate": "2026-12-19T05:03:28.000Z",
+      "newestPublicationDate": "2026-12-21T16:17:00.000Z",
       "rejectionBreakdown": {
+        "index_value_or_point_movement": 4,
+        "share_price_movement": 5,
         "stock_price_or_target": 9,
-        "share_price_movement": 3,
-        "stock_tip_or_watchlist": 3,
-        "index_direction_wrap": 1,
+        "stock_tip_or_watchlist": 2,
         "price_milestone": 1,
-        "commercial_discovery_no_official_source": 15,
-        "insufficient_primary_evidence_for_300_words": 1
+        "commercial_discovery_no_official_source": 10
       },
-      "checkedAt": "2026-12-19T05:21:03.586Z"
+      "checkedAt": "2026-12-21T17:57:35.712Z"
     }
   ]
 }
