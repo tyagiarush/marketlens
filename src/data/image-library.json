@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-21T17:57:35.712Z",
+  "updatedAt": "2026-12-22T11:41:56.689Z",
   "totalImages": 86,
   "images": [
     {
@@ -31,9 +31,15 @@
       "attribution": "Anurag Vijay 03 (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_Of_India_-_RBI_Mumbai.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-17T05:58:55.426Z",
-      "usageCount": 13,
+      "lastUsedAt": "2026-12-22T11:41:56.689Z",
+      "usageCount": 14,
       "usedInArticles": [
+        {
+          "articleId": "4ce1771d46e2",
+          "slug": "2026-12-21-34-th-meeting-of-the-fsdc-sub-committee-4ce177",
+          "batchId": "batch-2026-12-22T114156-d3e8bf",
+          "assignedAt": "2026-12-22T11:41:56.689Z"
+        },
         {
           "articleId": "0ad48016579b",
           "slug": "2026-12-15-reserve-bank-of-india-small-finance-banks-branch-authorisati-0ad480",
@@ -87,12 +93,6 @@
           "slug": "2026-12-08-federal-scholarship-tax-credit-hearing-80ccec",
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-08T17:57:51.830Z"
-        },
-        {
-          "articleId": "14239d817f03",
-          "slug": "2026-12-07-money-market-operations-as-on-december-04-2026-14239d",
-          "batchId": "batch-2026-12-07T091238-3a6a4c",
-          "assignedAt": "2026-12-07T09:12:38.971Z"
         }
       ],
       "region": "India",
@@ -132,9 +132,15 @@
       "attribution": "Federalreserve (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-18T20:34:35.520Z",
-      "usageCount": 11,
+      "lastUsedAt": "2026-12-22T11:41:56.689Z",
+      "usageCount": 12,
       "usedInArticles": [
+        {
+          "articleId": "7aab00e4f332",
+          "slug": "2026-12-21-federal-reserve-board-announces-that-its-additional-capital-7aab00",
+          "batchId": "batch-2026-12-22T114156-d3e8bf",
+          "assignedAt": "2026-12-22T11:41:56.689Z"
+        },
         {
           "articleId": "f09d78329ce0",
           "slug": "2026-12-18-bowman-opening-remarks-f09d78",
@@ -188,12 +194,6 @@
           "slug": "2026-12-08-self-regulatory-organizations-the-nasdaq-stock-market-llc-no-9e9e05",
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-08T17:57:51.830Z"
-        },
-        {
-          "articleId": "f053505a6a7e",
-          "slug": "2026-12-07-global-markets-5-key-triggers-investors-will-track-this-week-f05350",
-          "batchId": "2026-12-07T08:35",
-          "assignedAt": "2026-12-07T08:44:21.468Z"
         }
       ],
       "region": "Global",
@@ -2466,9 +2466,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-21T17:57:35.712Z",
-      "usageCount": 11,
+      "lastUsedAt": "2026-12-22T11:41:56.689Z",
+      "usageCount": 12,
       "usedInArticles": [
+        {
+          "articleId": "c351364077d9",
+          "slug": "2026-12-22-self-regulatory-organizations-the-nasdaq-stock-market-llc-no-c35136",
+          "batchId": "batch-2026-12-22T114156-d3e8bf",
+          "assignedAt": "2026-12-22T11:41:56.689Z"
+        },
         {
           "articleId": "2d29181fe68c",
           "slug": "2026-12-21-self-regulatory-organizations-investors-exchange-llc-notice-2d2918",
@@ -2522,12 +2528,6 @@
           "slug": "2026-12-08-self-regulatory-organizations-miax-sapphire-llc-notice-of-fi-c7c5cd",
           "batchId": "batch-2026-12-08T182056-3f6a9a",
           "assignedAt": "2026-12-08T19:12:23.092Z"
-        },
-        {
-          "articleId": "568e07b7130c",
-          "slug": "2026-12-03-opening-remarks-at-the-investor-advisory-committee-meeting-568e07",
-          "batchId": "batch-2026-12-08T181421-27e447",
-          "assignedAt": "2026-12-08T19:12:23.092Z"
         }
       ]
     },
@@ -2569,9 +2569,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-21T17:57:35.712Z",
-      "usageCount": 11,
+      "lastUsedAt": "2026-12-22T11:41:56.689Z",
+      "usageCount": 12,
       "usedInArticles": [
+        {
+          "articleId": "be0184e55811",
+          "slug": "2026-12-22-self-regulatory-organizations-miax-pearl-llc-notice-of-filin-be0184",
+          "batchId": "batch-2026-12-22T114156-d3e8bf",
+          "assignedAt": "2026-12-22T11:41:56.689Z"
+        },
         {
           "articleId": "63293e441e9c",
           "slug": "2026-12-21-stone-point-credit-corporation-et-al-63293e",
@@ -2624,12 +2630,6 @@
           "articleId": "43d0093b88bf",
           "slug": "2026-12-08-self-regulatory-organizations-new-york-stock-exchange-llc-no-43d009",
           "batchId": "batch-2026-12-08T182056-3f6a9a",
-          "assignedAt": "2026-12-08T19:12:23.092Z"
-        },
-        {
-          "articleId": "202cb80795f2",
-          "slug": "2026-12-08-sec-proposes-amendments-to-broker-dealer-financial-responsib-202cb8",
-          "batchId": "batch-2026-12-08T181421-27e447",
           "assignedAt": "2026-12-08T19:12:23.092Z"
         }
       ]
@@ -4955,7 +4955,7 @@
         "regulation",
         "treasury"
       ],
-      "description": "Original MarketLens editorial illustration depicting fiscal policy & treasury rule",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -4973,7 +4973,8 @@
           "batchId": "batch-2026-12-21T175735-1ea577",
           "assignedAt": "2026-12-21T17:57:35.712Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-3dfc6b96",
@@ -4991,7 +4992,7 @@
         "etf",
         "treasury"
       ],
-      "description": "Original MarketLens editorial illustration depicting fiscal policy & treasury rule",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -5009,7 +5010,8 @@
           "batchId": "batch-2026-12-21T175735-1ea577",
           "assignedAt": "2026-12-21T17:57:35.712Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     },
     {
       "id": "img-gen-regulation-b68d2512",
@@ -5026,7 +5028,7 @@
         "etf",
         "treasury"
       ],
-      "description": "Original MarketLens editorial illustration depicting fiscal policy & treasury rule",
+      "description": "Original MarketLens editorial illustration depicting regulation analysis",
       "source": "MarketLens Generator",
       "generationMethod": "local_svg_generator",
       "license": "Original MarketLens Asset",
@@ -5044,7 +5046,8 @@
           "batchId": "batch-2026-12-21T175735-1ea577",
           "assignedAt": "2026-12-21T17:57:35.712Z"
         }
-      ]
+      ],
+      "exclusiveInstitution": null
     }
   ]
 }
