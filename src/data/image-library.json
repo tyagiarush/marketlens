@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-22T11:41:56.689Z",
+  "updatedAt": "2026-12-22T19:23:59.311Z",
   "totalImages": 86,
   "images": [
     {
@@ -31,9 +31,15 @@
       "attribution": "Anurag Vijay 03 (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_Of_India_-_RBI_Mumbai.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-22T11:41:56.689Z",
-      "usageCount": 14,
+      "lastUsedAt": "2026-12-22T19:23:59.311Z",
+      "usageCount": 15,
       "usedInArticles": [
+        {
+          "articleId": "1731c7e32daf",
+          "slug": "2026-12-22-reserve-bank-of-india-small-finance-banks-governance-second-1731c7",
+          "batchId": "batch-2026-12-22T192359-d7a5db",
+          "assignedAt": "2026-12-22T19:23:59.311Z"
+        },
         {
           "articleId": "4ce1771d46e2",
           "slug": "2026-12-21-34-th-meeting-of-the-fsdc-sub-committee-4ce177",
@@ -87,12 +93,6 @@
           "slug": "2026-12-02-india-s-debt-markets-shaping-the-next-chapter-address-by-shr-695630",
           "batchId": "batch-2026-12-08T181421-27e447",
           "assignedAt": "2026-12-08T18:14:21.736Z"
-        },
-        {
-          "articleId": "80ccec58a54c",
-          "slug": "2026-12-08-federal-scholarship-tax-credit-hearing-80ccec",
-          "batchId": "batch-2026-12-08T175751-2f47d0",
-          "assignedAt": "2026-12-08T17:57:51.830Z"
         }
       ],
       "region": "India",
@@ -235,9 +235,15 @@
       "attribution": "Niyantha Shekhar (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-21T17:57:35.712Z",
-      "usageCount": 12,
+      "lastUsedAt": "2026-12-22T19:23:59.311Z",
+      "usageCount": 13,
       "usedInArticles": [
+        {
+          "articleId": "42c47cea84b2",
+          "slug": "2026-12-21-key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-dec-42c47c",
+          "batchId": "batch-2026-12-22T192359-d7a5db",
+          "assignedAt": "2026-12-22T19:23:59.311Z"
+        },
         {
           "articleId": "8c2260cf809a",
           "slug": "2026-12-20-cautionary-notice-to-public-regarding-unregulated-platforms-8c2260",
@@ -291,12 +297,6 @@
           "slug": "2026-11-25-sec-investor-advisory-committee-to-host-dec-3-virtual-meetin-1f0f1e",
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-08T17:57:51.830Z"
-        },
-        {
-          "articleId": "b986d5a26300",
-          "slug": "2026-12-07-oyo-parent-seeks-2-5-billion-valuation-in-ipo-steep-cut-from-b986d5",
-          "batchId": "2026-12-07T08:35",
-          "assignedAt": "2026-12-07T08:44:21.468Z"
         }
       ],
       "region": "India",
@@ -441,9 +441,15 @@
       "attribution": "Anne and David (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:HSBC_Bank_Interior_Carved_Columns.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-21T17:57:35.712Z",
-      "usageCount": 15,
+      "lastUsedAt": "2026-12-22T19:23:59.311Z",
+      "usageCount": 16,
       "usedInArticles": [
+        {
+          "articleId": "07f759ea7606",
+          "slug": "2026-12-22-reserve-bank-of-india-local-area-banks-governance-second-ame-07f759",
+          "batchId": "batch-2026-12-22T192359-d7a5db",
+          "assignedAt": "2026-12-22T19:23:59.311Z"
+        },
         {
           "articleId": "d5b5a9dc6482",
           "slug": "2026-12-21-ecb-updates-macroprudential-policy-strategy-for-banking-sect-d5b5a9",
@@ -496,12 +502,6 @@
           "articleId": "04ba0d08ca8f",
           "slug": "2026-12-07-reserve-bank-of-india-imposes-monetary-penalty-on-himachal-p-04ba0d",
           "batchId": "batch-2026-12-08T181421-27e447",
-          "assignedAt": "2026-12-08T19:12:23.092Z"
-        },
-        {
-          "articleId": "80ccec58a54c",
-          "slug": "2026-12-08-federal-scholarship-tax-credit-hearing-80ccec",
-          "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-08T19:12:23.092Z"
         }
       ],
@@ -2182,9 +2182,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-21T17:57:35.712Z",
-      "usageCount": 6,
+      "lastUsedAt": "2026-12-22T19:23:59.311Z",
+      "usageCount": 7,
       "usedInArticles": [
+        {
+          "articleId": "786b85fee7e7",
+          "slug": "2026-12-22-bank-of-england-statement-persia-international-bank-plc-786b85",
+          "batchId": "batch-2026-12-22T192359-d7a5db",
+          "assignedAt": "2026-12-22T19:23:59.311Z"
+        },
         {
           "articleId": "3893e65503aa",
           "slug": "2026-12-21-minutes-of-the-money-market-committee-meeting-december-2026-3893e6",
@@ -2747,9 +2753,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-21T17:57:35.712Z",
-      "usageCount": 12,
+      "lastUsedAt": "2026-12-22T19:23:59.311Z",
+      "usageCount": 13,
       "usedInArticles": [
+        {
+          "articleId": "fa1d418f4bb5",
+          "slug": "2026-12-21-adjudication-order-in-the-matter-of-inspection-of-smc-global-fa1d41",
+          "batchId": "batch-2026-12-22T192359-d7a5db",
+          "assignedAt": "2026-12-22T19:23:59.311Z"
+        },
         {
           "articleId": "a515c603a739",
           "slug": "2026-12-17-judgment-dated-18-12-2026-passed-by-the-hon-ble-sebi-special-a515c6",
@@ -2803,12 +2815,6 @@
           "slug": "2026-12-02-order-in-respect-of-ms-manju-shivkrishna-damani-in-the-matte-2e4967",
           "batchId": "batch-2026-12-08T191723-d89161",
           "assignedAt": "2026-12-08T19:17:23.633Z"
-        },
-        {
-          "articleId": "9440e3470eb5",
-          "slug": "2026-12-06-adjudication-order-in-the-matter-of-trading-activities-of-ja-9440e3",
-          "batchId": "batch-2026-12-08T184738-bdd39b",
-          "assignedAt": "2026-12-08T19:12:23.092Z"
         }
       ]
     },
@@ -2994,9 +3000,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-18T20:34:35.520Z",
-      "usageCount": 7,
+      "lastUsedAt": "2026-12-22T19:23:59.311Z",
+      "usageCount": 8,
       "usedInArticles": [
+        {
+          "articleId": "01f2b380e810",
+          "slug": "2026-12-22-reserve-bank-of-india-all-india-financial-institutions-misce-01f2b3",
+          "batchId": "batch-2026-12-22T192359-d7a5db",
+          "assignedAt": "2026-12-22T19:23:59.311Z"
+        },
         {
           "articleId": "fb039b6b3868",
           "slug": "2026-12-17-appeal-no-7196-of-2026-filed-by-pulkit-prashant-fb039b",
@@ -3612,9 +3624,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-13T15:35:01.466Z",
-      "usageCount": 2,
+      "lastUsedAt": "2026-12-22T19:23:59.311Z",
+      "usageCount": 3,
       "usedInArticles": [
+        {
+          "articleId": "963dc0d3aaf7",
+          "slug": "2026-12-22-reserve-bank-of-india-asset-reconstruction-companies-second-963dc0",
+          "batchId": "batch-2026-12-22T192359-d7a5db",
+          "assignedAt": "2026-12-22T19:23:59.311Z"
+        },
         {
           "articleId": "010933b6568c",
           "slug": "2026-12-11-reserve-bank-of-india-imposes-monetary-penalty-on-consolidat-010933",
@@ -3908,9 +3926,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.408Z",
-      "usageCount": 2,
+      "lastUsedAt": "2026-12-22T19:23:59.311Z",
+      "usageCount": 3,
       "usedInArticles": [
+        {
+          "articleId": "1f87f89c2860",
+          "slug": "2026-12-22-reserve-bank-of-india-rural-co-operative-banks-governance-se-1f87f8",
+          "batchId": "batch-2026-12-22T192359-d7a5db",
+          "assignedAt": "2026-12-22T19:23:59.311Z"
+        },
         {
           "articleId": "d2aafeba62ff",
           "slug": "2026-12-08-statement-by-the-monetary-policy-board-monetary-policy-decis-d2aafe",
@@ -3954,9 +3978,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-13T15:35:01.466Z",
-      "usageCount": 2,
+      "lastUsedAt": "2026-12-22T19:23:59.311Z",
+      "usageCount": 3,
       "usedInArticles": [
+        {
+          "articleId": "2ede5da117d7",
+          "slug": "2026-12-22-reserve-bank-of-india-non-banking-financial-companies-govern-2ede5d",
+          "batchId": "batch-2026-12-22T192359-d7a5db",
+          "assignedAt": "2026-12-22T19:23:59.311Z"
+        },
         {
           "articleId": "b10499feba53",
           "slug": "2026-12-11-auction-of-state-government-securities-b10499",
@@ -4148,9 +4178,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-17T05:58:55.426Z",
-      "usageCount": 2,
+      "lastUsedAt": "2026-12-22T19:23:59.311Z",
+      "usageCount": 3,
       "usedInArticles": [
+        {
+          "articleId": "4841a6318f65",
+          "slug": "2026-12-22-reserve-bank-of-india-credit-information-companies-amendment-4841a6",
+          "batchId": "batch-2026-12-22T192359-d7a5db",
+          "assignedAt": "2026-12-22T19:23:59.311Z"
+        },
         {
           "articleId": "e6278c0b6165",
           "slug": "2026-12-15-reserve-bank-of-india-rural-co-operative-banks-branch-author-e6278c",
@@ -4232,9 +4268,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-22T19:23:59.311Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "40312129f965",
+          "slug": "2026-12-22-reserve-bank-of-india-regional-rural-banks-governance-amendm-403121",
+          "batchId": "batch-2026-12-22T192359-d7a5db",
+          "assignedAt": "2026-12-22T19:23:59.311Z"
+        },
         {
           "articleId": "0c060d1ee86e",
           "slug": "2026-11-30-bank-of-england-statement-bank-sepah-international-plc-0c060d",
