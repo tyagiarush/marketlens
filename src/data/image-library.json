@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-22T19:23:59.311Z",
+  "updatedAt": "2026-12-24T18:50:03.288Z",
   "totalImages": 86,
   "images": [
     {
@@ -31,9 +31,15 @@
       "attribution": "Anurag Vijay 03 (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_Of_India_-_RBI_Mumbai.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-22T19:23:59.311Z",
-      "usageCount": 15,
+      "lastUsedAt": "2026-12-24T18:50:03.288Z",
+      "usageCount": 16,
       "usedInArticles": [
+        {
+          "articleId": "17e2ebb661f9",
+          "slug": "2026-12-24-reserve-bank-of-india-digital-payments-customer-protection-d-17e2eb",
+          "batchId": "batch-2026-12-24T185003-1b9fd3",
+          "assignedAt": "2026-12-24T18:50:03.288Z"
+        },
         {
           "articleId": "1731c7e32daf",
           "slug": "2026-12-22-reserve-bank-of-india-small-finance-banks-governance-second-1731c7",
@@ -87,12 +93,6 @@
           "slug": "2026-12-08-foreign-exchange-management-debt-instruments-fifth-amendment-1582e9",
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-08T19:12:23.092Z"
-        },
-        {
-          "articleId": "69563037013b",
-          "slug": "2026-12-02-india-s-debt-markets-shaping-the-next-chapter-address-by-shr-695630",
-          "batchId": "batch-2026-12-08T181421-27e447",
-          "assignedAt": "2026-12-08T18:14:21.736Z"
         }
       ],
       "region": "India",
@@ -235,9 +235,15 @@
       "attribution": "Niyantha Shekhar (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-22T19:23:59.311Z",
-      "usageCount": 13,
+      "lastUsedAt": "2026-12-24T18:50:03.288Z",
+      "usageCount": 14,
       "usedInArticles": [
+        {
+          "articleId": "2fa172eb8c85",
+          "slug": "2026-12-22-exemption-order-in-the-matter-of-naga-dhunseri-group-limited-2fa172",
+          "batchId": "batch-2026-12-24T185003-1b9fd3",
+          "assignedAt": "2026-12-24T18:50:03.288Z"
+        },
         {
           "articleId": "42c47cea84b2",
           "slug": "2026-12-21-key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-dec-42c47c",
@@ -291,12 +297,6 @@
           "slug": "2026-12-03-appeal-no-7171-of-2026-filed-by-varun-chikhale-51fa30",
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-08T19:12:23.092Z"
-        },
-        {
-          "articleId": "1f0f1e52ec53",
-          "slug": "2026-11-25-sec-investor-advisory-committee-to-host-dec-3-virtual-meetin-1f0f1e",
-          "batchId": "batch-2026-12-08T175751-2f47d0",
-          "assignedAt": "2026-12-08T17:57:51.830Z"
         }
       ],
       "region": "India",
@@ -441,9 +441,15 @@
       "attribution": "Anne and David (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:HSBC_Bank_Interior_Carved_Columns.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-22T19:23:59.311Z",
-      "usageCount": 16,
+      "lastUsedAt": "2026-12-24T18:50:03.288Z",
+      "usageCount": 17,
       "usedInArticles": [
+        {
+          "articleId": "28537aef2529",
+          "slug": "2026-12-24-reserve-bank-of-india-payment-systems-miscellaneous-directio-28537a",
+          "batchId": "batch-2026-12-24T185003-1b9fd3",
+          "assignedAt": "2026-12-24T18:50:03.288Z"
+        },
         {
           "articleId": "07f759ea7606",
           "slug": "2026-12-22-reserve-bank-of-india-local-area-banks-governance-second-ame-07f759",
@@ -496,12 +502,6 @@
           "articleId": "599213272dae",
           "slug": "2026-12-04-proposal-of-special-measure-regarding-united-bank-limited-ua-599213",
           "batchId": "batch-2026-12-08T184738-bdd39b",
-          "assignedAt": "2026-12-08T19:12:23.092Z"
-        },
-        {
-          "articleId": "04ba0d08ca8f",
-          "slug": "2026-12-07-reserve-bank-of-india-imposes-monetary-penalty-on-himachal-p-04ba0d",
-          "batchId": "batch-2026-12-08T181421-27e447",
           "assignedAt": "2026-12-08T19:12:23.092Z"
         }
       ],
@@ -638,9 +638,15 @@
       "attribution": "Rakesh from Bangalore (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bandra_Kurla_Complex_2006.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-21T17:57:35.712Z",
-      "usageCount": 13,
+      "lastUsedAt": "2026-12-24T18:50:03.288Z",
+      "usageCount": 14,
       "usedInArticles": [
+        {
+          "articleId": "b7499fed718e",
+          "slug": "2026-12-22-order-in-the-matter-of-certain-investment-advisers-and-resea-b7499f",
+          "batchId": "batch-2026-12-24T185003-1b9fd3",
+          "assignedAt": "2026-12-24T18:50:03.288Z"
+        },
         {
           "articleId": "9b8e8f7c8dd6",
           "slug": "2026-12-20-appeal-no-7203-of-2026-filed-by-utkarsh-chheda-9b8e8f",
@@ -694,12 +700,6 @@
           "slug": "2026-12-03-appeal-no-7174-of-2026-filed-by-jyoti-purbey-4f107b",
           "batchId": "batch-2026-12-08T181421-27e447",
           "assignedAt": "2026-12-10T16:24:02.392Z"
-        },
-        {
-          "articleId": "2e087c9c2f54",
-          "slug": "2026-12-03-appeal-no-7175-of-2026-filed-by-narendran-k-2e087c",
-          "batchId": "batch-2026-12-08T175751-2f47d0",
-          "assignedAt": "2026-12-08T19:12:23.092Z"
         }
       ],
       "region": "India",
@@ -2104,9 +2104,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-21T17:57:35.712Z",
-      "usageCount": 6,
+      "lastUsedAt": "2026-12-24T18:50:03.288Z",
+      "usageCount": 7,
       "usedInArticles": [
+        {
+          "articleId": "8ac7c2e615f8",
+          "slug": "2026-12-24-isabel-schnabel-interview-with-frankfurter-allgemeine-zeitun-8ac7c2",
+          "batchId": "batch-2026-12-24T185003-1b9fd3",
+          "assignedAt": "2026-12-24T18:50:03.288Z"
+        },
         {
           "articleId": "a1db7398ec4e",
           "slug": "2026-12-21-philip-r-lane-the-december-2026-monetary-policy-decision-a1db73",
@@ -2182,9 +2188,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-22T19:23:59.311Z",
-      "usageCount": 7,
+      "lastUsedAt": "2026-12-24T18:50:03.288Z",
+      "usageCount": 8,
       "usedInArticles": [
+        {
+          "articleId": "a5646b80592f",
+          "slug": "2026-12-23-minutes-of-the-meeting-of-the-court-of-directors-held-on-22-a5646b",
+          "batchId": "batch-2026-12-24T185003-1b9fd3",
+          "assignedAt": "2026-12-24T18:50:03.288Z"
+        },
         {
           "articleId": "786b85fee7e7",
           "slug": "2026-12-22-bank-of-england-statement-persia-international-bank-plc-786b85",
@@ -2369,9 +2381,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-21T17:57:35.712Z",
-      "usageCount": 11,
+      "lastUsedAt": "2026-12-24T18:50:03.288Z",
+      "usageCount": 12,
       "usedInArticles": [
+        {
+          "articleId": "fafdd934e35d",
+          "slug": "2026-12-23-application-of-the-personal-responsibility-and-work-opportun-fafdd9",
+          "batchId": "batch-2026-12-24T185003-1b9fd3",
+          "assignedAt": "2026-12-24T18:50:03.288Z"
+        },
         {
           "articleId": "d0f0c1a66f0b",
           "slug": "2026-12-21-self-regulatory-organizations-texas-stock-exchange-llc-notic-d0f0c1",
@@ -2424,12 +2442,6 @@
           "articleId": "bb4f309cb8f1",
           "slug": "2026-12-07-renaming-of-the-mendocino-ridge-viticultural-area-bb4f30",
           "batchId": "batch-2026-12-08T184738-bdd39b",
-          "assignedAt": "2026-12-08T19:12:23.092Z"
-        },
-        {
-          "articleId": "c564467c0fc6",
-          "slug": "2026-12-08-axonic-alternative-income-fund-et-al-c56446",
-          "batchId": "batch-2026-12-08T182056-3f6a9a",
           "assignedAt": "2026-12-08T19:12:23.092Z"
         }
       ]
@@ -2753,9 +2765,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-22T19:23:59.311Z",
-      "usageCount": 13,
+      "lastUsedAt": "2026-12-24T18:50:03.288Z",
+      "usageCount": 14,
       "usedInArticles": [
+        {
+          "articleId": "bc499bd4a7c0",
+          "slug": "2026-12-22-ex-parte-interim-order-in-the-matter-of-infinity-software-so-bc499b",
+          "batchId": "batch-2026-12-24T185003-1b9fd3",
+          "assignedAt": "2026-12-24T18:50:03.288Z"
+        },
         {
           "articleId": "fa1d418f4bb5",
           "slug": "2026-12-21-adjudication-order-in-the-matter-of-inspection-of-smc-global-fa1d41",
@@ -2809,12 +2827,6 @@
           "slug": "2026-11-30-settlement-order-in-the-matter-of-augusta-investments-i-pte-617d5c",
           "batchId": "batch-2026-12-08T182056-3f6a9a",
           "assignedAt": "2026-12-10T16:24:02.403Z"
-        },
-        {
-          "articleId": "2e4967c5883a",
-          "slug": "2026-12-02-order-in-respect-of-ms-manju-shivkrishna-damani-in-the-matte-2e4967",
-          "batchId": "batch-2026-12-08T191723-d89161",
-          "assignedAt": "2026-12-08T19:17:23.633Z"
         }
       ]
     },
@@ -3718,9 +3730,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-24T18:50:03.288Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "dafab466c392",
+          "slug": "2026-12-22-framework-for-deployment-of-funds-by-clearing-corporations-dafab4",
+          "batchId": "batch-2026-12-24T185003-1b9fd3",
+          "assignedAt": "2026-12-24T18:50:03.288Z"
+        },
         {
           "articleId": "1c811e6bc38e",
           "slug": "2026-12-03-responsible-use-of-super-intelligence-in-financial-reporting-1c811e",
@@ -4230,9 +4248,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-10T16:24:02.127Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-24T18:50:03.288Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "3adbfaee565f",
+          "slug": "2026-12-24-rbi-bulletin-december-2026-3adbfa",
+          "batchId": "batch-2026-12-24T185003-1b9fd3",
+          "assignedAt": "2026-12-24T18:50:03.288Z"
+        },
         {
           "articleId": "fa969a55a8df",
           "slug": "2026-11-30-christine-lagarde-hearing-of-the-committee-on-economic-and-m-fa969a",
