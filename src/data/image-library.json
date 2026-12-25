@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-24T18:50:03.288Z",
+  "updatedAt": "2026-12-25T00:19:13.919Z",
   "totalImages": 86,
   "images": [
     {
@@ -2765,9 +2765,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-24T18:50:03.288Z",
-      "usageCount": 14,
+      "lastUsedAt": "2026-12-25T00:19:13.919Z",
+      "usageCount": 15,
       "usedInArticles": [
+        {
+          "articleId": "3939641f28f6",
+          "slug": "2026-12-23-final-order-in-respect-of-mr-jyotiranjan-panda-in-the-matter-393964",
+          "batchId": "batch-2026-12-25T001913-42e7cb",
+          "assignedAt": "2026-12-25T00:19:13.919Z"
+        },
         {
           "articleId": "bc499bd4a7c0",
           "slug": "2026-12-22-ex-parte-interim-order-in-the-matter-of-infinity-software-so-bc499b",
@@ -2821,12 +2827,6 @@
           "slug": "2026-12-02-settlement-order-in-the-matter-of-irregularities-in-the-ipo-6212ad",
           "batchId": "batch-2026-12-08T191223-790038",
           "assignedAt": "2026-12-10T16:24:02.415Z"
-        },
-        {
-          "articleId": "617d5c478e9d",
-          "slug": "2026-11-30-settlement-order-in-the-matter-of-augusta-investments-i-pte-617d5c",
-          "batchId": "batch-2026-12-08T182056-3f6a9a",
-          "assignedAt": "2026-12-10T16:24:02.403Z"
         }
       ]
     },
