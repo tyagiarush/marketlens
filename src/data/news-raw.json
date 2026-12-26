@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T00:19:13.919Z",
+  "generatedAt": "2026-12-26T14:56:30.822Z",
   "totalItems": 250,
   "items": [
     {
@@ -132,6 +132,105 @@
       "imageLicense": "Original MarketLens Asset",
       "imageSourceUrl": "",
       "imageBatchId": "batch-2026-12-24T185003-1b9fd3"
+    },
+    {
+      "id": "71feec0ced10",
+      "slug": "2026-12-24-reserve-bank-of-india-payment-systems-operational-governance-71feec",
+      "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+      "summary": "RBI/DPSS/2026-27/483 CO.DPSS.POLC.No.S991/02-10-005/2026-2027 December 24, 2026 Reserve Bank of India (Payment Systems - Operational Governance) Directions, 2026 Table of Contents Chapter I - Preliminary 1. Short Titl...",
+      "detailedSummary": [
+        "RBI/DPSS/2026-27/483 CO.DPSS.POLC.No.S991/02-10-005/2026-2027 December 24, 2026 Reserve Bank of India (Payment Systems - Operational Governance) Directions, 2026 Table of Contents Chapter I - Preliminary 1. Short Title and Commencement 2.",
+        "Definitions Chapter II - Operational Risk Management 4. Storage of Payment System Data 5. Framework for Outsourcing of Payment and Settlement-related Activities 6. Settlement & Default Handling Procedures for Payment System Operators 7."
+      ],
+      "summaryQuality": "detailed",
+      "summaryFingerprint": "228d9971731a",
+      "category": "banking-and-finance",
+      "tags": [
+        "RBI",
+        "M&A",
+        "Corporate Governance",
+        "Technology"
+      ],
+      "sourceId": "rbi-notifications",
+      "sourceName": "Reserve Bank of India (Notifications)",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
+      "region": "India",
+      "officialSource": true,
+      "publishedAt": "2026-12-24T16:50:00.000Z",
+      "fetchedAt": "2026-12-26T14:56:30.822Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "banking-and-finance",
+        "indian-stock-market",
+        "business-news"
+      ],
+      "firstSeenAt": "2026-12-26T14:56:30.822Z",
+      "lastProcessedAt": "2026-12-26T14:56:30.822Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 702,
+      "primaryWordCount": 7521,
+      "primaryFactCount": 166,
+      "readingTimeMinutes": 4,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "Reserve Bank of India (Notifications) issued this official announcement on 24 December 2026: \"Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to Reserve Bank of India (Notifications), RBI/DPSS/2026-27/483 CO.DPSS.POLC.No.S991/02-10-005/2026-2027 December 24, 2026 Reserve Bank of India (Payment Systems - Operational Governance) Directions, 2026 Table of Contents Chapter I - Preliminary. The official record specifies that short Title and Commencement.",
+            "Reporting on the measure shows that definitions Chapter II - Operational Risk Management."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "As detailed in the filing, storage of Payment System Data. Supervisory guidance notes that framework for Outsourcing of Payment and Settlement-related Activities. According to Reserve Bank of India (Notifications), settlement & Default Handling Procedures for Payment System Operators.",
+            "The official record specifies that dispute Resolution Mechanism Chapter III - Takeover / Acquisition of Control, or Sale and Transfer of Payment System Activity. Reporting on the measure shows that requirement for Prior Approval. As detailed in the filing, requirement of Prior Public Notice.",
+            "Supervisory guidance notes that intimation to Reserve Bank Chapter IV - Repeal and Savings Introduction In exercise of the powers conferred by Section 18 read with Section 10(2), Section 23, and Section 24 of the Payment and Settlement Systems (PSS) Act, 2007, the Reserve Bank of India (RBI), being satisfied that it is necessary and expedient in the public interest, hereby consolidates circulars pertaining to payment system operations and issues the Directions hereinafter specified. The official record specifies that the provisions of these Directions shall be applicable to payment system providers and system participants. Supervisory guidance notes that \" Outsourcing \" is defined as use of a third party (i.e., service provider) to perform activities on a continuing basis that would normally be undertaken by the Payment System Operator (PSO) itself, now or in the future.",
+            "According to Reserve Bank of India (Notifications), 'Continuing basis' would include agreements for a limited period. The official record specifies that \" Payment System Operator (PSO) \" has the same meaning as defined for System Provider in clause (q) of Section 2(1) of the PSS Act. Reporting on the measure shows that \" Recalculation \" means a default handling mechanism in respect of payment obligations that are not settled after their record in the books of the settlement bank.",
+            "Supervisory guidance notes that \" Settlement bank \" means the bank which maintains the settlement accounts of all the member banks for settlement of clearing and / or other obligations. According to Reserve Bank of India (Notifications), for purposes of paragraph 5 of these Directions, the term 'service provider' includes, but is not limited to, vendors, payment gateways, agents, consultants and / or their representatives that are engaged in the activity of payment and / or settlement systems. The official record specifies that it also includes sub-contractors (i.e., secondary service providers) to whom the primary service providers may further outsource whole or part of some activity related to payment and settlement system activities outsourced by the PSO.",
+            "Reporting on the measure shows that for purpose of para 8 of these directions, \" Control \" shall have the same meaning as assigned to it under clause (e) of sub-regulation (1) of regulation 2 of Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, as amended from time to time. As detailed in the filing, all other expressions unless defined herein shall have the same meaning as have been assigned to them under the Payment and Settlement Systems Act, 2007, or any statutory modification or re-enactment thereto or as used in commercial parlance, as the case may be. Supervisory guidance notes that all system providers shall ensure that the entire data relating to payment systems operated by them are stored in a system only in India.",
+            "According to Reserve Bank of India (Notifications), this data should include the full end-to-end transaction details / information collected / carried / processed as part of the message / payment instruction. The official record specifies that for the foreign leg of the transaction, if any, the data can also be stored in the foreign country, if required. Reporting on the measure shows that system providers shall submit the System Audit Report (SAR) on completion of the requirement at 4.1 above."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "RBI/DPSS/2026-27/483 CO.DPSS.POLC.No.S991/02-10-005/2026-2027 December 24, 2026 Reserve Bank of India (Payment Systems - Operational Governance) Directions, 2026 Table of Contents Chapter I - Preliminary.",
+        "Intimation to Reserve Bank Chapter IV - Repeal and Savings Introduction In exercise of the powers conferred by Section 18 read with Section 10(2), Section 23, and Section 24 of the Payment and Settlement Systems (PSS) Act, 2007, the Reserve Bank of India (RBI), being.",
+        "\" Clearing House \" for the purposes of this direction means a collective entity of member banks for speedy and economic collection and clearance of cheques or electronic instructions, which is governed by the Uniform Regulations and Rules for Bankers' Clearing Houses (URRBCH) / Procedural.",
+        "These Directions shall be called the \"Reserve Bank of India (Payment Systems - Operational Governance) Directions, 2026\" and shall be effective immediately from the date of issuance."
+      ],
+      "supportingSources": [
+        {
+          "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+          "sourceName": "Reserve Bank of India (Notifications)",
+          "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
+          "publishedAt": "2026-12-24T16:50:00.000Z",
+          "role": "primary"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": false,
+        "pdfExtracted": false,
+        "supportingCount": 1,
+        "primaryFactCount": 166,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-rbi-mumbai",
+      "image": "/images/photos/rbi-mumbai.webp",
+      "imageType": "photograph",
+      "imageFallback": "/images/topic-rbi.svg",
+      "imageAlt": "Reserve Bank of India headquarters building in Mumbai — Reserve Bank of India (Payment Systems – Operational Governance) ",
+      "imageCredit": "Anurag Vijay 03 (Wikimedia Commons)",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_Of_India_-_RBI_Mumbai.jpg",
+      "imageBatchId": "batch-2026-12-26T145630-38a21a"
     },
     {
       "id": "17e2ebb661f9",
@@ -25655,137 +25754,6 @@
         "global-stock-market"
       ],
       "imageType": "illustration"
-    },
-    {
-      "id": "fa7a4592600d",
-      "slug": "2026-11-27-msmes-as-catalysts-for-building-a-resilient-and-inclusive-ec-fa7a45",
-      "title": "MSMEs as Catalysts for Building a Resilient and Inclusive Economy – Address by Shri Sanjay Malhotra, Governor at the SME Finance & Investment Summit on November 27, 2026 -",
-      "summary": "Distinguished dignitaries, industry leaders, entrepreneurs, bankers, ladies and gentlemen, a very good morning to you all. 2. It gives me great pleasure to be here at the SME Finance and Investment Summit. I congratul...",
-      "detailedSummary": [
-        "Distinguished dignitaries, industry leaders, entrepreneurs, bankers, ladies and gentlemen, a very good morning to you all. It gives me great pleasure to be here at the SME Finance and Investment Summit.",
-        "I congratulate the organisers for bringing together two constituencies whose partnership is central to India's future: the enterprises that create value, and the financial institutions that fund them. I have a personal connection with this sector."
-      ],
-      "summaryQuality": "detailed",
-      "summaryFingerprint": "d4254add8964",
-      "category": "economy",
-      "tags": [
-        "RBI",
-        "Banking",
-        "Economy",
-        "GDP",
-        "GST",
-        "Technology"
-      ],
-      "sourceId": "rbi-speeches",
-      "sourceName": "Reserve Bank of India (Speeches)",
-      "sourceUrl": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1593",
-      "region": "India",
-      "officialSource": true,
-      "publishedAt": "2026-11-27T12:20:00.000Z",
-      "fetchedAt": "2026-12-08T19:17:23.633Z",
-      "publishedAutomatically": true,
-      "categories": [
-        "economy",
-        "indian-stock-market",
-        "banking-and-finance"
-      ],
-      "firstSeenAt": "2026-12-08T19:17:23.633Z",
-      "lastProcessedAt": "2026-12-08T19:17:23.633Z",
-      "editorialVersion": 8,
-      "editorialStatus": "enriched",
-      "wordCount": 858,
-      "primaryWordCount": 2529,
-      "primaryFactCount": 146,
-      "readingTimeMinutes": 5,
-      "articleSections": [
-        {
-          "heading": null,
-          "paragraphs": [
-            "Reserve Bank of India (Speeches) issued this official announcement on 27 November 2026: \"MSMEs as Catalysts for Building a Resilient and Inclusive Economy – Address by Shri Sanjay Malhotra, Governor at the SME Finance & Investment Summit on November 27, 2026 -.\""
-          ]
-        },
-        {
-          "heading": "What Happened?",
-          "paragraphs": [
-            "According to Reserve Bank of India (Speeches), distinguished dignitaries, industry leaders, entrepreneurs, bankers, ladies and gentlemen, a very good morning to you all. The official record specifies that it gives me great pleasure to be here at the SME Finance and Investment Summit.",
-            "Reporting on the measure shows that i congratulate the organisers for bringing together two constituencies whose partnership is central to India's future: the enterprises that create value, and the financial institutions that fund them."
-          ]
-        },
-        {
-          "heading": "Key Details and Provisions",
-          "paragraphs": [
-            "As detailed in the filing, i have a personal connection with this sector. Supervisory guidance notes that as a young officer, I worked with it at a time when a separate Ministry for small-scale industries was first created in 1999. As detailed in the filing, my address today is divided into three main parts: (i) the vital role MSMEs play in our economy; (ii) what the Reserve Bank and the Government have done to support them, and, most importantly, (iii) what enterprises and their bankers need to do going forward.",
-            "Supervisory guidance notes that the Role of MSMEs in India's Growth. According to Reserve Bank of India (Speeches), MSMEs are the lifeblood of economies around the world. The official record specifies that they account for more than 90 per cent of all businesses, roughly half of value added, and more than two-thirds of business employment 1 .",
-            "Reporting on the measure shows that they have been a vibrant part of the Indian economy too. Supervisory guidance notes that importantly, they provide a livelihood to more than 45 crore people 2 . According to Reserve Bank of India (Speeches), effectively, this sector is the second-largest employer in the country after agriculture.",
-            "The official record specifies that by taking industry to smaller towns and rural areas, they spread the gains of growth more widely than any other segment of our economy. Reporting on the measure shows that the robust growth of above 7.4 per cent that India has recorded in the post-pandemic period would not have been possible without their strong contribution. As detailed in the filing, their importance goes well beyond these numbers.",
-            "According to Reserve Bank of India (Speeches), they are also the training ground for our entrepreneurs, where a first-generation business owner takes the first risk and creates the first job. The official record specifies that a strong MSME sector is, therefore, not simply a matter of sectoral policy. Reporting on the measure shows that it is a matter of national economic strategy.",
-            "As detailed in the filing, the aspirational journey to become Viksit Bharat has opened up new avenues for the sector. Supervisory guidance notes that the drive for self-reliance and resilient domestic supply chains has created demand for MSMEs. According to Reserve Bank of India (Speeches), they have opportunities as manufacturers, suppliers and technology partners in conventional as well as emerging areas such as electronics, semiconductors, defence and clean energy.",
-            "The official record specifies that this ambitious green transition is generating demand for solar panels, inverters and batteries, besides installation and maintenance services. Reporting on the measure shows that India's expanding network of free trade agreements, some with dedicated chapters on SMEs, opens up new markets abroad. As detailed in the filing, it improves access to quality inputs at lower cost and offers the chance to specialise in niche segments of global value chains.",
-            "Supervisory guidance notes that labour-intensive MSME sectors, in particular, can be important conduits through which the benefits of trade are realised. According to Reserve Bank of India (Speeches), alongside these opportunities arising from greater global integration, technological advancements, particularly in artificial intelligence (AI), can enhance the growth potential of MSMEs. The official record specifies that they can help small firms compete with larger players on speed, quality and personalisation.",
-            "Reporting on the measure shows that overall, AI is estimated to generate US$490-685 billion of economic value for the MSME sector. As detailed in the filing, opportunities, however, do not come on a silver platter; they must be actively pursued and seized. Supervisory guidance notes that the ability of an enterprise to capitalise on these opportunities depends critically on its access to timely and adequate finance.",
-            "According to Reserve Bank of India (Speeches), what the Reserve Bank Has Done. The official record specifies that at the Reserve Bank, we believe that one of the truest tests of a financial system is its inclusiveness. Reporting on the measure shows that for MSMEs, this means how well the financial system serves small enterprises."
-          ]
-        },
-        {
-          "heading": "Who Is Affected?",
-          "paragraphs": [
-            "The official record specifies that the theme of the Summit - \"Empowering SME and Manufacturing Sectors to Achieve Viksit Bharat\" - is both timely and apt. Reporting on the measure shows that i firmly believe that a developed India cannot be built by large firms alone; it will be shaped just as much by the small units - the manufacturing workshops, ancillary suppliers and service providers, spread across our towns and districts."
-          ]
-        }
-      ],
-      "keyTakeaways": [
-        "It gives me great pleasure to be here at the SME Finance and Investment Summit.",
-        "Importantly, they provide a livelihood to more than 45 crore people 2.",
-        "The theme of the Summit - \"Empowering SME and Manufacturing Sectors to Achieve Viksit Bharat\" - is both timely and apt.",
-        "Distinguished dignitaries, industry leaders, entrepreneurs, bankers, ladies and gentlemen, a very good morning to you all."
-      ],
-      "supportingSources": [
-        {
-          "title": "MSMEs as Catalysts for Building a Resilient and Inclusive Economy – Address by Shri Sanjay Malhotra, Governor at the SME Finance & Investment Summit on November 27, 2026 -",
-          "sourceName": "Reserve Bank of India (Speeches)",
-          "url": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1593",
-          "publishedAt": "2026-11-27T12:20:00.000Z",
-          "role": "primary"
-        },
-        {
-          "title": "India’s Debt Markets: Shaping the Next Chapter - Address by Shri Rohit Jain, Deputy Governor, Reserve Bank of India, at the FIMMDA Connect Event in Mumbai on December 1, 2026 -",
-          "sourceName": "Reserve Bank of India (Speeches)",
-          "url": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1594",
-          "publishedAt": "2026-12-02T11:05:00.000Z",
-          "role": "related_official"
-        },
-        {
-          "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-          "sourceName": "European Central Bank",
-          "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-          "publishedAt": "2026-11-30T14:30:00.000Z",
-          "role": "related_official"
-        },
-        {
-          "title": "Financial Policy Committee Record – November 2026",
-          "sourceName": "Bank of England",
-          "url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-          "publishedAt": "2026-11-26T10:30:00.000Z",
-          "role": "related_official"
-        }
-      ],
-      "researchProvenance": {
-        "primaryPageFetched": false,
-        "pdfAttempted": false,
-        "pdfExtracted": false,
-        "supportingCount": 4,
-        "primaryFactCount": 146,
-        "hasBackgroundContext": false
-      },
-      "imageId": "img-rbi-mumbai",
-      "image": "/images/photos/rbi-mumbai.webp",
-      "imageType": "photograph",
-      "imageFallback": "/images/topic-rbi.svg",
-      "imageAlt": "Reserve Bank of India headquarters building in Mumbai — MSMEs as Catalysts for Building a Resilient and Inclusive Economy",
-      "imageCredit": "Anurag Vijay 03 (Wikimedia Commons)",
-      "imageLicense": "CC BY-SA 4.0",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_Of_India_-_RBI_Mumbai.jpg",
-      "imageBatchId": "batch-2026-12-08T191723-d89161"
     }
   ]
 }

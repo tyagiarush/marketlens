@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-25T00:19:13.919Z",
+  "updatedAt": "2026-12-26T14:56:30.822Z",
   "maxItems": 200,
   "totalItems": 200,
   "items": [
@@ -134,6 +134,105 @@
       "imageLicense": "Original MarketLens Asset",
       "imageSourceUrl": "",
       "imageBatchId": "batch-2026-12-24T185003-1b9fd3"
+    },
+    {
+      "id": "71feec0ced10",
+      "slug": "2026-12-24-reserve-bank-of-india-payment-systems-operational-governance-71feec",
+      "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+      "summary": "RBI/DPSS/2026-27/483 CO.DPSS.POLC.No.S991/02-10-005/2026-2027 December 24, 2026 Reserve Bank of India (Payment Systems - Operational Governance) Directions, 2026 Table of Contents Chapter I - Preliminary 1. Short Titl...",
+      "detailedSummary": [
+        "RBI/DPSS/2026-27/483 CO.DPSS.POLC.No.S991/02-10-005/2026-2027 December 24, 2026 Reserve Bank of India (Payment Systems - Operational Governance) Directions, 2026 Table of Contents Chapter I - Preliminary 1. Short Title and Commencement 2.",
+        "Definitions Chapter II - Operational Risk Management 4. Storage of Payment System Data 5. Framework for Outsourcing of Payment and Settlement-related Activities 6. Settlement & Default Handling Procedures for Payment System Operators 7."
+      ],
+      "summaryQuality": "detailed",
+      "summaryFingerprint": "228d9971731a",
+      "category": "banking-and-finance",
+      "tags": [
+        "RBI",
+        "M&A",
+        "Corporate Governance",
+        "Technology"
+      ],
+      "sourceId": "rbi-notifications",
+      "sourceName": "Reserve Bank of India (Notifications)",
+      "sourceUrl": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
+      "region": "India",
+      "officialSource": true,
+      "publishedAt": "2026-12-24T16:50:00.000Z",
+      "fetchedAt": "2026-12-26T14:56:30.822Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "banking-and-finance",
+        "indian-stock-market",
+        "business-news"
+      ],
+      "firstSeenAt": "2026-12-26T14:56:30.822Z",
+      "lastProcessedAt": "2026-12-26T14:56:30.822Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 702,
+      "primaryWordCount": 7521,
+      "primaryFactCount": 166,
+      "readingTimeMinutes": 4,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "Reserve Bank of India (Notifications) issued this official announcement on 24 December 2026: \"Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to Reserve Bank of India (Notifications), RBI/DPSS/2026-27/483 CO.DPSS.POLC.No.S991/02-10-005/2026-2027 December 24, 2026 Reserve Bank of India (Payment Systems - Operational Governance) Directions, 2026 Table of Contents Chapter I - Preliminary. The official record specifies that short Title and Commencement.",
+            "Reporting on the measure shows that definitions Chapter II - Operational Risk Management."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "As detailed in the filing, storage of Payment System Data. Supervisory guidance notes that framework for Outsourcing of Payment and Settlement-related Activities. According to Reserve Bank of India (Notifications), settlement & Default Handling Procedures for Payment System Operators.",
+            "The official record specifies that dispute Resolution Mechanism Chapter III - Takeover / Acquisition of Control, or Sale and Transfer of Payment System Activity. Reporting on the measure shows that requirement for Prior Approval. As detailed in the filing, requirement of Prior Public Notice.",
+            "Supervisory guidance notes that intimation to Reserve Bank Chapter IV - Repeal and Savings Introduction In exercise of the powers conferred by Section 18 read with Section 10(2), Section 23, and Section 24 of the Payment and Settlement Systems (PSS) Act, 2007, the Reserve Bank of India (RBI), being satisfied that it is necessary and expedient in the public interest, hereby consolidates circulars pertaining to payment system operations and issues the Directions hereinafter specified. The official record specifies that the provisions of these Directions shall be applicable to payment system providers and system participants. Supervisory guidance notes that \" Outsourcing \" is defined as use of a third party (i.e., service provider) to perform activities on a continuing basis that would normally be undertaken by the Payment System Operator (PSO) itself, now or in the future.",
+            "According to Reserve Bank of India (Notifications), 'Continuing basis' would include agreements for a limited period. The official record specifies that \" Payment System Operator (PSO) \" has the same meaning as defined for System Provider in clause (q) of Section 2(1) of the PSS Act. Reporting on the measure shows that \" Recalculation \" means a default handling mechanism in respect of payment obligations that are not settled after their record in the books of the settlement bank.",
+            "Supervisory guidance notes that \" Settlement bank \" means the bank which maintains the settlement accounts of all the member banks for settlement of clearing and / or other obligations. According to Reserve Bank of India (Notifications), for purposes of paragraph 5 of these Directions, the term 'service provider' includes, but is not limited to, vendors, payment gateways, agents, consultants and / or their representatives that are engaged in the activity of payment and / or settlement systems. The official record specifies that it also includes sub-contractors (i.e., secondary service providers) to whom the primary service providers may further outsource whole or part of some activity related to payment and settlement system activities outsourced by the PSO.",
+            "Reporting on the measure shows that for purpose of para 8 of these directions, \" Control \" shall have the same meaning as assigned to it under clause (e) of sub-regulation (1) of regulation 2 of Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, as amended from time to time. As detailed in the filing, all other expressions unless defined herein shall have the same meaning as have been assigned to them under the Payment and Settlement Systems Act, 2007, or any statutory modification or re-enactment thereto or as used in commercial parlance, as the case may be. Supervisory guidance notes that all system providers shall ensure that the entire data relating to payment systems operated by them are stored in a system only in India.",
+            "According to Reserve Bank of India (Notifications), this data should include the full end-to-end transaction details / information collected / carried / processed as part of the message / payment instruction. The official record specifies that for the foreign leg of the transaction, if any, the data can also be stored in the foreign country, if required. Reporting on the measure shows that system providers shall submit the System Audit Report (SAR) on completion of the requirement at 4.1 above."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "RBI/DPSS/2026-27/483 CO.DPSS.POLC.No.S991/02-10-005/2026-2027 December 24, 2026 Reserve Bank of India (Payment Systems - Operational Governance) Directions, 2026 Table of Contents Chapter I - Preliminary.",
+        "Intimation to Reserve Bank Chapter IV - Repeal and Savings Introduction In exercise of the powers conferred by Section 18 read with Section 10(2), Section 23, and Section 24 of the Payment and Settlement Systems (PSS) Act, 2007, the Reserve Bank of India (RBI), being.",
+        "\" Clearing House \" for the purposes of this direction means a collective entity of member banks for speedy and economic collection and clearance of cheques or electronic instructions, which is governed by the Uniform Regulations and Rules for Bankers' Clearing Houses (URRBCH) / Procedural.",
+        "These Directions shall be called the \"Reserve Bank of India (Payment Systems - Operational Governance) Directions, 2026\" and shall be effective immediately from the date of issuance."
+      ],
+      "supportingSources": [
+        {
+          "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+          "sourceName": "Reserve Bank of India (Notifications)",
+          "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
+          "publishedAt": "2026-12-24T16:50:00.000Z",
+          "role": "primary"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": false,
+        "pdfExtracted": false,
+        "supportingCount": 1,
+        "primaryFactCount": 166,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-rbi-mumbai",
+      "image": "/images/photos/rbi-mumbai.webp",
+      "imageType": "photograph",
+      "imageFallback": "/images/topic-rbi.svg",
+      "imageAlt": "Reserve Bank of India headquarters building in Mumbai — Reserve Bank of India (Payment Systems – Operational Governance) ",
+      "imageCredit": "Anurag Vijay 03 (Wikimedia Commons)",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_Of_India_-_RBI_Mumbai.jpg",
+      "imageBatchId": "batch-2026-12-26T145630-38a21a"
     },
     {
       "id": "17e2ebb661f9",
@@ -20619,97 +20718,6 @@
       "categories": [
         "global-stock-market",
         "business-news"
-      ],
-      "imageType": "illustration"
-    },
-    {
-      "id": "fabb1979bf93",
-      "slug": "2026-12-07-rbi-imposes-monetary-penalty-on-the-karnatak-central-co-oper-fabb19",
-      "title": "RBI imposes monetary penalty on The Karnatak Central Co-operative Bank Ltd., Dharwad, Karnataka",
-      "summary": "The Reserve Bank of India (RBI) has, by an order dated December 1, 2026, imposed a monetary penalty of ₹10 lakh (Rupees Ten lakh only) on The Karnatak Central Co-operative Bank Ltd., Dharwad, Karnataka (the bank) for...",
-      "detailedSummary": [
-        "The Reserve Bank of India (RBI) has, by an order dated December 1, 2026, imposed a monetary penalty of ₹10 lakh (Rupees Ten lakh only) on The Karnatak Central Co-operative Bank Ltd., Dharwad, Karnataka (the bank) for contravention of provisions of Section 19 read with Section 56 of the Banking Regulation Act, 1949 (BR Act).",
-        "This penalty has been imposed in exercise of powers conferred on RBI under the provisions of Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the BR Act. The statutory inspection of the bank was conducted by National Bank for Agriculture and Rural Development (NABARD) with reference to its financial position as on March 31, 2026."
-      ],
-      "summaryQuality": "detailed",
-      "summaryFingerprint": "6b8b48c8a96e",
-      "category": "banking-and-finance",
-      "tags": [
-        "RBI",
-        "Banking"
-      ],
-      "sourceId": "rbi-press",
-      "sourceName": "Reserve Bank of India",
-      "sourceUrl": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64142",
-      "region": "India",
-      "officialSource": true,
-      "publishedAt": "2026-12-07T17:35:00.000Z",
-      "fetchedAt": "2026-12-08T18:14:21.736Z",
-      "publishedAutomatically": true,
-      "firstSeenAt": "2026-12-08T18:14:21.736Z",
-      "lastProcessedAt": "2026-12-08T18:47:38.319Z",
-      "editorialVersion": 8,
-      "editorialStatus": "enriched",
-      "wordCount": 317,
-      "primaryWordCount": 260,
-      "primaryFactCount": 7,
-      "readingTimeMinutes": 2,
-      "articleSections": [
-        {
-          "heading": null,
-          "paragraphs": [
-            "Reserve Bank of India issued this official announcement on 07 December 2026: \"RBI imposes monetary penalty on The Karnatak Central Co-operative Bank Ltd., Dharwad, Karnataka.\""
-          ]
-        },
-        {
-          "heading": "What Happened?",
-          "paragraphs": [
-            "According to Reserve Bank of India, the Reserve Bank of India (RBI) has, by an order dated December 1, 2026, imposed a monetary penalty of ₹10 lakh (Rupees Ten lakh only) on The Karnatak Central Co-operative Bank Ltd., Dharwad, Karnataka (the bank) for contravention of provisions of Section 19 read with Section 56 of the Banking Regulation Act, 1949 (BR Act). The official record specifies that this penalty has been imposed in exercise of powers conferred on RBI under the provisions of Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the BR Act.",
-            "Reporting on the measure shows that the statutory inspection of the bank was conducted by National Bank for Agriculture and Rural Development (NABARD) with reference to its financial position as on March 31, 2026."
-          ]
-        },
-        {
-          "heading": "Key Details and Provisions",
-          "paragraphs": [
-            "Based on supervisory findings of contravention of statutory provisions and related correspondence in that regard, a notice was issued to the bank advising it to show cause as to why penalty should not be imposed on it for its failure to comply with the said provisions. Supervisory guidance notes that after considering the bank's reply to the notice, additional submissions made by it and oral submissions made during the personal hearing, RBI found that the following charge against the bank was sustained, warranting imposition of monetary penalty: The bank had held shares in a co-operative society in contravention of BR Act. According to Reserve Bank of India, this action is based on deficiencies in statutory compliance and is not intended to pronounce upon the validity of any transaction or agreement entered into by the bank with its customers.",
-            "The official record specifies that further, imposition of monetary penalty is without prejudice to any other action that may be initiated by RBI against the bank."
-          ]
-        }
-      ],
-      "keyTakeaways": [
-        "The Reserve Bank of India (RBI) has, by an order dated December 1, 2026, imposed a monetary penalty of ₹10 lakh (Rupees Ten lakh only) on The Karnatak Central Co-operative Bank Ltd., Dharwad, Karnataka (the bank) for contravention of provisions of Section 19 read.",
-        "This penalty has been imposed in exercise of powers conferred on RBI under the provisions of Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the BR Act.",
-        "The statutory inspection of the bank was conducted by National Bank for Agriculture and Rural Development (NABARD) with reference to its financial position as on March 31, 2026.",
-        "Based on supervisory findings of contravention of statutory provisions and related correspondence in that regard, a notice was issued to the bank advising it to show cause as to why penalty should not be imposed on it for its failure to comply with the said."
-      ],
-      "supportingSources": [
-        {
-          "title": "RBI imposes monetary penalty on The Karnatak Central Co-operative Bank Ltd., Dharwad, Karnataka",
-          "sourceName": "Reserve Bank of India",
-          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64142",
-          "publishedAt": "2026-12-07T17:35:00.000Z",
-          "role": "primary"
-        }
-      ],
-      "researchProvenance": {
-        "primaryPageFetched": false,
-        "pdfAttempted": false,
-        "pdfExtracted": false,
-        "supportingCount": 1,
-        "primaryFactCount": 7,
-        "hasBackgroundContext": false
-      },
-      "imageId": "img-gen-banking-44433303",
-      "image": "/images/articles/banking/banking-editorial-v2-10-44433303.svg",
-      "imageFallback": "/images/category-banking.svg",
-      "imageAlt": "Original MarketLens editorial illustration for Reserve Bank of India: RBI imposes monetary penalty on The Karnatak Central Co-operative Bank Ltd., Dharwad, Karn",
-      "imageCredit": "MarketLens Editorial Illustration (Original SVG)",
-      "imageLicense": "Original MarketLens Asset",
-      "imageSourceUrl": "",
-      "imageBatchId": "batch-2026-12-08T181421-27e447",
-      "categories": [
-        "banking-and-finance",
-        "indian-stock-market"
       ],
       "imageType": "illustration"
     }

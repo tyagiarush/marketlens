@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-25T00:19:13.919Z",
+  "updatedAt": "2026-12-26T14:56:30.822Z",
   "totalImages": 86,
   "images": [
     {
@@ -31,9 +31,15 @@
       "attribution": "Anurag Vijay 03 (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_Of_India_-_RBI_Mumbai.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-24T18:50:03.288Z",
-      "usageCount": 16,
+      "lastUsedAt": "2026-12-26T14:56:30.822Z",
+      "usageCount": 17,
       "usedInArticles": [
+        {
+          "articleId": "71feec0ced10",
+          "slug": "2026-12-24-reserve-bank-of-india-payment-systems-operational-governance-71feec",
+          "batchId": "batch-2026-12-26T145630-38a21a",
+          "assignedAt": "2026-12-26T14:56:30.822Z"
+        },
         {
           "articleId": "17e2ebb661f9",
           "slug": "2026-12-24-reserve-bank-of-india-digital-payments-customer-protection-d-17e2eb",
@@ -86,12 +92,6 @@
           "articleId": "40704bc22d3c",
           "slug": "2026-12-08-rbi-issues-draft-amendment-directions-for-disclosure-of-inte-40704b",
           "batchId": "batch-2026-12-08T181421-27e447",
-          "assignedAt": "2026-12-08T19:12:23.092Z"
-        },
-        {
-          "articleId": "1582e9fd32be",
-          "slug": "2026-12-08-foreign-exchange-management-debt-instruments-fifth-amendment-1582e9",
-          "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-08T19:12:23.092Z"
         }
       ],
