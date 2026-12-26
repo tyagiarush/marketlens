@@ -1,8 +1,26 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-25T18:45:46.148Z",
+  "updatedAt": "2026-12-26T00:07:33.428Z",
   "totalItems": 200,
   "items": [
+    {
+      "id": "9d1c3aa7248b",
+      "slug": "2026-12-16-index-linked-treasury-stock-9d1c3a",
+      "title": "Index-linked Treasury Stock",
+      "summary": "Index-linked treasury stocks are gilts issued by the UK Government. They pay out twice a year, with the amount indexed to the Retail Prices Index.",
+      "sourceId": "boe-news",
+      "sourceName": "Bank of England",
+      "sourceUrl": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
+      "officialSource": true,
+      "category": "economy",
+      "tags": [],
+      "publishedAt": "2026-12-16T14:30:00.000Z",
+      "firstSeenAt": "2026-12-17T05:58:55.426Z",
+      "wordCount": 210,
+      "reason": "below_min_word_count:210",
+      "heldAt": "2026-12-26T00:07:33.428Z",
+      "lastCheckedSchema": 8
+    },
     {
       "id": "5232f71221f1",
       "slug": "2026-12-25-ashish-kacholia-portfolio-shares-ace-investor-adds-these-4-n-5232f7",
@@ -99,24 +117,6 @@
       "firstSeenAt": "2026-12-25T18:45:46.148Z",
       "wordCount": 0,
       "reason": "insufficient_primary_evidence_for_300_words",
-      "heldAt": "2026-12-25T18:45:46.148Z",
-      "lastCheckedSchema": 8
-    },
-    {
-      "id": "9d1c3aa7248b",
-      "slug": "2026-12-16-index-linked-treasury-stock-9d1c3a",
-      "title": "Index-linked Treasury Stock",
-      "summary": "Index-linked treasury stocks are gilts issued by the UK Government. They pay out twice a year, with the amount indexed to the Retail Prices Index.",
-      "sourceId": "boe-news",
-      "sourceName": "Bank of England",
-      "sourceUrl": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
-      "officialSource": true,
-      "category": "economy",
-      "tags": [],
-      "publishedAt": "2026-12-16T14:30:00.000Z",
-      "firstSeenAt": "2026-12-17T05:58:55.426Z",
-      "wordCount": 214,
-      "reason": "below_min_word_count:214",
       "heldAt": "2026-12-25T18:45:46.148Z",
       "lastCheckedSchema": 8
     },
