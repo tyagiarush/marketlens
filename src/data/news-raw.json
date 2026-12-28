@@ -1,7 +1,320 @@
 {
-  "generatedAt": "2026-12-26T14:56:30.822Z",
+  "generatedAt": "2026-12-28T06:46:56.686Z",
   "totalItems": 250,
   "items": [
+    {
+      "id": "fa998e29906a",
+      "slug": "2026-12-28-self-regulatory-organizations-cboe-edgx-exchange-inc-notice-fa998e",
+      "title": "Self-Regulatory Organizations; Cboe EDGX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Its Fee Schedule",
+      "summary": "",
+      "detailedSummary": [
+        "US Federal Register (SEC / Fed / Treasury) issued this official announcement published on 28 December 2026 covering global business and central bank developments. Because the source RSS feed supplies only the headline and link without a detailed abstract, readers should refer to the original document below for complete details."
+      ],
+      "summaryQuality": "metadata_only",
+      "summaryFingerprint": "314b4d4f3c90",
+      "category": "global-stock-market",
+      "tags": [
+        "SEC"
+      ],
+      "sourceId": "federal-register-econ",
+      "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/28/2026-26277/self-regulatory-organizations-cboe-edgx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26277.pdf",
+      "region": "Global",
+      "officialSource": true,
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "firstSeenAt": "2026-12-28T06:46:56.686Z",
+      "fetchedAt": "2026-12-28T06:46:56.686Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "global-stock-market",
+        "business-news"
+      ],
+      "lastProcessedAt": "2026-12-28T06:46:56.686Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 780,
+      "primaryWordCount": 8538,
+      "primaryFactCount": 196,
+      "readingTimeMinutes": 4,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "US Federal Register (SEC / Fed / Treasury) issued this official announcement on 28 December 2026: \"Self-Regulatory Organizations; Cboe EDGX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Its Fee Schedule.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to US Federal Register (SEC / Fed / Treasury), 3 See Exchange Rule 1.5(n) (defining ‘‘Member’’). The official record specifies that 4 See Securities Exchange Act Release No. 103585 (July 30, 2025), 90 FR 36506 (August 4, 2025) (SR– CboeEDGX–2025–057) (increasing the monthly fee for 10 Gb physical ports to $8,500). whether the proposed rule change should be approved or disapproved.",
+            "Reporting on the measure shows that solicitation of Comments Interested persons are invited to submit written data, views and arguments concerning the foregoing, including whether the proposed rule change is consistent with the Act."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "Supervisory guidance notes that please include file number SR– CBOE–2026–097 on the subject line. The official record specifies that all submissions should refer to file number SR–CBOE–2026–097. Reporting on the measure shows that this file number should be included on the subject line if email is used.",
+            "As detailed in the filing, to help the Commission process and review your comments more efficiently, please use only one method. Supervisory guidance notes that the Commission will post all comments on the Commission’s internet website (https://www.sec.gov/ rules/sro.shtml). The official record specifies that do not include personal identifiable information in submissions; you should submit only information that you wish to make available publicly.",
+            "Reporting on the measure shows that we may redact in part or withhold entirely from publication submitted material that is obscene or subject to copyright protection. As detailed in the filing, all submissions should refer to file number SR–CBOE–2026–097 and should be submitted on or before January 19, 2027. Supervisory guidance notes that for the Commission, by the Division of Trading and Markets, pursuant to delegated authority.159 Sherry R.",
+            "According to US Federal Register (SEC / Fed / Treasury), haywood, Assistant Secretary. [FR Doc. Reporting on the measure shows that pursuant to Section 19(b)(1) of the Securities Exchange Act of 1934 (‘‘Act’’),1 and Rule 19b–4 thereunder,2 notice is hereby given that on December 16, 2026, Cboe EDGX Exchange, Inc. (the ‘‘Exchange’’ or ‘‘EDGX’’) filed with the Securities and Exchange Commission (‘‘SEC’’ or ‘‘Commission’’) the proposed rule change as described in Items I, II, and III below, which Items have been prepared by the Exchange. As detailed in the filing, the Commission is publishing this notice to solicit comments on the proposed rule change from interested persons.",
+            "Supervisory guidance notes that self-Regulatory Organization’s Statement of the Terms of Substance of the Proposed Rule Change Cboe EDGX Exchange, Inc. (‘‘EDGX’’ or the ‘‘Exchange’’) proposes to amend its fee schedule for EDGX Equities (the ‘‘Fee Schedule’’) to: (i) increase the monthly fee for 10 gigabit (‘‘Gb’’) physical ports; (ii) increase certain market data fees for EDGX Depth and EDGX Top, adopt Non-Display Usage fees for EDGX Top and the Cboe One Summary Feed, and amend the descriptions of the Enterprise license for EDGX Top and the Cboe One Feed; (iii) increase certain fees for the Cboe Timestamping Service; and (iv) update the definitions of ‘‘Professional User’’ and ‘‘Non-Professional User’’ to align with the corresponding definitions of Professional Use and Non-Professional Use in the Consolidated Tape (‘‘CT’’) Plan. According to US Federal Register (SEC / Fed / Treasury), the text of the proposed rule change is provided in Ehibit. The official record specifies that the text of the proposed rule change is also available on the Commission’s website (https://www.sec.gov/rules/ sro.shtml), the Exchange’s website (https://www.cboe.com/us/equities/ regulation/rule_filings/edgx/), and at the principal office of the Exchange.",
+            "Reporting on the measure shows that self-Regulatory Organization’s Statement of the Purpose of, and Statutory Basis for, the Proposed Rule Change In its filing with the Commission, the Exchange included statements concerning the purpose of and basis for the proposed rule change and discussed any comments it received on the proposed rule change. As detailed in the filing, the text of these statements may be examined at the places specified in Item IV below. Supervisory guidance notes that the Exchange has prepared summaries, set forth in sections A, B, and C below, of the most significant aspects of such statements.",
+            "According to US Federal Register (SEC / Fed / Treasury), self-Regulatory Organization’s Statement of the Purpose of, and Statutory Basis for, the Proposed Rule Change. Reporting on the measure shows that each change is described below. As detailed in the filing, 10 Gb Physical Port Fee By way of background, a physical port is utilized by a Member 3 or non- Member to connect to the Exchange at the data centers where the Exchange’s servers are located."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "4 See Securities Exchange Act Release No. 103585 (July 30, 2025), 90 FR 36506 (August 4, 2025) (SR– CboeEDGX–2025–057) (increasing the monthly fee for 10 Gb physical ports to $8,500). whether the proposed rule change should be approved or disapproved.",
+        "3 See Exchange Rule 1.5(n) (defining ‘‘Member’’).",
+        "Paper Comments • Send paper comments in triplicate to Secretary, Securities and Exchange Commission, 100 F Street NE, Washington, DC 20549–1090.",
+        "Comments may be submitted by any of the following methods: Electronic Comments • Use the Commission’s internet comment form (https://www.sec.gov/ rules/sro.shtml); or • Send an email to rule-comments@ sec.gov."
+      ],
+      "supportingSources": [
+        {
+          "title": "Self-Regulatory Organizations; Cboe EDGX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Its Fee Schedule",
+          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26277/self-regulatory-organizations-cboe-edgx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
+          "publishedAt": "2026-12-28T00:00:00.000Z",
+          "role": "primary"
+        },
+        {
+          "title": "Self-Regulatory Organizations; Cboe EDGX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend Its Fee Schedule (Official PDF Attachment)",
+          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26277.pdf",
+          "publishedAt": "2026-12-28T00:00:00.000Z",
+          "role": "primary_document"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": true,
+        "pdfExtracted": true,
+        "pdfDocumentUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26277.pdf",
+        "supportingCount": 2,
+        "primaryFactCount": 196,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-us-sec-dc",
+      "image": "/images/photos/us-sec-dc.jpg",
+      "imageType": "photograph",
+      "imageFallback": "/images/category-global-markets.svg",
+      "imageAlt": "U.S. Securities and Exchange Commission headquarters building in Washington, D.C. — Self-Regulatory Organizations; Cboe EDGX Exchange, Inc.; Notice o",
+      "imageCredit": "Photo: Don Ramey Logan / Wikimedia Commons (CC BY 4.0)",
+      "imageLicense": "CC BY 4.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:US_Security_and_Exchange_Commission_Office_photo_Don_Ramey_Logan.jpg",
+      "imageBatchId": "batch-2026-12-28T064656-9d735f"
+    },
+    {
+      "id": "b104e8cdc71a",
+      "slug": "2026-12-28-self-regulatory-organizations-cboe-c2-exchange-inc-notice-of-b104e8",
+      "title": "Self-Regulatory Organizations; Cboe C2 Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend its Fee Schedule Entitled “Consolidated Audit Trail Funding Fees”",
+      "summary": "",
+      "detailedSummary": [
+        "US Federal Register (SEC / Fed / Treasury) issued this official announcement published on 28 December 2026 covering global business and central bank developments. Because the source RSS feed supplies only the headline and link without a detailed abstract, readers should refer to the original document below for complete details."
+      ],
+      "summaryQuality": "metadata_only",
+      "summaryFingerprint": "33d92ff4c335",
+      "category": "global-stock-market",
+      "tags": [
+        "SEC"
+      ],
+      "sourceId": "federal-register-econ",
+      "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/28/2026-26280/self-regulatory-organizations-cboe-c2-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26280.pdf",
+      "region": "Global",
+      "officialSource": true,
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "firstSeenAt": "2026-12-28T06:46:56.686Z",
+      "fetchedAt": "2026-12-28T06:46:56.686Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "global-stock-market",
+        "business-news"
+      ],
+      "lastProcessedAt": "2026-12-28T06:46:56.686Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 751,
+      "primaryWordCount": 16359,
+      "primaryFactCount": 507,
+      "readingTimeMinutes": 4,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "US Federal Register (SEC / Fed / Treasury) issued this official announcement on 28 December 2026: \"Self-Regulatory Organizations; Cboe C2 Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend its Fee Schedule Entitled “Consolidated Audit Trail Funding Fees”.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to US Federal Register (SEC / Fed / Treasury), 3 The Exchange and each of its affiliated exchanges (Cboe BYX Exchange, Inc., Cboe BZX Exchange, Inc., Cboe Exchange, Inc., Cboe EDGA Exchange, Inc., and Cboe EDGX Exchange, Inc.) are filing to adopt the same amendment to this fee schedule. The official record specifies that 4 An ‘‘Industry Member’’ is defined as ‘‘a member of a national securities exchange or a member of a national securities association.’’ See Exchange Rule 7.20(u); see also Section 1.1 of the CAT NMS Plan.",
+            "Reporting on the measure shows that unless otherwise specified, capitalized terms used in this rule filing are defined as set forth in the CAT NMS Plan or the CAT Compliance Rule."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "Reporting on the measure shows that as described above, the proposed 10 Gb physical port fee remains in line with, or lower than, the fees charged by other exchanges for analogous connections, and the proposed Timestamping Service fees are comparable to the fees charged by another exchange for similar reports. As detailed in the filing, the proposed definitional change conforms the definitions of Professional User and Non-Professional User to the corresponding definitions approved by the Commission in the CT Plan, which other exchanges are free to adopt for their own proprietary market data products. Supervisory guidance notes that market participants remain free to choose which, if any, of the Exchange’s optional connectivity, market data, and Timestamping Service products to purchase.",
+            "According to US Federal Register (SEC / Fed / Treasury), the proposed market data fees also remain in line with or below the fees charged by other exchanges for comparable products, as described above. The official record specifies that self-Regulatory Organization’s Statement on Comments on the Proposed Rule Change Received From Members, Participants, or Others The Exchange has not solicited, and does not intend to solicit, comments on this proposed rule change. Reporting on the measure shows that the Exchange has not received any unsolicited written comments from Members or other interested parties.",
+            "Supervisory guidance notes that at any time within 60 days of the filing of the proposed rule change, the Commission summarily may temporarily suspend such rule change if it appears to the Commission that such action is necessary or appropriate in the public interest, for the protection of investors, or otherwise in furtherance of the purposes of the Act. According to US Federal Register (SEC / Fed / Treasury), if the Commission takes such action, the Commission will institute proceedings to determine whether the proposed rule change should be approved or disapproved. The official record specifies that solicitation of Comments Interested persons are invited to submit written data, views and arguments concerning the foregoing, including whether the proposed rule change is consistent with the Act.",
+            "As detailed in the filing, please include file number SR– CboeBZX–2026–095 on the subject line. Supervisory guidance notes that paper Comments • Send paper comments in triplicate to Secretary, Securities and Exchange Commission, 100 F Street NE, Washington, DC 20549–1090. According to US Federal Register (SEC / Fed / Treasury), all submissions should refer to file number SR–CboeBZX–2026–095.",
+            "The official record specifies that this file number should be included on the subject line if email is used. Reporting on the measure shows that to help the Commission process and review your comments more efficiently, please use only one method. As detailed in the filing, the Commission will post all comments on the Commission’s internet website ( https://www.sec.gov/ rules/sro.shtml ).",
+            "Supervisory guidance notes that copies of the filing will be available for inspection and copying at the principal office of the Exchange. According to US Federal Register (SEC / Fed / Treasury), do not include personal identifiable information in submissions; you should submit only information that you wish to make available publicly. The official record specifies that we may redact in part or withhold entirely from publication submitted material that is obscene or subject to copyright protection.",
+            "Reporting on the measure shows that all submissions should refer to file number SR–CboeBZX–2026–095 and should be submitted on or before January 19, 2027. As detailed in the filing, for the Commission, by the Division of Trading and Markets, pursuant to delegated authority. Supervisory guidance notes that haywood, Assistant Secretary. [FR Doc."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "3 The Exchange and each of its affiliated exchanges (Cboe BYX Exchange, Inc., Cboe BZX Exchange, Inc., Cboe Exchange, Inc., Cboe EDGA Exchange, Inc., and Cboe EDGX Exchange, Inc.) are filing to adopt the same amendment to this fee schedule.",
+        "4 An ‘‘Industry Member’’ is defined as ‘‘a member of a national securities exchange or a member of a national securities association.’’ See Exchange Rule 7.20(u); see also Section 1.1 of the CAT NMS Plan.",
+        "See Chapter 7, Section B of the Exchange’s Rulebook.",
+        "Date of Effectiveness of the Proposed Rule Change and Timing for Commission Action The foregoing rule change has become effective pursuant to Section 19(b)(3)(A) of the Act 42 and paragraph (f) of Rule 19b–4 43 thereunder."
+      ],
+      "supportingSources": [
+        {
+          "title": "Self-Regulatory Organizations; Cboe C2 Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend its Fee Schedule Entitled “Consolidated Audit Trail Funding Fees”",
+          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26280/self-regulatory-organizations-cboe-c2-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
+          "publishedAt": "2026-12-28T00:00:00.000Z",
+          "role": "primary"
+        },
+        {
+          "title": "Self-Regulatory Organizations; Cboe C2 Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend its Fee Schedule Entitled “Consolidated Audit Trail Funding Fees” (Official PDF Attachment)",
+          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26280.pdf",
+          "publishedAt": "2026-12-28T00:00:00.000Z",
+          "role": "primary_document"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": true,
+        "pdfExtracted": true,
+        "pdfDocumentUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26280.pdf",
+        "supportingCount": 2,
+        "primaryFactCount": 507,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-us-capitol",
+      "image": "/images/photos/us-capitol.jpg",
+      "imageType": "photograph",
+      "imageFallback": "/images/category-economy.svg",
+      "imageAlt": "United States Capitol building in Washington, D.C. at dusk, representing federal legislation and fiscal policy",
+      "imageCredit": "Photo: Martin Falbisoner / Wikimedia Commons (CC BY-SA 3.0)",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg",
+      "imageBatchId": "batch-2026-12-28T064656-9d735f"
+    },
+    {
+      "id": "df240009563d",
+      "slug": "2026-12-28-agency-information-collection-activities-proposed-collection-df2400",
+      "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Provisions Pertaining to Certain Investments in the United States by Foreign Persons",
+      "summary": "The Department of the Treasury, as part of its continuing effort to reduce paperwork and respondent burden, invites the general public and other federal agencies to comment on the proposed information collections list...",
+      "detailedSummary": [
+        "The Department of the Treasury, as part of its continuing effort to reduce paperwork and respondent burden, invites the general public and other federal agencies to comment on the proposed information collections listed below, in accordance with the Paperwork Reduction Act of 1995."
+      ],
+      "summaryQuality": "brief",
+      "summaryFingerprint": "2f4940f0c4dc",
+      "category": "economy",
+      "tags": [
+        "M&A",
+        "SEC"
+      ],
+      "sourceId": "federal-register-econ",
+      "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/28/2026-26345/agency-information-collection-activities-proposed-collection-comment-request-provisions-pertaining",
+      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26345.pdf",
+      "region": "Global",
+      "officialSource": true,
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "firstSeenAt": "2026-12-28T06:46:56.686Z",
+      "fetchedAt": "2026-12-28T06:46:56.686Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "economy",
+        "global-stock-market"
+      ],
+      "lastProcessedAt": "2026-12-28T06:46:56.686Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 812,
+      "primaryWordCount": 780,
+      "primaryFactCount": 41,
+      "readingTimeMinutes": 5,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "US Federal Register (SEC / Fed / Treasury) issued this official announcement on 28 December 2026: \"Agency Information Collection Activities; Proposed Collection; Comment Request; Provisions Pertaining to Certain Investments in the United States by Foreign Persons.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to US Federal Register (SEC / Fed / Treasury), the Department of the Treasury, as part of its continuing effort to reduce paperwork and respondent burden, invites the general public and other federal agencies to comment on the proposed information collections listed below, in accordance with the Paperwork Reduction Act of 1995. The official record specifies that 86742 Federal Register / Vol. 91, No. 246 / Monday, December 28, 2026 / Notices Include ‘‘OMB Control No. 1545–2342’’ in the subject line of the message.",
+            "Reporting on the measure shows that FOR FURTHER INFORMATION CONTACT: Requests for additional information or copies of this collection should be directed to Marcus W."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "As detailed in the filing, SUPPLEMENTARY INFORMATION: The IRS, in accordance with the Paperwork Reduction Act of 1995 (PRA) (44 U.S.C. According to US Federal Register (SEC / Fed / Treasury), this helps the IRS assess the impact and minimize the burden of its information collection requirements. The official record specifies that comments submitted in response to this notice will be summarized or included in the request for OMB approval.",
+            "Reporting on the measure shows that all comments will become a matter of public record, and viewable on relevant websites. As detailed in the filing, for this reason, please do not include in your comments information of a confidential nature, such as sensitive personal information. Supervisory guidance notes that comments are invited on: (a) Whether the collection of information is necessary for the proper performance of the functions of the agency, including whether the information shall have practical utility; (b) the accuracy of the agency’s estimate of the burden of the collection of information; (c) ways to enhance the quality, utility, and clarity of the information to be collected; (d) ways to minimize the burden of the collection of information on respondents, including through the use of automated collection techniques or other forms of information technology; and (e) estimates of capital or start-up costs and costs of operation, maintenance, and purchase of services to provide information.",
+            "According to US Federal Register (SEC / Fed / Treasury), title: Form 15737—Governor’s Request for Administrative State Disaster Tax Relief OMB Control Number: 1545–2342. The official record specifies that abstract: This information collection allows Governors of the 50 States, five U.S. territories, and the Mayor of the District of Columbia to request relief from the Secretary of the Treasury under Internal Revenue Code (IRC) sections 165(h)(5) and 7508A(c) for State- declared disasters and qualified State- declared disasters, respectively. Reporting on the measure shows that the collection applies only to disasters that are not federally declared, as requests for relief under these provisions are not required for federally declared disasters.",
+            "As detailed in the filing, current Actions: There is no change to the previously approved information collection. Supervisory guidance notes that type of Review: Extension of a currently approved collection. According to US Federal Register (SEC / Fed / Treasury), affected Public: Local, State and Tribal Governments.",
+            "The official record specifies that estimated Number of Responses:. Reporting on the measure shows that estimated Time per Response: 42 minutes. As detailed in the filing, estimated Total Annual Burden Hours: 39 hours, 12 minutes.",
+            "Supervisory guidance notes that callahan, Senior Tax Analyst. [FR Doc. Reporting on the measure shows that DATES: Written comments must be received on or before February 26, 2027. As detailed in the filing, ADDRESSES: Send comments regarding the burden estimate, or any other aspect of the information collection, including suggestions for reducing the burden, to U.S. Department of the Treasury, Attention: Treasury PRA Clearance Officer, 1500 Suite #7500, JBAB, 250 Murray Lane SW, Bldg.",
+            "Supervisory guidance notes that 410/Door 123, Washington, DC 20222, or email at PRA@treasury.gov. According to US Federal Register (SEC / Fed / Treasury), FOR FURTHER INFORMATION CONTACT: Copies of the submissions may be obtained from Spencer W. The official record specifies that clark by emailing PRA@treasury.gov, calling (202) 927–5331, or viewing the entire information collection request at www.reginfo.gov.",
+            "Reporting on the measure shows that SUPPLEMENTARY INFORMATION: Title: Provisions Pertaining to Certain Investments in the United States by Foreign Persons. As detailed in the filing, OMB Control Number: 1505–0121. Supervisory guidance notes that description: Treasury disseminates to other agencies that are members of the Committee on Foreign Investment in the United States information collected under the regulations from parties involved in certain foreign acquisitions of a U.S. company, investment or real estate in order to do a national security analysis of the acquisition.",
+            "According to US Federal Register (SEC / Fed / Treasury), form: Notices of Covered Transactions, Declarations of Covered Transactions. The official record specifies that affected Public: Businesses and other for-profits. Reporting on the measure shows that estimated Number of Respondents: 1,100.",
+            "As detailed in the filing, frequency of Response: On occasion. Supervisory guidance notes that estimated Total Annual Number of Responses: 1,100. According to US Federal Register (SEC / Fed / Treasury), estimated Time per Response: Varies from 15 to 130 hours depending on type and complexity of notice or declaration."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "The Department of the Treasury, as part of its continuing effort to reduce paperwork and respondent burden, invites the general public and other federal agencies to comment on the proposed information collections listed below, in accordance with the Paperwork Reduction Act of 1995.",
+        "86742 Federal Register / Vol. 91, No. 246 / Monday, December 28, 2026 / Notices Include ‘‘OMB Control No. 1545–2342’’ in the subject line of the message.",
+        "FOR FURTHER INFORMATION CONTACT: Requests for additional information or copies of this collection should be directed to Marcus W.",
+        "SUPPLEMENTARY INFORMATION: The IRS, in accordance with the Paperwork Reduction Act of 1995 (PRA)."
+      ],
+      "supportingSources": [
+        {
+          "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Provisions Pertaining to Certain Investments in the United States by Foreign Persons",
+          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26345/agency-information-collection-activities-proposed-collection-comment-request-provisions-pertaining",
+          "publishedAt": "2026-12-28T00:00:00.000Z",
+          "role": "primary"
+        },
+        {
+          "title": "Agency Information Collection Activities; Proposed Collection; Comment Request; Provisions Pertaining to Certain Investments in the United States by Foreign Persons (Official PDF Attachment)",
+          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26345.pdf",
+          "publishedAt": "2026-12-28T00:00:00.000Z",
+          "role": "primary_document"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": false,
+        "pdfAttempted": true,
+        "pdfExtracted": true,
+        "pdfDocumentUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26345.pdf",
+        "supportingCount": 2,
+        "primaryFactCount": 41,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-us-treasury",
+      "image": "/images/photos/us-treasury.jpg",
+      "imageType": "photograph",
+      "imageFallback": "/images/category-economy.svg",
+      "imageAlt": "United States Department of the Treasury building exterior in Washington, D.C. — Agency Information Collection Activities; Proposed Collection; Co",
+      "imageCredit": "Photo: MeanieHyaena / Wikimedia Commons (CC BY 4.0)",
+      "imageLicense": "CC BY 4.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Us-treasury-building.jpg",
+      "imageBatchId": "batch-2026-12-28T064656-9d735f"
+    },
     {
       "id": "3adbfaee565f",
       "slug": "2026-12-24-rbi-bulletin-december-2026-3adbfa",
@@ -25452,308 +25765,6 @@
         "indian-stock-market"
       ],
       "imageType": "photograph"
-    },
-    {
-      "id": "fa969a55a8df",
-      "slug": "2026-11-30-christine-lagarde-hearing-of-the-committee-on-economic-and-m-fa969a",
-      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-      "summary": "",
-      "detailedSummary": [
-        "European Central Bank issued this official announcement published on 30 November 2026 covering macroeconomic indicators and fiscal policy. Because the source RSS feed supplies only the headline and link without a detailed abstract, readers should refer to the original document below for complete details."
-      ],
-      "summaryQuality": "metadata_only",
-      "summaryFingerprint": "586bd1cd77a8",
-      "category": "economy",
-      "tags": [
-        "Economy",
-        "GDP",
-        "Inflation",
-        "Technology",
-        "ECB"
-      ],
-      "sourceId": "ecb-press",
-      "sourceName": "European Central Bank",
-      "sourceUrl": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-      "region": "Global",
-      "officialSource": true,
-      "publishedAt": "2026-11-30T14:30:00.000Z",
-      "fetchedAt": "2026-12-08T17:57:51.830Z",
-      "publishedAutomatically": true,
-      "firstSeenAt": "2026-12-08T17:57:51.830Z",
-      "lastProcessedAt": "2026-12-08T18:47:38.319Z",
-      "editorialVersion": 8,
-      "editorialStatus": "enriched",
-      "wordCount": 876,
-      "primaryWordCount": 1898,
-      "readingTimeMinutes": 5,
-      "articleSections": [
-        {
-          "heading": null,
-          "paragraphs": [
-            "European Central Bank issued this official announcement on 30 November 2026: \"Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament.\""
-          ]
-        },
-        {
-          "heading": "What Happened?",
-          "paragraphs": [
-            "According to European Central Bank, SPEECH Hearing of the Committee on Economic and Monetary Affairs of the European Parliament Speech by Christine Lagarde, President of the ECB, at the Hearing of the Committee on Economic and Monetary Affairs of the European Parliament Brussels, 30 November 2026 It is a pleasure and an honour to return to this Committee once more – more than seven years since I first appeared before you for my confirmatory hearing. The official record specifies that i want to thank you for our open and meaningful exchanges at these hearings, which have been a constant during an eventful term at the helm of the ECB.",
-            "Reporting on the measure shows that the world has changed profoundly since 2019, and our exchanges tell that story."
-          ]
-        },
-        {
-          "heading": "Key Details and Provisions",
-          "paragraphs": [
-            "As detailed in the filing, in 2020, for example, we discussed the uncertainty created by the pandemic and how the ECB’s asset purchase programmes could stimulate demand and support a return of inflation to our target in the medium term. Supervisory guidance notes that more recently, our discussions have turned to supply shocks, geopolitical tensions and artificial intelligence. According to European Central Bank, one lesson stands out from these episodes: when a challenge was bigger than any one country, when it transcended national borders, Europe fared best when it acted together.",
-            "The official record specifies that today’s topic, industrial policy, reflects this changed environment and puts that lesson to a new test. Reporting on the measure shows that for generations, trade has been a powerful engine of European prosperity. As detailed in the filing, openness has allowed Europe to specialise, innovate and raise living standards.",
-            "Supervisory guidance notes that but openness cannot mean ignoring how the world has changed. The official record specifies that the challenge is to improve Europe’s capacity without sacrificing the benefits of openness. Reporting on the measure shows that that is why the EU is making greater use of industrial policy.",
-            "As detailed in the filing, and that means more than subsidies: it also includes public procurement, local content requirements and measures on trade and investment. Supervisory guidance notes that for the ECB, the main question is how these measures affect growth and inflation. According to European Central Bank, importantly, their impact on monetary policy depends on how they are designed.",
-            "The official record specifies that before turning to that, let me briefly discuss the euro area outlook and our monetary policy stance. Reporting on the measure shows that and, as this is my final hearing, I will close with a few reflections on the past years. As detailed in the filing, incoming data and outlook for the euro area The euro area economy continued to expand in the third quarter.",
-            "Supervisory guidance notes that real GDP grew by 0.4%, quarter on quarter, after having increased by 0.6% in the previous quarter. Based on the latest information, growth in 2026 is expected to be above our September projection. The official record specifies that services have largely recovered from the weakness seen at the start of the conflict in the Middle East.",
-            "As detailed in the filing, these factors should continue to underpin growth in the near term. According to European Central Bank, the geopolitical situation remains very challenging, tariffs are back. The official record specifies that and higher financing costs are likely to weigh on growth in the coming months.",
-            "Reporting on the measure shows that turning to the labour market, unemployment edged up to 6.5% in September, and employment growth was flat in the third quarter, while productivity picked up further. Supervisory guidance notes that investment in AI-related activities and government spending on infrastructure and defence should further support growth. According to European Central Bank, export growth is also expected to pick up on the back of strengthening foreign demand.",
-            "The official record specifies that turning to inflation, headline inflation increased to 4.0% in October, from 3.8% in September, driven largely by still rising energy inflation, which stood at 21.0%, after 19.0% in September. Reporting on the measure shows that this reflects continued increases in the annual rates for gas and electricity inflation, partly dampened by a small decline in the annual rate for transport fuel prices. As detailed in the filing, food price inflation also increased to 1.5% in October, from 1.3% in September.",
-            "Supervisory guidance notes that at the same time, inflation excluding energy and food edged up from 2.5% to 2.6%. According to European Central Bank, so far, wages do not show a material response to the energy shock, and rising productivity growth has helped contain the growth of unit labour costs. The official record specifies that profit margin indicators up to the second quarter signal that unit profits have acted as a buffer to the increase in total costs."
-          ]
-        },
-        {
-          "heading": "Who Is Affected?",
-          "paragraphs": [
-            "Reporting on the measure shows that manufacturing, digital services and exports are benefiting from global AI-related business investment, and government spending on infrastructure and defence is also supporting activity. Supervisory guidance notes that at the same time, renewed energy price increases since the late summer have hit confidence, although they have recently come down."
-          ]
-        }
-      ],
-      "supportingSources": [
-        {
-          "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-          "sourceName": "European Central Bank",
-          "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-          "publishedAt": "2026-11-30T14:30:00.000Z",
-          "role": "primary"
-        }
-      ],
-      "researchProvenance": {
-        "primaryPageFetched": true,
-        "pdfAttempted": false,
-        "pdfExtracted": false,
-        "supportingCount": 1,
-        "primaryFactCount": 99,
-        "hasBackgroundContext": false
-      },
-      "imageId": "img-gen-banking-556cddcf",
-      "image": "/images/articles/banking/banking-editorial-v2-27-556cddcf.svg",
-      "imageFallback": "/images/category-banking.svg",
-      "imageAlt": "Original MarketLens editorial illustration for European Central Bank: Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the Europe",
-      "imageCredit": "MarketLens Editorial Illustration (Original SVG)",
-      "imageLicense": "Original MarketLens Asset",
-      "imageSourceUrl": "",
-      "imageBatchId": "batch-2026-12-08T175751-2f47d0",
-      "primaryFactCount": 99,
-      "keyTakeaways": [
-        "SPEECH Hearing of the Committee on Economic and Monetary Affairs of the European Parliament Speech by Christine Lagarde, President of the ECB, at the Hearing of the Committee on Economic and Monetary Affairs of the European Parliament Brussels, 30 November 2026 It is a pleasure.",
-        "Real GDP grew by 0.4%, quarter on quarter, after having increased by 0.6% in the previous quarter.",
-        "Manufacturing, digital services and exports are benefiting from global AI-related business investment, and government spending on infrastructure and defence is also supporting activity.",
-        "In September 2019 I made a commitment before this Committee: to be steadfast in our mandate, agile in our response and attentive to the people we serve. [ 4 ] Since then, we have reviewed our monetary policy strategy, taken stock of its implementation, incorporated."
-      ],
-      "categories": [
-        "economy",
-        "global-stock-market"
-      ],
-      "imageType": "illustration"
-    },
-    {
-      "id": "0c060d1ee86e",
-      "slug": "2026-11-30-bank-of-england-statement-bank-sepah-international-plc-0c060d",
-      "title": "Bank of England statement: Bank Sepah International Plc",
-      "summary": "Statement from the Bank of England on Bank Sepah International Plc",
-      "detailedSummary": [
-        "Statement from the Bank of England on Bank Sepah International Plc"
-      ],
-      "summaryQuality": "brief",
-      "summaryFingerprint": "7f005cf8603a",
-      "category": "global-stock-market",
-      "tags": [
-        "Corporate Governance",
-        "Banking",
-        "Technology",
-        "Bank of England"
-      ],
-      "sourceId": "boe-news",
-      "sourceName": "Bank of England",
-      "sourceUrl": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
-      "region": "Global",
-      "officialSource": true,
-      "publishedAt": "2026-11-30T09:30:00.000Z",
-      "fetchedAt": "2026-12-08T17:57:51.830Z",
-      "publishedAutomatically": true,
-      "firstSeenAt": "2026-12-08T17:57:51.830Z",
-      "lastProcessedAt": "2026-12-08T18:47:38.319Z",
-      "editorialVersion": 8,
-      "editorialStatus": "enriched",
-      "wordCount": 869,
-      "primaryWordCount": 704,
-      "readingTimeMinutes": 5,
-      "articleSections": [
-        {
-          "heading": null,
-          "paragraphs": [
-            "Bank of England issued this official announcement on 30 November 2026: \"Bank of England statement: Bank Sepah International Plc.\""
-          ]
-        },
-        {
-          "heading": "What Happened?",
-          "paragraphs": [
-            "According to Bank of England, bank of England statement: Bank Sepah International Plc Statement from the Bank of England on Bank Sepah International Plc Published on 30 November 2026 Statement On Friday 27 November 2026, Bank Sepah International Plc's ('Sepah's') Board notified the Bank of England ('the Bank') that it will make an urgent petition to the court for an order to enter into administration in light of the challenges it is facing. The official record specifies that it will be seeking a non-objection from the Bank and Prudential Regulation Authority ('PRA').",
-            "Reporting on the measure shows that the Bank and PRA are minded not to object."
-          ]
-        },
-        {
-          "heading": "Key Details and Provisions",
-          "paragraphs": [
-            "As detailed in the filing, concurrently, and following a decision by the PRA that Sepah is failing or likely to fail, the Bank, as the UK Resolution Authority, decided on Friday 27 November 2026 that Sepah is not reasonably likely to recover. Supervisory guidance notes that this decision was taken following consultation with HM Treasury ('HMT'), the PRA, the Financial Conduct Authority ('FCA'), and the Financial Services Compensation Scheme ('FSCS'), consistent with the Banking Act 2009 and Special Resolution Regime Code of Practice. According to Bank of England, subject to the decision of the court, Sepah's eligible deposits will be paid out by the FSCS up to the protected limit of &pound;120,000 or up to &pound;240,000 for joint accounts where permitted, and in line with applicable sanctions.",
-            "The official record specifies that sepah's circumstances do not reflect the stability of the wider UK banking sector, which remains safe, sound and well capitalised. Reporting on the measure shows that notes to editors Sepah is the UK subsidiary of Bank Sepah. As detailed in the filing, following the reimposition of UN sanctions on 28 September 2025, UK sanctions were reintroduced for Sepah on 1 October 2025 under an amendment to The Iran (Sanctions) (Nuclear) (EU Exit) Regulations 2019.",
-            "Supervisory guidance notes that on 29 August 2025, the PRA imposed additional business restrictions on Sepah, including restricting it from accepting any new deposits (other than the crediting of interest to accounts of existing depositors). According to Bank of England, on Friday 27 November 2026, the Bank, in consultation with the authorities listed above, determined that it is not reasonably likely that the firm will be restored to a position where it is no longer failing, or likely to fail. The official record specifies that under section 120 of the Banking Act 2009, Sepah is required to notify the Bank and the PRA of an application for an administration order under Schedule B1 of the Insolvency Act 1986.",
-            "Reporting on the measure shows that the decisions referenced in this press release followed consultation between the PRA, the Bank, the FCA, the FSCS and HMT in accordance with the Banking Act 2009 and HMT's Special Resolution Regime Code of Practice. As detailed in the filing, the authorities are also required to consider whether the conditions for exercising stabilisation powers under the Banking Act 2009 are met. Supervisory guidance notes that in particular, in the case of Sepah, the PRA determined that Sepah no longer satisfied the PRA's threshold conditions for authorisation and thus operating as a deposit-taker, and that Sepah had met Resolution Condition.",
-            "According to Bank of England, the Bank, having consulted PRA, HMT and FCA, determined that the firm had met Resolution Condition. The official record specifies that the Bank determined that Resolution Conditions 3 and 4 were not met. Reporting on the measure shows that the FSCS is the UK's compensation scheme for depositors of failed authorised financial services firms.",
-            "As detailed in the filing, the FSCS is operationally independent of the government, the Bank, the PRA and the FCA. Supervisory guidance notes that it was set up under the Financial Services and Markets Act 2000 and it is governed by PRA and FCA rules. According to Bank of England, the FSCS is funded by the financial services industry.",
-            "The official record specifies that the FSCS provides protection to eligible depositors up to &pound;120,000 (&pound;240,000 in the case of joint accounts). Reporting on the measure shows that the FSCS aims to make payments to eligible depositors as quickly as possible in order to minimise disruption and provide access to funds. As detailed in the filing, find out more information on pay-out, including information about what types of depositors are eligible for compensation .",
-            "Supervisory guidance notes that find out more information on temporary high balances . According to Bank of England, other news News // News release 07 December 2026 FCA and Bank of England set out path to transform... The official record specifies that FCA and Bank of England set out path to transform UK wholesale markets through tokenisation News // News release 04 December 2026 Nathanaël Benjamin reappointed to the Financial...",
-            "Reporting on the measure shows that nathanaël Benjamin reappointed to the Financial Policy Committee News // Statistical notice 01 December 2026 Statistical Notice 2026/10 - Confidentiality... As detailed in the filing, statistical Notice 2026/10 - Confidentiality Permission Review 2027 News // Statement 30 November 2026 Bank of England statement: Bank Sepah International..."
-          ]
-        }
-      ],
-      "supportingSources": [
-        {
-          "title": "Bank of England statement: Bank Sepah International Plc",
-          "sourceName": "Bank of England",
-          "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
-          "publishedAt": "2026-11-30T09:30:00.000Z",
-          "role": "primary"
-        }
-      ],
-      "researchProvenance": {
-        "primaryPageFetched": true,
-        "pdfAttempted": false,
-        "pdfExtracted": false,
-        "supportingCount": 1,
-        "primaryFactCount": 29,
-        "hasBackgroundContext": false
-      },
-      "imageId": "img-gen-banking-4e5407ea",
-      "image": "/images/articles/banking/banking-editorial-v2-28-4e5407ea.svg",
-      "imageFallback": "/images/category-banking.svg",
-      "imageAlt": "Original MarketLens editorial illustration for Bank of England: Bank of England statement: Bank Sepah International Plc",
-      "imageCredit": "MarketLens Editorial Illustration (Original SVG)",
-      "imageLicense": "Original MarketLens Asset",
-      "imageSourceUrl": "",
-      "imageBatchId": "batch-2026-12-08T175751-2f47d0",
-      "primaryFactCount": 29,
-      "keyTakeaways": [
-        "Bank of England statement: Bank Sepah International Plc Statement from the Bank of England on Bank Sepah International Plc Published on 30 November 2026 Statement On Friday 27 November 2026, Bank Sepah International Plc's ('Sepah's') Board notified the Bank of England ('the Bank') that it.",
-        "Subject to the decision of the court, Sepah's eligible deposits will be paid out by the FSCS up to the protected limit of &pound;120,000 or up to &pound;240,000 for joint accounts where permitted, and in line with applicable sanctions.",
-        "It will be seeking a non-objection from the Bank and Prudential Regulation Authority ('PRA').",
-        "The Bank and PRA are minded not to object."
-      ],
-      "categories": [
-        "global-stock-market",
-        "banking-and-finance"
-      ],
-      "imageType": "illustration"
-    },
-    {
-      "id": "4b7fb56e1109",
-      "slug": "2026-11-27-decisions-taken-by-the-governing-council-of-the-ecb-in-addit-4b7fb5",
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "summary": "",
-      "detailedSummary": [
-        "European Central Bank issued this official announcement published on 27 November 2026 covering global business and central bank developments. Key topics referenced in the notice include ECB. Because the source RSS feed supplies only the headline and link without a detailed abstract, readers should refer to the original document below for complete details."
-      ],
-      "summaryQuality": "metadata_only",
-      "summaryFingerprint": "792c22c490dc",
-      "category": "global-stock-market",
-      "tags": [
-        "IPO",
-        "Corporate Governance",
-        "Banking",
-        "Economy",
-        "ECB"
-      ],
-      "sourceId": "ecb-press",
-      "sourceName": "European Central Bank",
-      "sourceUrl": "https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-      "region": "Global",
-      "officialSource": true,
-      "publishedAt": "2026-11-27T14:00:00.000Z",
-      "fetchedAt": "2026-12-08T17:57:51.830Z",
-      "publishedAutomatically": true,
-      "firstSeenAt": "2026-12-08T17:57:51.830Z",
-      "lastProcessedAt": "2026-12-08T18:47:38.319Z",
-      "editorialVersion": 8,
-      "editorialStatus": "enriched",
-      "wordCount": 865,
-      "primaryWordCount": 1210,
-      "readingTimeMinutes": 5,
-      "articleSections": [
-        {
-          "heading": null,
-          "paragraphs": [
-            "European Central Bank issued this official announcement on 27 November 2026: \"Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates).\""
-          ]
-        },
-        {
-          "heading": "What Happened?",
-          "paragraphs": [
-            "According to European Central Bank, decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates) November 2026 27 November 2026 External communication Agreement for Sweden to join T2 On 25 November 2026 the ECB announced that it had concluded an agreement with Sveriges Riksbank for Sweden to join T2, the Eurosystem’s real-time gross settlement system. The official record specifies that more information is available in the press release issued at the occasion of the signing ceremony with ECB President Christine Lagarde and Sveriges Riksbank Governor Erik Thedéen of the T2 currency participation agreement.",
-            "Reporting on the measure shows that market operations and market infrastructure and payments Acceptance of marketable assets issued on distributed ledger technology (DLT) platforms licensed under the EU DLT Pilot Regime as Eurosystem collateral On 19 November 2026 the Governing Council approved the acceptance of marketable assets issued on DLT platforms licensed under the EU DLT Pilot Regime Regulation (EU) 2022/858 and reachable via TARGET2-Securities (T2S) as eligible collateral for Eurosystem credit operations, subject to specific Eurosystem requirements."
-          ]
-        },
-        {
-          "heading": "Key Details and Provisions",
-          "paragraphs": [
-            "As detailed in the filing, this decision is part of a roadmap exploring ways to expand eligibility to assets issued and settled entirely on DLT networks. According to European Central Bank, it follows the ECB announcement of 27 January 2026 that marketable assets issued in central securities depositories using DLT will be accepted as collateral. According to European Central Bank, the second explores the complex interplay between AI and cybersecurity.",
-            "The official record specifies that the third assesses the financial stability implications of large initial public offerings and equity issuance in general, as well as how they both interact with the trend towards passive investing. Reporting on the measure shows that the Financial Stability Review was published on 18 November 2026 on the ECB’s website, together with a related press release . As detailed in the filing, banknotes and coins 2026 study on payment attitudes of consumers in the euro area On 12 November 2026 the Governing Council took note of the results of the 2026 study on the payment attitudes of consumers in the euro area and approved its publication on the ECB’s website.",
-            "Supervisory guidance notes that the results show that consumers are increasingly using digital means of payment, while cash continues to play an important role. According to European Central Bank, moreover, while payment practices are changing, consumers’ own preferences nonetheless remain stable. The official record specifies that the results of the study , together with a related press release , are available on the ECB’s website.",
-            "Reporting on the measure shows that advice on legislation ECB Opinion on the supervisory independence of the Bank of Greece and prevention of conflicts of interest of its members of staff and governance body On 4 November 2026 the Governing Council adopted Opinion CON/2026/33 at the request of the Greek Ministry of Economy and Finance. Supervisory guidance notes that ECB Opinion on the competences of the Supervisory Board of the Magyar Nemzeti Bank On 19 November 2026 the Governing Council adopted Opinion CON/2026/35 at the request of the Hungarian Ministry of Finance. According to European Central Bank, ECB Opinion on a tax on excess profits of credit institutions and other specified companies On 25 November 2026 the Governing Council adopted Opinion CON/2026/36 at the request of the Bulgarian Deputy Prime Minister and Minister for Finance.",
-            "The official record specifies that corporate governance ECB Recommendation on the external auditors of the Bank of Greece On 5 November 2026 the Governing Council adopted Recommendation ECB/2026/29 to the Council of the European Union on the external auditors of the Bank of Greece. Reporting on the measure shows that international and European cooperation Eurosystem participation in Phase II of Project Agorá On 18 November 2026 the Governing Council approved the participation of the Eurosystem – represented by the Banque de France – in Phase II of the BIS Innovation Hub’s Project Agorá which is due to run until December 2027. As detailed in the filing, this ongoing Eurosystem participation in Agorá is without prejudice to any future policy decisions the Eurosystem may take on the possibility of providing central bank money on external or shared DLT platforms.",
-            "According to European Central Bank, ECB Banking Supervision Disclosure of Supervisory Review and Evaluation Process (SREP) methodologies On 3 November 2026 the Governing Council did not object to a proposal by the Supervisory Board to publish: the SREP 2026 methodology applied to significant institutions under the direct supervision of the ECB, the more detailed SREP methodology for operational risk and ICT risk, the more detailed SREP methodology for assessing capital adequacy, and the internal governance and risk management SREP methodology. The official record specifies that the related press release, together with these four documents, is available on the ECB’s banking supervision website. Reporting on the measure shows that results of the SREP 2026 exercise On 9 November 2026 the Governing Council did not object to a proposal by the Supervisory Board to publish the SREP 2026 aggregated results."
-          ]
-        }
-      ],
-      "supportingSources": [
-        {
-          "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-          "sourceName": "European Central Bank",
-          "url": "https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-          "publishedAt": "2026-11-27T14:00:00.000Z",
-          "role": "primary"
-        }
-      ],
-      "researchProvenance": {
-        "primaryPageFetched": true,
-        "pdfAttempted": false,
-        "pdfExtracted": false,
-        "supportingCount": 1,
-        "primaryFactCount": 38,
-        "hasBackgroundContext": false
-      },
-      "imageId": "img-gen-ipo-0cb9f55a",
-      "image": "/images/articles/ipo/ipo-editorial-v2-29-0cb9f55a.svg",
-      "imageFallback": "/images/category-ipo.svg",
-      "imageAlt": "Original MarketLens editorial illustration for European Central Bank: Decisions taken by the Governing Council of the ECB (in addition to decisions setting inte",
-      "imageCredit": "MarketLens Editorial Illustration (Original SVG)",
-      "imageLicense": "Original MarketLens Asset",
-      "imageSourceUrl": "",
-      "imageBatchId": "batch-2026-12-08T175751-2f47d0",
-      "primaryFactCount": 38,
-      "keyTakeaways": [
-        "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates) November 2026 27 November 2026 External communication Agreement for Sweden to join T2 On 25 November 2026 the ECB announced that it had concluded an agreement with Sveriges Riksbank.",
-        "Market operations and market infrastructure and payments Acceptance of marketable assets issued on distributed ledger technology (DLT) platforms licensed under the EU DLT Pilot Regime as Eurosystem collateral On 19 November 2026 the Governing Council approved the acceptance of marketable assets issued on DLT platforms.",
-        "The decision is due to take effect in June 2027 and is explained in a press release available on the ECB’s website.",
-        "More information is available in the press release issued at the occasion of the signing ceremony with ECB President Christine Lagarde and Sveriges Riksbank Governor Erik Thedéen of the T2 currency participation agreement."
-      ],
-      "categories": [
-        "global-stock-market"
-      ],
-      "imageType": "illustration"
     }
   ]
 }

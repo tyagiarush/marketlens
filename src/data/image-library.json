@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-26T14:56:30.822Z",
+  "updatedAt": "2026-12-28T06:46:56.686Z",
   "totalImages": 86,
   "images": [
     {
@@ -2381,9 +2381,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-24T18:50:03.288Z",
-      "usageCount": 12,
+      "lastUsedAt": "2026-12-28T06:46:56.686Z",
+      "usageCount": 13,
       "usedInArticles": [
+        {
+          "articleId": "df240009563d",
+          "slug": "2026-12-28-agency-information-collection-activities-proposed-collection-df2400",
+          "batchId": "batch-2026-12-28T064656-9d735f",
+          "assignedAt": "2026-12-28T06:46:56.686Z"
+        },
         {
           "articleId": "fafdd934e35d",
           "slug": "2026-12-23-application-of-the-personal-responsibility-and-work-opportun-fafdd9",
@@ -2437,12 +2443,6 @@
           "slug": "2026-12-01-notice-of-attachment-of-bank-account-dated-december-02-2026-30202a",
           "batchId": "batch-2026-12-08T191223-790038",
           "assignedAt": "2026-12-08T19:12:23.092Z"
-        },
-        {
-          "articleId": "bb4f309cb8f1",
-          "slug": "2026-12-07-renaming-of-the-mendocino-ridge-viticultural-area-bb4f30",
-          "batchId": "batch-2026-12-08T184738-bdd39b",
-          "assignedAt": "2026-12-08T19:12:23.092Z"
         }
       ]
     },
@@ -2484,9 +2484,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-22T11:41:56.689Z",
-      "usageCount": 12,
+      "lastUsedAt": "2026-12-28T06:46:56.686Z",
+      "usageCount": 13,
       "usedInArticles": [
+        {
+          "articleId": "b104e8cdc71a",
+          "slug": "2026-12-28-self-regulatory-organizations-cboe-c2-exchange-inc-notice-of-b104e8",
+          "batchId": "batch-2026-12-28T064656-9d735f",
+          "assignedAt": "2026-12-28T06:46:56.686Z"
+        },
         {
           "articleId": "c351364077d9",
           "slug": "2026-12-22-self-regulatory-organizations-the-nasdaq-stock-market-llc-no-c35136",
@@ -2540,12 +2546,6 @@
           "slug": "2026-12-02-review-of-framework-related-to-exit-offer-in-case-of-change-5ecf74",
           "batchId": "batch-2026-12-08T191223-790038",
           "assignedAt": "2026-12-08T19:12:23.092Z"
-        },
-        {
-          "articleId": "c7c5cd7fb140",
-          "slug": "2026-12-08-self-regulatory-organizations-miax-sapphire-llc-notice-of-fi-c7c5cd",
-          "batchId": "batch-2026-12-08T182056-3f6a9a",
-          "assignedAt": "2026-12-08T19:12:23.092Z"
         }
       ]
     },
@@ -2587,9 +2587,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-22T11:41:56.689Z",
-      "usageCount": 12,
+      "lastUsedAt": "2026-12-28T06:46:56.686Z",
+      "usageCount": 13,
       "usedInArticles": [
+        {
+          "articleId": "fa998e29906a",
+          "slug": "2026-12-28-self-regulatory-organizations-cboe-edgx-exchange-inc-notice-fa998e",
+          "batchId": "batch-2026-12-28T064656-9d735f",
+          "assignedAt": "2026-12-28T06:46:56.686Z"
+        },
         {
           "articleId": "be0184e55811",
           "slug": "2026-12-22-self-regulatory-organizations-miax-pearl-llc-notice-of-filin-be0184",
@@ -2643,12 +2649,6 @@
           "slug": "2026-12-11-agency-information-collection-activities-submission-for-omb-3a4dbb",
           "batchId": "batch-2026-12-12T202733-79d8d4",
           "assignedAt": "2026-12-12T20:27:33.649Z"
-        },
-        {
-          "articleId": "43d0093b88bf",
-          "slug": "2026-12-08-self-regulatory-organizations-new-york-stock-exchange-llc-no-43d009",
-          "batchId": "batch-2026-12-08T182056-3f6a9a",
-          "assignedAt": "2026-12-08T19:12:23.092Z"
         }
       ]
     },
