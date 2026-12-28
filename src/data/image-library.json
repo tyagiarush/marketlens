@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-28T06:46:56.686Z",
+  "updatedAt": "2026-12-28T19:08:59.811Z",
   "totalImages": 86,
   "images": [
     {
@@ -31,9 +31,15 @@
       "attribution": "Anurag Vijay 03 (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_Of_India_-_RBI_Mumbai.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-26T14:56:30.822Z",
-      "usageCount": 17,
+      "lastUsedAt": "2026-12-28T19:08:59.811Z",
+      "usageCount": 18,
       "usedInArticles": [
+        {
+          "articleId": "a932f96bfed9",
+          "slug": "2026-12-28-report-on-trend-and-progress-of-banking-in-india-2025-26-a932f9",
+          "batchId": "batch-2026-12-28T190859-83cc43",
+          "assignedAt": "2026-12-28T19:08:59.811Z"
+        },
         {
           "articleId": "71feec0ced10",
           "slug": "2026-12-24-reserve-bank-of-india-payment-systems-operational-governance-71feec",
@@ -87,12 +93,6 @@
           "slug": "2026-11-27-msmes-as-catalysts-for-building-a-resilient-and-inclusive-ec-fa7a45",
           "batchId": "batch-2026-12-08T191723-d89161",
           "assignedAt": "2026-12-08T19:17:23.633Z"
-        },
-        {
-          "articleId": "40704bc22d3c",
-          "slug": "2026-12-08-rbi-issues-draft-amendment-directions-for-disclosure-of-inte-40704b",
-          "batchId": "batch-2026-12-08T181421-27e447",
-          "assignedAt": "2026-12-08T19:12:23.092Z"
         }
       ],
       "region": "India",
@@ -441,9 +441,15 @@
       "attribution": "Anne and David (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:HSBC_Bank_Interior_Carved_Columns.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-24T18:50:03.288Z",
-      "usageCount": 17,
+      "lastUsedAt": "2026-12-28T19:08:59.811Z",
+      "usageCount": 18,
       "usedInArticles": [
+        {
+          "articleId": "7d386d1d01b3",
+          "slug": "2026-12-28-reserve-bank-of-india-imposes-monetary-penalty-on-up-money-l-7d386d",
+          "batchId": "batch-2026-12-28T190859-83cc43",
+          "assignedAt": "2026-12-28T19:08:59.811Z"
+        },
         {
           "articleId": "28537aef2529",
           "slug": "2026-12-24-reserve-bank-of-india-payment-systems-miscellaneous-directio-28537a",
@@ -497,12 +503,6 @@
           "slug": "2026-12-10-agencies-issue-final-rules-to-modernize-the-regulatory-capit-fc2c0e",
           "batchId": "batch-2026-12-12T202733-79d8d4",
           "assignedAt": "2026-12-12T20:27:33.649Z"
-        },
-        {
-          "articleId": "599213272dae",
-          "slug": "2026-12-04-proposal-of-special-measure-regarding-united-bank-limited-ua-599213",
-          "batchId": "batch-2026-12-08T184738-bdd39b",
-          "assignedAt": "2026-12-08T19:12:23.092Z"
         }
       ],
       "region": "Neutral",
@@ -2104,9 +2104,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-24T18:50:03.288Z",
-      "usageCount": 7,
+      "lastUsedAt": "2026-12-28T19:08:59.811Z",
+      "usageCount": 8,
       "usedInArticles": [
+        {
+          "articleId": "079b2a38e6ff",
+          "slug": "2026-12-18-decisions-taken-by-the-governing-council-of-the-ecb-in-addit-079b2a",
+          "batchId": "batch-2026-12-28T190859-83cc43",
+          "assignedAt": "2026-12-28T19:08:59.811Z"
+        },
         {
           "articleId": "8ac7c2e615f8",
           "slug": "2026-12-24-isabel-schnabel-interview-with-frankfurter-allgemeine-zeitun-8ac7c2",
@@ -3012,9 +3018,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-22T19:23:59.311Z",
-      "usageCount": 8,
+      "lastUsedAt": "2026-12-28T19:08:59.811Z",
+      "usageCount": 9,
       "usedInArticles": [
+        {
+          "articleId": "bb269dba8c5f",
+          "slug": "2026-12-28-conversion-switch-of-state-government-securities-bb269d",
+          "batchId": "batch-2026-12-28T190859-83cc43",
+          "assignedAt": "2026-12-28T19:08:59.811Z"
+        },
         {
           "articleId": "01f2b380e810",
           "slug": "2026-12-22-reserve-bank-of-india-all-india-financial-institutions-misce-01f2b3",
@@ -3502,9 +3514,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-13T15:35:01.466Z",
-      "usageCount": 3,
+      "lastUsedAt": "2026-12-28T19:08:59.811Z",
+      "usageCount": 4,
       "usedInArticles": [
+        {
+          "articleId": "db0142925392",
+          "slug": "2026-12-28-reserve-bank-of-india-imposes-monetary-penalty-on-allahabad-db0142",
+          "batchId": "batch-2026-12-28T190859-83cc43",
+          "assignedAt": "2026-12-28T19:08:59.811Z"
+        },
         {
           "articleId": "a38f0ef9c50b",
           "slug": "2026-12-11-reserve-bank-of-india-imposes-monetary-penalty-on-globe-finc-a38f0e",
@@ -3822,9 +3840,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-13T15:35:01.466Z",
-      "usageCount": 2,
+      "lastUsedAt": "2026-12-28T19:08:59.811Z",
+      "usageCount": 3,
       "usedInArticles": [
+        {
+          "articleId": "6074945ea5c9",
+          "slug": "2026-12-28-reserve-bank-of-india-imposes-monetary-penalty-on-udhamsingh-607494",
+          "batchId": "batch-2026-12-28T190859-83cc43",
+          "assignedAt": "2026-12-28T19:08:59.811Z"
+        },
         {
           "articleId": "8b38c96ba85d",
           "slug": "2026-12-11-reserve-bank-of-india-imposes-monetary-penalty-on-srg-housin-8b38c9",
