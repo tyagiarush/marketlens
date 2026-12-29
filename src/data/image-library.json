@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-29T12:40:16.596Z",
+  "updatedAt": "2026-12-29T22:15:04.166Z",
   "totalImages": 86,
   "images": [
     {
@@ -31,9 +31,15 @@
       "attribution": "Anurag Vijay 03 (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_Of_India_-_RBI_Mumbai.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-28T19:08:59.811Z",
-      "usageCount": 18,
+      "lastUsedAt": "2026-12-29T22:15:04.166Z",
+      "usageCount": 19,
       "usedInArticles": [
+        {
+          "articleId": "1e71809771ab",
+          "slug": "2026-12-29-customer-service-by-authorised-persons-cross-border-transact-1e7180",
+          "batchId": "batch-2026-12-29T221504-7bc05e",
+          "assignedAt": "2026-12-29T22:15:04.166Z"
+        },
         {
           "articleId": "a932f96bfed9",
           "slug": "2026-12-28-report-on-trend-and-progress-of-banking-in-india-2025-26-a932f9",
@@ -87,12 +93,6 @@
           "slug": "2026-12-09-edited-transcript-of-the-reserve-bank-of-india-s-post-moneta-ef46e6",
           "batchId": "batch-2026-12-12T202733-79d8d4",
           "assignedAt": "2026-12-12T20:27:33.649Z"
-        },
-        {
-          "articleId": "fa7a4592600d",
-          "slug": "2026-11-27-msmes-as-catalysts-for-building-a-resilient-and-inclusive-ec-fa7a45",
-          "batchId": "batch-2026-12-08T191723-d89161",
-          "assignedAt": "2026-12-08T19:17:23.633Z"
         }
       ],
       "region": "India",
@@ -132,9 +132,15 @@
       "attribution": "Federalreserve (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-22T11:41:56.689Z",
-      "usageCount": 12,
+      "lastUsedAt": "2026-12-29T22:15:04.166Z",
+      "usageCount": 13,
       "usedInArticles": [
+        {
+          "articleId": "a1b14268287f",
+          "slug": "2026-12-29-agencies-release-annual-asset-size-thresholds-under-communit-a1b142",
+          "batchId": "batch-2026-12-29T221504-7bc05e",
+          "assignedAt": "2026-12-29T22:15:04.166Z"
+        },
         {
           "articleId": "7aab00e4f332",
           "slug": "2026-12-21-federal-reserve-board-announces-that-its-additional-capital-7aab00",
@@ -188,12 +194,6 @@
           "slug": "2026-12-03-opening-remarks-at-the-investor-advisory-committee-meeting-568e07",
           "batchId": "batch-2026-12-08T181421-27e447",
           "assignedAt": "2026-12-08T18:14:21.736Z"
-        },
-        {
-          "articleId": "9e9e053f72a8",
-          "slug": "2026-12-08-self-regulatory-organizations-the-nasdaq-stock-market-llc-no-9e9e05",
-          "batchId": "batch-2026-12-08T175751-2f47d0",
-          "assignedAt": "2026-12-08T17:57:51.830Z"
         }
       ],
       "region": "Global",
@@ -441,9 +441,15 @@
       "attribution": "Anne and David (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:HSBC_Bank_Interior_Carved_Columns.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-28T19:08:59.811Z",
-      "usageCount": 18,
+      "lastUsedAt": "2026-12-29T22:15:04.166Z",
+      "usageCount": 19,
       "usedInArticles": [
+        {
+          "articleId": "5b7281d8a9fd",
+          "slug": "2026-12-29-government-sponsored-schemes-implementation-5b7281",
+          "batchId": "batch-2026-12-29T221504-7bc05e",
+          "assignedAt": "2026-12-29T22:15:04.166Z"
+        },
         {
           "articleId": "7d386d1d01b3",
           "slug": "2026-12-28-reserve-bank-of-india-imposes-monetary-penalty-on-up-money-l-7d386d",
@@ -497,12 +503,6 @@
           "slug": "2026-12-10-reserve-bank-of-india-rural-co-operative-banks-credit-facili-51fb74",
           "batchId": "batch-2026-12-13T153501-387554",
           "assignedAt": "2026-12-13T15:35:01.466Z"
-        },
-        {
-          "articleId": "fc2c0e2c1c70",
-          "slug": "2026-12-10-agencies-issue-final-rules-to-modernize-the-regulatory-capit-fc2c0e",
-          "batchId": "batch-2026-12-12T202733-79d8d4",
-          "assignedAt": "2026-12-12T20:27:33.649Z"
         }
       ],
       "region": "Neutral",
@@ -2777,9 +2777,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-29T12:40:16.596Z",
-      "usageCount": 16,
+      "lastUsedAt": "2026-12-29T22:15:04.166Z",
+      "usageCount": 17,
       "usedInArticles": [
+        {
+          "articleId": "76ac83592ee3",
+          "slug": "2026-12-28-advertisement-code-for-online-bond-platform-providers-obpps-76ac83",
+          "batchId": "batch-2026-12-29T221504-7bc05e",
+          "assignedAt": "2026-12-29T22:15:04.166Z"
+        },
         {
           "articleId": "5fb5fa233fd9",
           "slug": "2026-12-22-settlement-order-in-respect-of-summary-settlement-applicatio-5fb5fa",
@@ -2833,12 +2839,6 @@
           "slug": "2026-12-13-appeal-no-7185-of-2026-filed-by-radheshyam-kusawaha-a17df3",
           "batchId": "batch-2026-12-15T193658-03f22a",
           "assignedAt": "2026-12-15T19:36:58.922Z"
-        },
-        {
-          "articleId": "16fde3842ddc",
-          "slug": "2026-12-08-settlement-order-in-the-matter-of-pl-capital-markets-private-16fde3",
-          "batchId": "batch-2026-12-12T202733-79d8d4",
-          "assignedAt": "2026-12-12T20:27:33.649Z"
         }
       ]
     },
@@ -3520,9 +3520,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-28T19:08:59.811Z",
-      "usageCount": 4,
+      "lastUsedAt": "2026-12-29T22:15:04.166Z",
+      "usageCount": 5,
       "usedInArticles": [
+        {
+          "articleId": "5c5713ac25ec",
+          "slug": "2026-12-29-rbi-imposes-monetary-penalty-on-the-belagavi-district-centra-5c5713",
+          "batchId": "batch-2026-12-29T221504-7bc05e",
+          "assignedAt": "2026-12-29T22:15:04.166Z"
+        },
         {
           "articleId": "db0142925392",
           "slug": "2026-12-28-reserve-bank-of-india-imposes-monetary-penalty-on-allahabad-db0142",
@@ -3660,9 +3666,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-22T19:23:59.311Z",
-      "usageCount": 3,
+      "lastUsedAt": "2026-12-29T22:15:04.166Z",
+      "usageCount": 4,
       "usedInArticles": [
+        {
+          "articleId": "843adb48dc30",
+          "slug": "2026-12-29-reserve-bank-of-india-regional-rural-banks-digital-banking-c-843adb",
+          "batchId": "batch-2026-12-29T221504-7bc05e",
+          "assignedAt": "2026-12-29T22:15:04.166Z"
+        },
         {
           "articleId": "963dc0d3aaf7",
           "slug": "2026-12-22-reserve-bank-of-india-asset-reconstruction-companies-second-963dc0",
@@ -3846,9 +3858,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-10T16:24:02.127Z",
-      "lastUsedAt": "2026-12-28T19:08:59.811Z",
-      "usageCount": 3,
+      "lastUsedAt": "2026-12-29T22:15:04.166Z",
+      "usageCount": 4,
       "usedInArticles": [
+        {
+          "articleId": "51f44606a83d",
+          "slug": "2026-12-29-reserve-bank-of-india-urban-co-operative-banks-digital-banki-51f446",
+          "batchId": "batch-2026-12-29T221504-7bc05e",
+          "assignedAt": "2026-12-29T22:15:04.166Z"
+        },
         {
           "articleId": "6074945ea5c9",
           "slug": "2026-12-28-reserve-bank-of-india-imposes-monetary-penalty-on-udhamsingh-607494",
