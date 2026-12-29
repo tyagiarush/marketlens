@@ -1,9 +1,107 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-28T19:08:59.811Z",
+  "updatedAt": "2026-12-29T12:40:16.596Z",
   "maxItems": 200,
   "totalItems": 200,
   "items": [
+    {
+      "id": "5f2090f6c0a4",
+      "slug": "2026-12-29-minutes-of-the-standards-advisory-panel-november-2026-5f2090",
+      "title": "Minutes of the Standards Advisory Panel - November 2026",
+      "summary": "The latest meeting of the Standards Advisory Panel (SAP)",
+      "detailedSummary": [
+        "The latest meeting of the Standards Advisory Panel (SAP)"
+      ],
+      "summaryQuality": "brief",
+      "summaryFingerprint": "8c348ef0a20a",
+      "category": "global-stock-market",
+      "tags": [
+        "Banking",
+        "Technology",
+        "Bank of England"
+      ],
+      "sourceId": "boe-news",
+      "sourceName": "Bank of England",
+      "sourceUrl": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+      "region": "Global",
+      "officialSource": true,
+      "publishedAt": "2026-12-29T09:52:26.000Z",
+      "fetchedAt": "2026-12-29T12:40:16.596Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "global-stock-market",
+        "banking-and-finance"
+      ],
+      "firstSeenAt": "2026-12-29T12:40:16.596Z",
+      "lastProcessedAt": "2026-12-29T12:40:16.596Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 840,
+      "primaryWordCount": 1103,
+      "primaryFactCount": 44,
+      "readingTimeMinutes": 5,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "Bank of England issued this official announcement on 29 December 2026: \"Minutes of the Standards Advisory Panel - November 2026.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to Bank of England, the latest meeting of the Standards Advisory Panel (SAP). The official record specifies that minutes of the Standards Advisory Panel - November 2026 The latest meeting of the Standards Advisory Panel (SAP) Published on 29 December 2026 Minutes Date of meeting: 4 November 2025 Item 1: Welcome and introductions The Chair welcomed members to the meeting and noted minutes from the last meeting.",
+            "Reporting on the measure shows that the Chair noted that Simon Lyons from obconnect had recently joined the group."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "As detailed in the filing, the Secretariat reviewed actions from the previous meeting: Developments in the API- previous work had been outlined. Supervisory guidance notes that open Banking to share research on fraud - this had been completed. According to Bank of England, forward Plan Update - the Secretariat has added digital assets and tokenisation to the forward agenda.",
+            "The official record specifies that item 2: Future Standards for Retail Vision The Panel discussed the vision for future retail standards, including an update from Pay.UK, on the current thinking around the ISO 20022 standard and FPS. Reporting on the measure shows that pay.UK noted that while Payments Vision Delivery (PVDC) decision-making will be a key input into the retail payments strategy, Pay.UK has set out key principles for standards design of scalability, sustainability, extensibility, and interoperability. The official record specifies that the Panel discussed the timelines and approach to future standards development in the retail space.",
+            "Reporting on the measure shows that there was a strong view that earlier adoption was a key factor in driving the benefits of richer data as soon as possible. As detailed in the filing, the Panel discussed messaging formats for retail payments, with a view to increased use of payment messaging via APIs in the future. Supervisory guidance notes that a member advocated for adding optionality for JSON formatting alongside XML to future-proof standards for an expected increased usage of APIs.",
+            "According to Bank of England, pay.UK noted the feedback and wider support from the group, and will take it into account. As detailed in the filing, on the corporate sector, the Panel discussed how to ensure the realisation of benefits across the whole market. Supervisory guidance notes that ACT spoke of significant challenges in diversity, noting that more needs to be done to incorporate benefits of ISO for small business.",
+            "According to Bank of England, panel members spoke of joint messaging when communicating ISO benefits. The official record specifies that ACTION - Oracle to present to the Panel of the opportunities of the structured data for cash management. As detailed in the filing, enhancing cross-border payments would deliver significant benefits, including supporting economic growth, international trade, global development, and financial inclusion.",
+            "According to Bank of England, additionally, revised FATF standards have been introduced to mitigate cross-border AML/CFT risks. The official record specifies that the Panel discussed the future progress towards the targets, noting that while the wholesale cross-border payment speed has improved, there remains more work to do on retail costs, transparency, and regional variations in experiences. Reporting on the measure shows that key challenges include varying rates of ISO adoption, misaligned AML/CFT and privacy rules, inefficient capital controls, limited transparency for end-users, and ongoing interoperability and competition issues.",
+            "As detailed in the filing, a Panel member also stressed the importance of structured addresses for positive impact. Supervisory guidance notes that the Bank noted Swift's findings on 'last mile' challenges, which account for the majority of the cross-border payment journey. The official record specifies that while the Panel agreed with the general principle that last mile issues were a significant factor in cross-border payment frictions, it was agreed that there was a need to take a wider sectoral perspective on challenges and solutions rather than focusing on any specific type of transaction.",
+            "Reporting on the measure shows that the experience of newer and less traditional channels was noted as a factor to consider when assessing user experience of cross-border payments. As detailed in the filing, the Panel then discussed whether there was scope for SAP to advance the domestic or international discussion on how work on standards could address existing cross-border payment frictions. Supervisory guidance notes that item 4: Guidance strategy The Bank separately provided a quick update on its strategy for developing guidance for the realisation of benefits from the richer ISO 20022 data, with a particular focus on corporate and property payments.",
+            "The official record specifies that dependent on identifying key barriers to implementation, which will involve working with industry trade bodies to share relevant information. Reporting on the measure shows that structured remittance prioritisation: Developing and refining a proposal to agree a consistent approach to focusing on fields which have the potential to bring the greatest value to the payment user. As detailed in the filing, purpose Code guidance: Identifying the most relevant codes for specific case studies and developing consistent usage guidance."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "The latest meeting of the Standards Advisory Panel (SAP).",
+        "Since 2020, progress has included infrastructure enhancements across multiple jurisdictions, including the Bank's RTGS Renewal Programme, and the global adoption of ISO 20022 guided by CPMI recommendations.",
+        "Pay.UK outlined their forthcoming work programme on ISO 20022 adoption and implementation, which will include progressing engagement with stakeholders to conclude mapping choices and publish reference documentation.",
+        "Minutes of the Standards Advisory Panel - November 2026 The latest meeting of the Standards Advisory Panel (SAP) Published on 29 December 2026 Minutes Date of meeting: 4 November 2025 Item 1: Welcome and introductions The Chair welcomed members to the meeting and noted minutes."
+      ],
+      "supportingSources": [
+        {
+          "title": "Minutes of the Standards Advisory Panel - November 2026",
+          "sourceName": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+          "publishedAt": "2026-12-29T09:52:26.000Z",
+          "role": "primary"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": true,
+        "pdfAttempted": false,
+        "pdfExtracted": false,
+        "supportingCount": 1,
+        "primaryFactCount": 44,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-boe-london",
+      "image": "/images/photos/boe-london.jpg",
+      "imageType": "photograph",
+      "imageFallback": "/images/category-banking.svg",
+      "imageAlt": "Bank of England headquarters facade on Threadneedle Street in London, United Kingdom — Minutes of the Standards Advisory Panel - November 2026",
+      "imageCredit": "Photo: Steve Daniels / Geograph / Wikimedia Commons (CC BY-SA 2.0)",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:The_Bank_of_England_on_Threadneedle_Street_-_geograph.org.uk_-_3898549.jpg",
+      "imageBatchId": "batch-2026-12-29T124016-8f619e"
+    },
     {
       "id": "bb269dba8c5f",
       "slug": "2026-12-28-conversion-switch-of-state-government-securities-bb269d",
@@ -1622,6 +1720,208 @@
       "imageLicense": "CC BY 4.0",
       "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Us-treasury-building.jpg",
       "imageBatchId": "batch-2026-12-24T185003-1b9fd3"
+    },
+    {
+      "id": "5fb5fa233fd9",
+      "slug": "2026-12-22-settlement-order-in-respect-of-summary-settlement-applicatio-5fb5fa",
+      "title": "Settlement order in respect of Summary Settlement Applications in the matter of Altacura AI Absolute Return Fund LLP",
+      "summary": "",
+      "detailedSummary": [
+        "SEBI issued this official announcement published on 23 December 2026 covering Indian financial markets and regulation. Because the source RSS feed supplies only the headline and link without a detailed abstract, readers should refer to the original document below for complete details."
+      ],
+      "summaryQuality": "metadata_only",
+      "summaryFingerprint": "a14818c61005",
+      "category": "indian-stock-market",
+      "tags": [
+        "SEBI",
+        "Corporate Governance"
+      ],
+      "sourceId": "sebi-updates",
+      "sourceName": "SEBI",
+      "sourceUrl": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-summary-settlement-applications-in-the-matter-of-altacura-ai-absolute-return-fund-llp_106516.html",
+      "region": "India",
+      "officialSource": true,
+      "publishedAt": "2026-12-22T18:30:00.000Z",
+      "fetchedAt": "2026-12-29T12:40:16.596Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "indian-stock-market"
+      ],
+      "firstSeenAt": "2026-12-29T12:40:16.596Z",
+      "lastProcessedAt": "2026-12-29T12:40:16.596Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 792,
+      "primaryWordCount": 848,
+      "primaryFactCount": 17,
+      "readingTimeMinutes": 4,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "SEBI issued this official announcement on 23 December 2026: \"Settlement order in respect of Summary Settlement Applications in the matter of Altacura AI Absolute Return Fund LLP.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to SEBI, dec 23, 2026 | Orders : Settlement Orders passed by the Board. The official record specifies that SO/2026-27/PSD/1020 SECURITIES AND EXCHANGE BOARD OF INDIA SETTLEMENT ORDER In respect of Summary Settlement Applications Summary Settlement Application Number Name of the Applicant PAN SumSettlement/2026- 27/1020 Altacura AI Absolute Return Fund LLP [REDACTED] Lautus Technologies Private Limited [REDACTED] Jitender Kumar [REDACTED] Jatin Bansal [REDACTED] Raman Nagpal [REDACTED] Bhavey Khatter [REDACTED] Dipika Nagpal [REDACTED] Sanjiv Syal [REDACTED] in the matter of Altacura AI Absolute Return Fund LLP.",
+            "Reporting on the measure shows that upon examination of the quarterly filings by Altacura AI Absolute Return Fund LLP (hereinafter referred to as “Fund”), a Category III Alternative Investment Fund (hereinafter referred to as “AIF”) registered with the Securities and Exchange Board of India (hereinafter referred to as “SEBI”), for its scheme Altacura AI Absolute Return Fund (hereinafter referred to as the “Scheme”) and the subsequent replies of the AIF, it was prima facie observed by SEBI that the Fund’s Manager Lautus Technologies Private Limited (hereinafter referred to as “Manager”) had failed to maintain the continuing interest in the Scheme at not less than 5% of the corpus or 10 crore rupees, whichever is lower, for the period August 31, 2023 to March 31, 2025."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "Supervisory guidance notes that the Manager was prima facie found to be in violation of Regulation 10(d) and Regulation 20(1) read with clause 2(a) of the Code of Conduct for the Managers of Alternative Investment Funds and Key Management Personnel of Managers and Alternative Investment Funds under the Fourth Schedule of the AIF Regulations (hereinafter referred to as “Code of Conduct”). According to SEBI, further, Jitender Kumar, Jatin Bansal, Raman Nagpal, Bhavey Khatter, Dipika Nagpal and Sanjiv Syal (hereinafter collectively referred to as “Key Managerial Personnel”) were also prima facie found to be in violation of Regulation 10(d) of the AIF Regulations and Regulation 20(1) read with clause 2(a) of the Code of Conduct. Reporting on the measure shows that vide the said Notice and addendum, the Applicants were intimated of the violations referred above.",
+            "As detailed in the filing, it was further stated that, if they so desired, the enforcement proceedings to be initiated for the same may be settled and disposed of, upon filing of an application under the Settlement Regulations, 2018 along with remittance of the settlement amount of ₹ 12,75,000/- (Rupees Twelve Lakh Seventy-Five Thousand only), to be paid jointly and severally by the Applicants, within 30 calendar days from the date of receipt of the Notice in terms of Chapter VII of the Settlement Regulations, 2018. Supervisory guidance notes that in response to the same, the Applicants filed settlement applications proposing to settle the enforcement proceedings that may be initiated against them for the violations as mentioned above and remitted the settlement amount of ₹ 12,75,000/- (Rupees Twelve Lakh Seventy-Five Thousand only). According to SEBI, SEBI has confirmed credit of the said settlement amount.",
+            "Reporting on the measure shows that on the basis of the facts stated above, in exercise of the powers conferred under Section 15JB read with Section 19 of the Securities and Exchange Board of India Act, 1992 and in terms of Regulation 34 read with Regulation 45(2)(a) of the Settlement Regulations, 2026 and Regulation 23 of the Settlement Regulations,2018, it is hereby ordered that any proceedings that may be initiated for the violations mentioned at paragraphs 1 and 2 above, are settled in respect of the Applicants on the following terms: i. As detailed in the filing, SEBI shall not initiate any enforcement action against the Applicants for the said violations, and ii. passing of this Settlement Order is without prejudice to the right of SEBI under Regulations 39 and 43 of the Settlement Regulations, 2026 read with Regulations 28 and 31 of the Settlement Regulations, 2018 to initiate appropriate action against the Applicants, if SEBI finds that: (a) any representation made by the Applicants in the present settlement proceedings is subsequently found to be untrue; (b) the Applicants have breached any of the clauses/ conditions of undertakings/ waivers filed during the present settlement proceedings; or (c) the Applicants have failed to pay the difference due to any discrepancy while arriving at the settlement terms. Supervisory guidance notes that this Settlement Order shall come into force taking effect immediately.",
+            "According to SEBI, in terms of Regulation 36 of the Settlement Regulations, 2026 a copy of this Order shall be sent to the Applicants and shall also be published on the website of SEBI. The official record specifies that MURTY WHOLE TIME MEMBER WHOLE TIME MEMBER."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Dec 23, 2026 | Orders : Settlement Orders passed by the Board.",
+        "Upon examination of the quarterly filings by Altacura AI Absolute Return Fund LLP (hereinafter referred to as “Fund”), a Category III Alternative Investment Fund (hereinafter referred to as “AIF”) registered with the Securities and Exchange Board of India (hereinafter referred to as “SEBI”).",
+        "SO/2026-27/PSD/1020 SECURITIES AND EXCHANGE BOARD OF INDIA SETTLEMENT ORDER In respect of Summary Settlement Applications Summary Settlement Application Number Name of the Applicant PAN SumSettlement/2026- 27/1020 Altacura AI Absolute Return Fund LLP [REDACTED] Lautus Technologies Private Limited [REDACTED] Jitender Kumar [REDACTED] Jatin Bansal [REDACTED] Raman.",
+        "It was, therefore, prima facie observed that the Fund is in violation of Regulation 10(d) of the Securities and Exchange Board of India (Alternative Investment Funds) Regulations, 2012 (hereinafter referred to as “AIF Regulations”)."
+      ],
+      "supportingSources": [
+        {
+          "title": "Settlement order in respect of Summary Settlement Applications in the matter of Altacura AI Absolute Return Fund LLP",
+          "sourceName": "SEBI",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-summary-settlement-applications-in-the-matter-of-altacura-ai-absolute-return-fund-llp_106516.html",
+          "publishedAt": "2026-12-22T18:30:00.000Z",
+          "role": "primary"
+        },
+        {
+          "title": "Settlement order in respect of Summary Settlement Applications in the matter of Altacura AI Absolute Return Fund LLP (Official PDF Attachment)",
+          "sourceName": "SEBI",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798541110496_1.pdf",
+          "publishedAt": "2026-12-22T18:30:00.000Z",
+          "role": "primary_document"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": true,
+        "pdfAttempted": true,
+        "pdfExtracted": true,
+        "pdfDocumentUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798541110496_1.pdf",
+        "supportingCount": 2,
+        "primaryFactCount": 17,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-sebi-bhavan",
+      "image": "/images/photos/sebi-bhavan.jpg",
+      "imageType": "photograph",
+      "imageFallback": "/images/category-indian-markets.svg",
+      "imageAlt": "SEBI Bhavan, headquarters of the Securities and Exchange Board of India at Bandra-Kurla Complex, Mumbai",
+      "imageCredit": "Photo: Jimmy vikas / Wikimedia Commons (CC BY-SA 3.0)",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:SEBI_Bhavan.jpg",
+      "imageBatchId": "batch-2026-12-29T124016-8f619e"
+    },
+    {
+      "id": "20ca3f45fb4b",
+      "slug": "2026-12-22-settlement-order-in-respect-of-in-the-matter-of-kotak-india-20ca3f",
+      "title": "SETTLEMENT ORDER IN RESPECT OF IN THE MATTER OF KOTAK INDIA VENTURE FUND II",
+      "summary": "",
+      "detailedSummary": [
+        "SEBI issued this official announcement published on 23 December 2026 covering Indian financial markets and regulation. Because the source RSS feed supplies only the headline and link without a detailed abstract, readers should refer to the original document below for complete details."
+      ],
+      "summaryQuality": "metadata_only",
+      "summaryFingerprint": "9c7b515cbeea",
+      "category": "indian-stock-market",
+      "tags": [
+        "SEBI",
+        "Corporate Governance"
+      ],
+      "sourceId": "sebi-updates",
+      "sourceName": "SEBI",
+      "sourceUrl": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-in-the-matter-of-kotak-india-venture-fund-ii_106520.html",
+      "region": "India",
+      "officialSource": true,
+      "publishedAt": "2026-12-22T18:30:00.000Z",
+      "fetchedAt": "2026-12-29T12:40:16.596Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "indian-stock-market"
+      ],
+      "firstSeenAt": "2026-12-29T12:40:16.596Z",
+      "lastProcessedAt": "2026-12-29T12:40:16.596Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 868,
+      "primaryWordCount": 989,
+      "primaryFactCount": 29,
+      "readingTimeMinutes": 5,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "SEBI issued this official announcement on 23 December 2026: \"SETTLEMENT ORDER IN RESPECT OF IN THE MATTER OF KOTAK INDIA VENTURE FUND II.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to SEBI, dec 23, 2026 | Orders : Settlement Orders passed by the Board. The official record specifies that 1 SO/PSD/2026-27/9140 SECURITIES AND EXCHANGE BOARD OF INDIA SETTLEMENT ORDER IN RESPECT OF Settlement Application Number Name of the Applicant PAN 9140/2026 Kotak Performing RE Credit Strategy Fund- I [REDACTED] 9269/2026 Kotak Alternate Asset Managers Limited [REDACTED] 9266/2026 S.",
+            "Reporting on the measure shows that sriniwasan [REDACTED] 9268/2026 Vikas Chimakurthy [REDACTED] 9267/2026 Sonu Jalan [REDACTED] 9265/2026 Gaurav Sarayan [REDACTED] (hereinafter collectively referred to as the “Applicants”) IN THE MATTER OF KOTAK INDIA VENTURE FUND II."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "As detailed in the filing, kotak Performing RE Credit Strategy Fund- I, Kotak Alternate Asset Managers Limited (hereinafter referred to as the “Manager”), S. According to SEBI, brief facts of the case are as follows: 2.1. The official record specifies that kotak India Venture Fund II is a Category II AIF (hereinafter referred to as the “Fund”).",
+            "Reporting on the measure shows that kotak Performing RE Credit Strategy Fund- I (hereinafter referred to as the “Scheme”) is a Scheme under the Fund. As detailed in the filing, in terms of regulation 17(a) of the AIF Regulations, schemes of Category II AIFs shall invest primarily, that is, not less than 50%, of its investments in unlisted securities. Supervisory guidance notes that however, during its two-year commitment period which ended on June 10, 2024, the Scheme had made only a single investment in a listed security.",
+            "According to SEBI, further, the Scheme had not made any investment in unlisted securities. The official record specifies that the aforesaid non-compliance resulted in violation of provisions of the AIF Regulations and the Master Circular, as detailed below: Applicant Provisions violated Scheme Regulation 17(a) of the AIF Regulations read with clause 11.1.5. of the Master Circular; Manager i. Reporting on the measure shows that regulations 20(1) and 17(a) read with clause 11.1.5 of the Master Circular and clauses 2(a) and 2(c) of the code of conduct given in Fourth Schedule of the AIF Regulations; and ii.",
+            "As detailed in the filing, the Applicants filed the settlement applications for the purpose of settling the proceedings that may be initiated against them for the aforesaid violations. Supervisory guidance notes that vide letter dated May 21, 2026, the Trustee i.e. Kotak Mahindra Trusteeship Services Limited, submitted that the aforesaid violations had already been rectified by the Manager and the Scheme had exited the investment in the listed security. According to SEBI, pursuant to the receipt of the said settlement applications, the Internal Committee of SEBI (hereinafter referred to as the “IC”) held a meeting with the authorized 3 representatives of the Applicants on August 25, 2026, wherein the details of the matter were deliberated along with the terms of settlement.",
+            "The official record specifies that the IC recommended an amount of ₹17,55,000/- (Rupees Seventeen lakhs fifty- five thousand only) jointly and severally as the settlement amount computed in terms of Schedule II read with regulation 10 of the Settlement Regulations, 2018. Reporting on the measure shows that the Applicants vide email dated August 25, 2026 filed revised settlement terms proposing to pay an amount of ₹17,55,000/- (Rupees Seventeen lakhs fifty-five thousand only) jointly and severally as the settlement amount. As detailed in the filing, pursuant thereto, the High-Powered Advisory Committee (hereinafter referred to as the “HPAC”) in its meeting held on September 25, 2026 considered the proposed settlement terms and recommended that the case may be settled on the aforesaid terms.",
+            "Supervisory guidance notes that the recommendations of the HPAC were placed before the Panel of Whole Time Members and the same were approved by the Panel of Whole Time Members on October 19, 2026 in terms of regulation 15 of the Settlement Regulations, 2018. According to SEBI, subsequently, a Notice of Demand was issued to the Applicants. The official record specifies that the Applicants remitted the settlement amount on October 23, 2026.",
+            "Reporting on the measure shows that SEBI has confirmed credit of the said settlement amount. According to SEBI, SEBI shall not initiate any enforcement action against the Applicants for the said violations; and ii. passing of this Settlement Order is without prejudice to the right of SEBI under regulations 39 and 43 of the Settlement Regulations, 2026 read with regulations 28 and 31 of the Settlement Regulations, 2018 to initiate appropriate action against the Applicants, if SEBI finds that: a. any representation made by the Applicants in the present settlement proceedings is subsequently found to be untrue; b. the Applicants have breached any of the clauses/conditions of undertakings/waivers filed during the present settlement proceedings; or c. the Applicants have failed to pay the difference due to any discrepancy while arriving at the settlement terms. The official record specifies that this Settlement Order shall come into force taking effect immediately.",
+            "Reporting on the measure shows that in terms of regulation 36 of the Settlement Regulations, 2026 a copy of this Order shall be sent to the Applicants and shall also be published on the website of SEBI. As detailed in the filing, VARSHNEY WHOLE TIME MEMBER K.V.R."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Dec 23, 2026 | Orders : Settlement Orders passed by the Board.",
+        "In terms of regulation 17(a) of the AIF Regulations, schemes of Category II AIFs shall invest primarily, that is, not less than 50%, of its investments in unlisted securities.",
+        "1 SO/PSD/2026-27/9140 SECURITIES AND EXCHANGE BOARD OF INDIA SETTLEMENT ORDER IN RESPECT OF Settlement Application Number Name of the Applicant PAN 9140/2026 Kotak Performing RE Credit Strategy Fund- I [REDACTED] 9269/2026 Kotak Alternate Asset Managers Limited [REDACTED] 9266/2026 S.",
+        "Sriniwasan [REDACTED] 9268/2026 Vikas Chimakurthy [REDACTED] 9267/2026 Sonu Jalan [REDACTED] 9265/2026 Gaurav Sarayan [REDACTED] (hereinafter collectively referred to as the “Applicants”) IN THE MATTER OF KOTAK INDIA VENTURE FUND II."
+      ],
+      "supportingSources": [
+        {
+          "title": "SETTLEMENT ORDER IN RESPECT OF IN THE MATTER OF KOTAK INDIA VENTURE FUND II",
+          "sourceName": "SEBI",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-in-the-matter-of-kotak-india-venture-fund-ii_106520.html",
+          "publishedAt": "2026-12-22T18:30:00.000Z",
+          "role": "primary"
+        },
+        {
+          "title": "SETTLEMENT ORDER IN RESPECT OF IN THE MATTER OF KOTAK INDIA VENTURE FUND II (Official PDF Attachment)",
+          "sourceName": "SEBI",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798542912155_2.pdf",
+          "publishedAt": "2026-12-22T18:30:00.000Z",
+          "role": "primary_document"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": true,
+        "pdfAttempted": true,
+        "pdfExtracted": true,
+        "pdfDocumentUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798542912155_2.pdf",
+        "supportingCount": 2,
+        "primaryFactCount": 29,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-business-bkc",
+      "image": "/images/photos/business-bkc.webp",
+      "imageType": "photograph",
+      "imageFallback": "/images/category-business.svg",
+      "imageAlt": "Corporate towers in the Bandra Kurla Complex business district, Mumbai — SETTLEMENT ORDER IN RESPECT OF IN THE MATTER OF KOTAK INDIA VENTU",
+      "imageCredit": "Rakesh from Bangalore (Wikimedia Commons)",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bandra_Kurla_Complex_2006.jpg",
+      "imageBatchId": "batch-2026-12-29T124016-8f619e"
     },
     {
       "id": "bc499bd4a7c0",
@@ -20380,317 +20680,6 @@
         "business-news"
       ],
       "imageType": "photograph"
-    },
-    {
-      "id": "dee895c6edee",
-      "slug": "2026-12-08-self-regulatory-organizations-the-nasdaq-stock-market-llc-no-dee895",
-      "title": "Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 4120 Regarding Regulatory Halts",
-      "summary": "",
-      "detailedSummary": [
-        "US Federal Register (SEC / Fed / Treasury) issued this official announcement published on 08 December 2026 covering global business and central bank developments. Because the source RSS feed supplies only the headline and link without a detailed abstract, readers should refer to the original document below for complete details."
-      ],
-      "summaryQuality": "metadata_only",
-      "summaryFingerprint": "79d7fe29d897",
-      "category": "global-stock-market",
-      "tags": [
-        "SIP",
-        "SEC"
-      ],
-      "sourceId": "federal-register-econ",
-      "sourceName": "US Federal Register (SEC / Fed / Treasury)",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/08/2026-24811/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-and-immediate",
-      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24811.pdf",
-      "region": "Global",
-      "officialSource": true,
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "firstSeenAt": "2026-12-08T17:57:51.830Z",
-      "fetchedAt": "2026-12-08T17:57:51.830Z",
-      "publishedAutomatically": true,
-      "lastProcessedAt": "2026-12-08T18:47:38.319Z",
-      "editorialVersion": 8,
-      "editorialStatus": "enriched",
-      "wordCount": 819,
-      "primaryWordCount": 4639,
-      "readingTimeMinutes": 5,
-      "articleSections": [
-        {
-          "heading": null,
-          "paragraphs": [
-            "US Federal Register (SEC / Fed / Treasury) issued this official announcement on 08 December 2026: \"Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 4120 Regarding Regulatory Halts.\""
-          ]
-        },
-        {
-          "heading": "What Happened?",
-          "paragraphs": [
-            "According to US Federal Register (SEC / Fed / Treasury), 3 The three NMS Plans that currently govern the collection, consolidation, processing, and dissemination of SIP data and oversee the exclusive securities information processors (‘‘SIPs’’) for equity market data for NMS stocks are (1) the Consolidated Tape Association Plan (‘‘CTA Plan’’), (2) the CQ Plan, and (3) the Joint Self-Regulatory Organization Plan Governing the Collection, Consolidation and Dissemination of Quotation and Transaction Information for Nasdaq-Listed Securities Traded on Exchanges on an Unlisted Trading Privileges Basis (‘‘Nasdaq UTP Plan’’) (collectively, the ‘‘Equity Data Plans’’). The official record specifies that see also Rule 4120(a)(10) (providing that the terms ‘‘Processor’’ or ‘‘SIP’’ have the same meaning as the term ‘‘Processor’’ in the Nasdaq UTP Plan or in the CTA Plan, as applicable).",
-            "Reporting on the measure shows that 4 A SIP Halt is a Regulatory Halt to trading in one or more securities that a Primary Listing Market has discretion to initiate in the event of a SIP Outage or Material SIP Latency."
-          ]
-        },
-        {
-          "heading": "Key Details and Provisions",
-          "paragraphs": [
-            "As detailed in the filing, see also Section X.A.11 of the Nasdaq UTP Plan. The official record specifies that 6 The ‘‘Nasdaq Halt Cross’’ is the process for determining the price at which Eligible Interest shall be executed at the open of trading for a halted security and for executing that Eligible Interest. Reporting on the measure shows that 7 See Nasdaq 23–5 Approval Order.",
-            "As detailed in the filing, see also Nasdaq UTP Plan, Section X.A.11. ‘‘SIP Outage’’ means a situation in which the Processor has ceased, or anticipates being unable, to provide updated or accurate quotation or last sale price information in one or more securities for a material period that exceeds the time thresholds for an orderly failover to backup facilities established by mutual agreement among the Processor, the Primary Listing Market for the affected securities, and the Operating Committee unless the Primary Listing Market, in consultation with the Processor and the Operating Committee, determines that resumption of accurate data is expected in the near future. Supervisory guidance notes that see Nasdaq UTP Plan, Section X.A.13. ‘‘Material SIP Latency’’ means a delay of quotation or last sale price information in one or more securities between the time data is received by the Processor and the time the Processor disseminates the data over the Processor’s vendor lines, which delay the Primary Listing Market determines, in consultation with, and in accordance with, publicly disclosed guidelines established by the Operating Committee, to be (a) material and (b) unlikely to be resolved in the near future. According to US Federal Register (SEC / Fed / Treasury), see Nasdaq UTP Plan, Section X.A.5.",
-            "The official record specifies that the terms ‘‘Processor’’ and ‘‘Primary Listing Market’’ are as defined in the Nasdaq UTP Plan. Reporting on the measure shows that for the Commission, by the Division of Trading and Markets, pursuant to delegated authority.19 Sherry R. As detailed in the filing, haywood, Assistant Secretary. [FR Doc.",
-            "According to US Federal Register (SEC / Fed / Treasury), pursuant to Section 19(b)(1) of the Securities Exchange Act of 1934 (‘‘Act’’),1 and Rule 19b–4 thereunder,2 notice is hereby given that on December 1, 2026, The Nasdaq Stock Market LLC (‘‘Nasdaq’’ or ‘‘Exchange’’) filed with the Securities and Exchange Commission (‘‘SEC’’ or ‘‘Commission’’) the proposed rule change as described in Items I and II, below, which Items have been prepared by the Exchange. The official record specifies that the Commission is publishing this notice to solicit comments on the proposed rule change from interested persons. Reporting on the measure shows that self-Regulatory Organization’s Statement of the Terms of Substance of the Proposed Rule Change The Exchange proposes to amend Equity 4, Rule 4120 (Limit Up-Limit Down Plan and Trading Halts) to provide that, for a SIP Halt initiated by Nasdaq, if the resumption of trading following that halt occurs during the Night Session, the Exchange will resume trading by sending a resume message to the exclusive securities information processor (‘‘SIP’’),3 rather than through the reopening process currently described in Rule 4120(b)(4)(B)(i)c.",
-            "As detailed in the filing, all other resumptions following a SIP Halt will remain as specified in the current rule. Supervisory guidance notes that the text of the proposed rule change is available on the Exchange’s website at https://listingcenter.nasdaq.com/ rulebook/nasdaq/rulefilings, and at the principal office of the Exchange. According to US Federal Register (SEC / Fed / Treasury), self-Regulatory Organization’s Statement of the Purpose of, and Statutory Basis for, the Proposed Rule Change In its filing with the Commission, the Exchange included statements concerning the purpose of and basis for the proposed rule change and discussed any comments it received on the proposed rule change."
-          ]
-        }
-      ],
-      "supportingSources": [
-        {
-          "title": "Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 4120 Regarding Regulatory Halts",
-          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
-          "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24811/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-and-immediate",
-          "publishedAt": "2026-12-08T00:00:00.000Z",
-          "role": "primary"
-        },
-        {
-          "title": "Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 4120 Regarding Regulatory Halts (Official PDF Attachment)",
-          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
-          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24811.pdf",
-          "publishedAt": "2026-12-08T00:00:00.000Z",
-          "role": "primary_document"
-        }
-      ],
-      "researchProvenance": {
-        "primaryPageFetched": false,
-        "pdfAttempted": true,
-        "pdfExtracted": true,
-        "pdfDocumentUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24811.pdf",
-        "supportingCount": 2,
-        "primaryFactCount": 128,
-        "hasBackgroundContext": false
-      },
-      "imageId": "img-wall-street-nyse",
-      "image": "/images/photos/wall-street-nyse.webp",
-      "imageFallback": "/images/category-global-markets.svg",
-      "imageAlt": "Wall Street financial district architecture in New York City — Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notic",
-      "imageCredit": "Dietmar Rabich (Wikimedia Commons)",
-      "imageLicense": "CC BY-SA 4.0",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Wall_Street_--_2012_--_6614.jpg",
-      "imageBatchId": "batch-2026-12-08T175751-2f47d0",
-      "primaryFactCount": 128,
-      "keyTakeaways": [
-        "3 The three NMS Plans that currently govern the collection, consolidation, processing, and dissemination of SIP data and oversee the exclusive securities information processors (‘‘SIPs’’) for equity market data for NMS stocks are (1) the Consolidated Tape Association Plan (‘‘CTA Plan’’), (2) the CQ Plan.",
-        "See also Rule 4120(a)(10) (providing that the terms ‘‘Processor’’ or ‘‘SIP’’ have the same meaning as the term ‘‘Processor’’ in the Nasdaq UTP Plan or in the CTA Plan, as applicable).",
-        "5 See Equity 1, Section 1(a)(19) (defining the term ‘‘Night Session’’ as the time between 9:00 p.m. on one calendar day through 4:00 a.m. the next calendar day Sunday through Thursday provided that each such next calendar day is a Business Day and further providing.",
-        "Implementation The Exchange has designated the proposed rule change to become operative on December 6, 2026, the date on which the Exchange expects to commence 23/5 Trading, subject to the satisfaction of the conditions set forth in Equity 1, Section 1(a)(19)."
-      ],
-      "categories": [
-        "global-stock-market",
-        "business-news"
-      ],
-      "imageType": "photograph"
-    },
-    {
-      "id": "9e9e053f72a8",
-      "slug": "2026-12-08-self-regulatory-organizations-the-nasdaq-stock-market-llc-no-9e9e05",
-      "title": "Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Modify Entry and All-Inclusive Annual Fees for Certain Companies",
-      "summary": "",
-      "detailedSummary": [
-        "US Federal Register (SEC / Fed / Treasury) issued this official announcement published on 08 December 2026 covering global business and central bank developments. Because the source RSS feed supplies only the headline and link without a detailed abstract, readers should refer to the original document below for complete details."
-      ],
-      "summaryQuality": "metadata_only",
-      "summaryFingerprint": "3397313cd11f",
-      "category": "global-stock-market",
-      "tags": [
-        "Economy",
-        "SEC"
-      ],
-      "sourceId": "federal-register-econ",
-      "sourceName": "US Federal Register (SEC / Fed / Treasury)",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/08/2026-24812/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-and-immediate",
-      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24812.pdf",
-      "region": "Global",
-      "officialSource": true,
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "firstSeenAt": "2026-12-08T17:57:51.830Z",
-      "fetchedAt": "2026-12-08T17:57:51.830Z",
-      "publishedAutomatically": true,
-      "lastProcessedAt": "2026-12-08T18:47:38.319Z",
-      "editorialVersion": 8,
-      "editorialStatus": "enriched",
-      "wordCount": 838,
-      "primaryWordCount": 5888,
-      "readingTimeMinutes": 5,
-      "articleSections": [
-        {
-          "heading": null,
-          "paragraphs": [
-            "US Federal Register (SEC / Fed / Treasury) issued this official announcement on 08 December 2026: \"Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Modify Entry and All-Inclusive Annual Fees for Certain Companies.\""
-          ]
-        },
-        {
-          "heading": "What Happened?",
-          "paragraphs": [
-            "According to US Federal Register (SEC / Fed / Treasury), 80239Federal Register / Vol. 91, No. 234 / Tuesday, December 8, 2026 / Notices 1 Petition of the United States Postal Service to Issue an Order Opening the G Docket for Periodic Reporting, November 23, 2026, at 1 (Petition). The official record specifies that 2 Response of the Rural Carrier Protection & Accountability Alliance in Opposition to the Petition of the United States Postal Service to Issue an Order Opening the G Docket for Periodic Reporting, and Motion for a Response Period, November 24, 2026 (RCPAA Response and Motion).",
-            "Reporting on the measure shows that DATES: Comments are due: January 8, 2027."
-          ]
-        },
-        {
-          "heading": "Key Details and Provisions",
-          "paragraphs": [
-            "As detailed in the filing, ADDRESSES: Submit comments electronically via the Commission’s Filing Online system at https:// www.prc.gov. Supervisory guidance notes that those who cannot submit comments electronically should contact the person identified in the FOR FURTHER INFORMATION CONTACT section by telephone for advice on filing alternatives. According to US Federal Register (SEC / Fed / Treasury), FOR FURTHER INFORMATION CONTACT: David A.",
-            "The official record specifies that trissell, General Counsel, at 202–789–6820. Reporting on the measure shows that SUPPLEMENTARY INFORMATION: Table of Contents I. As detailed in the filing, motion for Response Period III.",
-            "Supervisory guidance notes that postal Service Petition On November 23, 2026, pursuant to 39 CFR 3010.102 and 3010.151, the Postal Service filed a petition requesting that the Commission issue an order to allow periodic reporting for a given fiscal year (FY) to be filed in a General (G) docket for that FY.1 The Postal Service explains that currently more than 125 periodic reports are filed each FY without a docket number, making it challenging to locate the reports without knowing a filing’s title or filing date. The official record specifies that thus, the Postal Service requests that the Commission issue an order opening a G docket for annual periodic reports, noting that if its request is approved, it would petition annually for the opening of such a docket. Reporting on the measure shows that the Postal Service also notes that it will likely pursue other topically oriented G dockets for other materials in the future.",
-            "Supervisory guidance notes that RCPAA Response and Motion at. According to US Federal Register (SEC / Fed / Treasury), RCPAA states that this prejudices no party because the Petition does not seek relief by a particular date. The official record specifies that no objections to RCPAA’s request were received by the Commission.",
-            "As detailed in the filing, the Commission notes that the majority of the RCPAA Response and Motion raises substantive concerns and requests for clarification regarding the Petition. Supervisory guidance notes that the Commission will treat those portions of the RCPAA Response and Motion as comments. According to US Federal Register (SEC / Fed / Treasury), RCPAA need not re-file comments on these topics and should only file additional comments if they have not already been covered by the RCPAA Response and Motion.",
-            "The official record specifies that commission Action The Commission establishes Docket No. G2027–1 for consideration of matters raised by the Petition. Reporting on the measure shows that pursuant to 39 CFR 3010.140 and 3010.151, the Commission invites comments on the Petition. As detailed in the filing, the public portions of the filings can be accessed via the Commission’s website (https:// www.prc.gov).",
-            "Supervisory guidance notes that the Commission appoints Matthew Ocksrider to represent the interests of the general public (Public Representative) in this docket, pursuant to 39 U.S.C. According to US Federal Register (SEC / Fed / Treasury), the Public Representative does not represent any individual person, entity, or particular point of view, and, when Commission attorneys are appointed, no attorney- client relationship is established. The official record specifies that ordering Paragraphs It is ordered:.",
-            "Reporting on the measure shows that the Commission establishes Docket No. G2027–1 for consideration of matters raised by the Petition of the United States Postal Service to Issue an Order Opening the G Docket for Periodic Reporting, filed November 23, 2026. Supervisory guidance notes that the remainder of the Rural Carrier Protection & Accountability Alliance filing will be treated in accordance with the explanation in the body of this order. According to US Federal Register (SEC / Fed / Treasury), 505, Matthew Ocksrider is appointed to serve as an officer of the Commission (Public Representative) to represent the interests of the general public in this proceeding.",
-            "The official record specifies that this order, or an abstract thereof, shall be published in the Federal Register. Reporting on the measure shows that ashley Demchak, Alternate Federal Register Liaison. [FR Doc. According to US Federal Register (SEC / Fed / Treasury), the Commission is publishing this notice to solicit comments on the proposed rule change from interested persons."
-          ]
-        }
-      ],
-      "supportingSources": [
-        {
-          "title": "Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Modify Entry and All-Inclusive Annual Fees for Certain Companies",
-          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
-          "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24812/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-and-immediate",
-          "publishedAt": "2026-12-08T00:00:00.000Z",
-          "role": "primary"
-        },
-        {
-          "title": "Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Modify Entry and All-Inclusive Annual Fees for Certain Companies (Official PDF Attachment)",
-          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
-          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24812.pdf",
-          "publishedAt": "2026-12-08T00:00:00.000Z",
-          "role": "primary_document"
-        }
-      ],
-      "researchProvenance": {
-        "primaryPageFetched": false,
-        "pdfAttempted": true,
-        "pdfExtracted": true,
-        "pdfDocumentUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24812.pdf",
-        "supportingCount": 2,
-        "primaryFactCount": 173,
-        "hasBackgroundContext": false
-      },
-      "imageId": "img-gen-regulation-5fd23e2c",
-      "image": "/images/articles/regulation/regulation-editorial-v2-01-5fd23e2c.svg",
-      "imageFallback": "/images/category-indian-markets.svg",
-      "imageAlt": "Original MarketLens editorial illustration for US Federal Register (SEC / Fed / Treasury): Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notice of Filing and Immediate",
-      "imageCredit": "MarketLens Editorial Illustration (Original SVG)",
-      "imageLicense": "Original MarketLens Asset",
-      "imageSourceUrl": "",
-      "imageBatchId": "batch-2026-12-08T175751-2f47d0",
-      "primaryFactCount": 173,
-      "keyTakeaways": [
-        "2026–24805 Filed 12–7–26; 8:45 am] BILLING CODE 7710–FW–P SECURITIES AND EXCHANGE COMMISSION [Release No. 34–107050; File No. SR– NASDAQ–2026–104] Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Modify Entry and All-Inclusive Annual Fees for Certain.",
-        "Pursuant to Section 19(b)(1) of the Securities Exchange Act of 1934 (‘‘Act’’) 1, and Rule 19b–4 thereunder,2 notice is hereby given that on November 19, 2026, The Nasdaq Stock Market LLC (‘‘Nasdaq’’ or ‘‘Exchange’’) filed with the Securities and Exchange Commission (‘‘SEC’’ or ‘‘Commission’’).",
-        "Self-Regulatory Organization’s Statement of the Terms of Substance of the Proposed Rule Change The Exchange proposes to modify entry and all-inclusive annual fees for certain companies, as described below.",
-        "Motion for Response Period On November 24, 2026, the Rural Carrier Protection & Accountability Alliance (RCPAA) filed a response to the Petition, generally objecting to it and raising several concerns and requests for clarification of the proposal.2 Pursuant to 39 CFR 3010.160, the filing includes."
-      ],
-      "categories": [
-        "global-stock-market",
-        "business-news"
-      ],
-      "imageType": "illustration"
-    },
-    {
-      "id": "d0aeeb3cffbf",
-      "slug": "2026-12-08-self-regulatory-organizations-nyse-texas-inc-notice-of-filin-d0aeeb",
-      "title": "Self-Regulatory Organizations; NYSE Texas, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 7.18 Trading Halts",
-      "summary": "",
-      "detailedSummary": [
-        "US Federal Register (SEC / Fed / Treasury) issued this official announcement published on 08 December 2026 covering global business and central bank developments. Because the source RSS feed supplies only the headline and link without a detailed abstract, readers should refer to the original document below for complete details."
-      ],
-      "summaryQuality": "metadata_only",
-      "summaryFingerprint": "5b8c0e46ae07",
-      "category": "global-stock-market",
-      "tags": [
-        "SEC"
-      ],
-      "sourceId": "federal-register-econ",
-      "sourceName": "US Federal Register (SEC / Fed / Treasury)",
-      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/08/2026-24815/self-regulatory-organizations-nyse-texas-inc-notice-of-filing-and-immediate-effectiveness-of",
-      "pdfUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24815.pdf",
-      "region": "Global",
-      "officialSource": true,
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "firstSeenAt": "2026-12-08T17:57:51.830Z",
-      "fetchedAt": "2026-12-08T17:57:51.830Z",
-      "publishedAutomatically": true,
-      "lastProcessedAt": "2026-12-08T18:47:38.319Z",
-      "editorialVersion": 8,
-      "editorialStatus": "enriched",
-      "wordCount": 765,
-      "primaryWordCount": 1925,
-      "readingTimeMinutes": 4,
-      "articleSections": [
-        {
-          "heading": null,
-          "paragraphs": [
-            "US Federal Register (SEC / Fed / Treasury) issued this official announcement on 08 December 2026: \"Self-Regulatory Organizations; NYSE Texas, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 7.18 Trading Halts.\""
-          ]
-        },
-        {
-          "heading": "What Happened?",
-          "paragraphs": [
-            "According to US Federal Register (SEC / Fed / Treasury), 15 17 CFR 240.19b–4(f)(6)(iii). The official record specifies that 16 For purposes only of waiving the 30-day operative delay, the Commission has also considered the proposed rule’s impact on efficiency, competition, and capital formation.",
-            "Reporting on the measure shows that act 11 in that it does not impose any burden on competition that is not necessary or appropriate in furtherance of the purposes of the Act as explained below."
-          ]
-        },
-        {
-          "heading": "Key Details and Provisions",
-          "paragraphs": [
-            "Supervisory guidance notes that self-Regulatory Organization’s Statement on Comments on the Proposed Rule Change Received From Members, Participants, or Others No written comments were solicited or received with respect to the proposed rule change. The official record specifies that a proposed rule change filed under Rule 19b–4(f)(6) 14 normally does not become operative prior to 30 days after the date of the filing. Reporting on the measure shows that however, pursuant to Rule 19b–4(f)(6)(iii),15 the Commission may designate a shorter time if such action is consistent with the protection of investors and the public interest.",
-            "According to US Federal Register (SEC / Fed / Treasury), this proposal sets forth the discretionary Regulatory Halt authority provided for in Amendment 27, which has been approved by the Commission, in proposed rule 7.11(c). The official record specifies that for this reason, the Commission finds that waiver of the operative delay is consistent with the protection of investors and the public interest. Reporting on the measure shows that accordingly, the Commission waives the 30-day operative delay and designates the proposed rule change to be operative upon filing.16 At any time within 60 days of the filing of such proposed rule change, the Commission summarily may temporarily suspend such rule change if it appears to the Commission that such action is necessary or appropriate in the public interest, for the protection of investors, or otherwise in furtherance of the purposes of the Act.",
-            "As detailed in the filing, if the Commission takes such action, the Commission shall institute proceedings under Section 19(b)(2)(B) 17 of the Act to determine whether the proposed rule change should be approved or disapproved. Supervisory guidance notes that solicitation of Comments Interested persons are invited to submit written data, views and arguments concerning the foregoing, including whether the proposed rule change is consistent with the Act. The official record specifies that please include file number SR– NYSE–2026–62 on the subject line.",
-            "As detailed in the filing, all submissions should refer to file number SR–NYSE–2026–62. Supervisory guidance notes that this file number should be included on the subject line if email is used. According to US Federal Register (SEC / Fed / Treasury), to help the Commission process and review your comments more efficiently, please use only one method.",
-            "The official record specifies that the Commission will post all comments on the Commission’s internet website (https://www.sec.gov/ rules/sro.shtml). As detailed in the filing, do not include personal identifiable information in submissions; you should submit only information that you wish to make available publicly. Supervisory guidance notes that we may redact in part or withhold entirely from publication submitted material that is obscene or subject to copyright protection.",
-            "According to US Federal Register (SEC / Fed / Treasury), all submissions should refer to file number SR–NYSE–2026–62 and should be submitted on or before December 29, 2026. The official record specifies that for the Commission, by the Division of Trading and Markets, pursuant to delegated authority.18 Sherry R. Reporting on the measure shows that haywood, Assistant Secretary. [FR Doc.",
-            "As detailed in the filing, 2026–24816 Filed 12–7–26; 8:45 am] BILLING CODE 8011–01–P SECURITIES AND EXCHANGE COMMISSION [Release No. 34–107053; File No. SR– NYSETEX–2026–45] Self-Regulatory Organizations; NYSE Texas, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 7.18 Trading Halts December 3, 2026. Supervisory guidance notes that pursuant to Section 19(b)(1) 1 of the Securities Exchange Act of 1934 (‘‘Act’’) 2 and Rule 19b–4 thereunder,3 notice is hereby given that, on December 2, 2026, the NYSE Texas, Inc. (‘‘NYSE Texas’’ or the ‘‘Exchange’’) filed with the Securities and Exchange Commission (the ‘‘Commission’’) the proposed rule change as described in Items I and II below, which Items have been prepared by the self-regulatory organization. According to US Federal Register (SEC / Fed / Treasury), the Commission is publishing this notice to solicit comments on the proposed rule change from interested persons."
-          ]
-        }
-      ],
-      "supportingSources": [
-        {
-          "title": "Self-Regulatory Organizations; NYSE Texas, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 7.18 Trading Halts",
-          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
-          "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24815/self-regulatory-organizations-nyse-texas-inc-notice-of-filing-and-immediate-effectiveness-of",
-          "publishedAt": "2026-12-08T00:00:00.000Z",
-          "role": "primary"
-        },
-        {
-          "title": "Self-Regulatory Organizations; NYSE Texas, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 7.18 Trading Halts (Official PDF Attachment)",
-          "sourceName": "US Federal Register (SEC / Fed / Treasury)",
-          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24815.pdf",
-          "publishedAt": "2026-12-08T00:00:00.000Z",
-          "role": "primary_document"
-        }
-      ],
-      "researchProvenance": {
-        "primaryPageFetched": false,
-        "pdfAttempted": true,
-        "pdfExtracted": true,
-        "pdfDocumentUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24815.pdf",
-        "supportingCount": 2,
-        "primaryFactCount": 54,
-        "hasBackgroundContext": false
-      },
-      "imageId": "img-gen-regulation-07008937",
-      "image": "/images/articles/regulation/regulation-editorial-v2-02-07008937.svg",
-      "imageFallback": "/images/category-indian-markets.svg",
-      "imageAlt": "Original MarketLens editorial illustration for US Federal Register (SEC / Fed / Treasury): Self-Regulatory Organizations; NYSE Texas, Inc.; Notice of Filing and Immediate Effectiven",
-      "imageCredit": "MarketLens Editorial Illustration (Original SVG)",
-      "imageLicense": "Original MarketLens Asset",
-      "imageSourceUrl": "",
-      "imageBatchId": "batch-2026-12-08T175751-2f47d0",
-      "primaryFactCount": 54,
-      "keyTakeaways": [
-        "2026–24816 Filed 12–7–26; 8:45 am] BILLING CODE 8011–01–P SECURITIES AND EXCHANGE COMMISSION [Release No. 34–107053; File No. SR– NYSETEX–2026–45] Self-Regulatory Organizations; NYSE Texas, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 7.18 Trading Halts December 3, 2026.",
-        "Rather than impacting competition, the proposed changes would enhance the specificity and transparency of Rule 7.18 by reflecting the new halt authority set out in Amendment 27 and proposed Rule 7.11(c).",
-        "Date of Effectiveness of the Proposed Rule Change and Timing for Commission Action The Exchange has filed the proposed rule change pursuant to Section 19(b)(3)(A)(iii) of the Act 12 and Rule 19b–4(f)(6) thereunder.13 Because the proposed rule change does not: (i) significantly affect the protection.",
-        "The Exchange states that a waiver of the operative delay would permit the Exchange to implement this proposal on December 6, 2026, the date by which 23/5 trading is scheduled to commence industry-wide."
-      ],
-      "categories": [
-        "global-stock-market",
-        "business-news"
-      ],
-      "imageType": "illustration"
     }
   ]
 }

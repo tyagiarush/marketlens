@@ -1,7 +1,105 @@
 {
-  "generatedAt": "2026-12-28T19:08:59.811Z",
+  "generatedAt": "2026-12-29T12:40:16.596Z",
   "totalItems": 250,
   "items": [
+    {
+      "id": "5f2090f6c0a4",
+      "slug": "2026-12-29-minutes-of-the-standards-advisory-panel-november-2026-5f2090",
+      "title": "Minutes of the Standards Advisory Panel - November 2026",
+      "summary": "The latest meeting of the Standards Advisory Panel (SAP)",
+      "detailedSummary": [
+        "The latest meeting of the Standards Advisory Panel (SAP)"
+      ],
+      "summaryQuality": "brief",
+      "summaryFingerprint": "8c348ef0a20a",
+      "category": "global-stock-market",
+      "tags": [
+        "Banking",
+        "Technology",
+        "Bank of England"
+      ],
+      "sourceId": "boe-news",
+      "sourceName": "Bank of England",
+      "sourceUrl": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+      "region": "Global",
+      "officialSource": true,
+      "publishedAt": "2026-12-29T09:52:26.000Z",
+      "fetchedAt": "2026-12-29T12:40:16.596Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "global-stock-market",
+        "banking-and-finance"
+      ],
+      "firstSeenAt": "2026-12-29T12:40:16.596Z",
+      "lastProcessedAt": "2026-12-29T12:40:16.596Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 840,
+      "primaryWordCount": 1103,
+      "primaryFactCount": 44,
+      "readingTimeMinutes": 5,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "Bank of England issued this official announcement on 29 December 2026: \"Minutes of the Standards Advisory Panel - November 2026.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to Bank of England, the latest meeting of the Standards Advisory Panel (SAP). The official record specifies that minutes of the Standards Advisory Panel - November 2026 The latest meeting of the Standards Advisory Panel (SAP) Published on 29 December 2026 Minutes Date of meeting: 4 November 2025 Item 1: Welcome and introductions The Chair welcomed members to the meeting and noted minutes from the last meeting.",
+            "Reporting on the measure shows that the Chair noted that Simon Lyons from obconnect had recently joined the group."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "As detailed in the filing, the Secretariat reviewed actions from the previous meeting: Developments in the API- previous work had been outlined. Supervisory guidance notes that open Banking to share research on fraud - this had been completed. According to Bank of England, forward Plan Update - the Secretariat has added digital assets and tokenisation to the forward agenda.",
+            "The official record specifies that item 2: Future Standards for Retail Vision The Panel discussed the vision for future retail standards, including an update from Pay.UK, on the current thinking around the ISO 20022 standard and FPS. Reporting on the measure shows that pay.UK noted that while Payments Vision Delivery (PVDC) decision-making will be a key input into the retail payments strategy, Pay.UK has set out key principles for standards design of scalability, sustainability, extensibility, and interoperability. The official record specifies that the Panel discussed the timelines and approach to future standards development in the retail space.",
+            "Reporting on the measure shows that there was a strong view that earlier adoption was a key factor in driving the benefits of richer data as soon as possible. As detailed in the filing, the Panel discussed messaging formats for retail payments, with a view to increased use of payment messaging via APIs in the future. Supervisory guidance notes that a member advocated for adding optionality for JSON formatting alongside XML to future-proof standards for an expected increased usage of APIs.",
+            "According to Bank of England, pay.UK noted the feedback and wider support from the group, and will take it into account. As detailed in the filing, on the corporate sector, the Panel discussed how to ensure the realisation of benefits across the whole market. Supervisory guidance notes that ACT spoke of significant challenges in diversity, noting that more needs to be done to incorporate benefits of ISO for small business.",
+            "According to Bank of England, panel members spoke of joint messaging when communicating ISO benefits. The official record specifies that ACTION - Oracle to present to the Panel of the opportunities of the structured data for cash management. As detailed in the filing, enhancing cross-border payments would deliver significant benefits, including supporting economic growth, international trade, global development, and financial inclusion.",
+            "According to Bank of England, additionally, revised FATF standards have been introduced to mitigate cross-border AML/CFT risks. The official record specifies that the Panel discussed the future progress towards the targets, noting that while the wholesale cross-border payment speed has improved, there remains more work to do on retail costs, transparency, and regional variations in experiences. Reporting on the measure shows that key challenges include varying rates of ISO adoption, misaligned AML/CFT and privacy rules, inefficient capital controls, limited transparency for end-users, and ongoing interoperability and competition issues.",
+            "As detailed in the filing, a Panel member also stressed the importance of structured addresses for positive impact. Supervisory guidance notes that the Bank noted Swift's findings on 'last mile' challenges, which account for the majority of the cross-border payment journey. The official record specifies that while the Panel agreed with the general principle that last mile issues were a significant factor in cross-border payment frictions, it was agreed that there was a need to take a wider sectoral perspective on challenges and solutions rather than focusing on any specific type of transaction.",
+            "Reporting on the measure shows that the experience of newer and less traditional channels was noted as a factor to consider when assessing user experience of cross-border payments. As detailed in the filing, the Panel then discussed whether there was scope for SAP to advance the domestic or international discussion on how work on standards could address existing cross-border payment frictions. Supervisory guidance notes that item 4: Guidance strategy The Bank separately provided a quick update on its strategy for developing guidance for the realisation of benefits from the richer ISO 20022 data, with a particular focus on corporate and property payments.",
+            "The official record specifies that dependent on identifying key barriers to implementation, which will involve working with industry trade bodies to share relevant information. Reporting on the measure shows that structured remittance prioritisation: Developing and refining a proposal to agree a consistent approach to focusing on fields which have the potential to bring the greatest value to the payment user. As detailed in the filing, purpose Code guidance: Identifying the most relevant codes for specific case studies and developing consistent usage guidance."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "The latest meeting of the Standards Advisory Panel (SAP).",
+        "Since 2020, progress has included infrastructure enhancements across multiple jurisdictions, including the Bank's RTGS Renewal Programme, and the global adoption of ISO 20022 guided by CPMI recommendations.",
+        "Pay.UK outlined their forthcoming work programme on ISO 20022 adoption and implementation, which will include progressing engagement with stakeholders to conclude mapping choices and publish reference documentation.",
+        "Minutes of the Standards Advisory Panel - November 2026 The latest meeting of the Standards Advisory Panel (SAP) Published on 29 December 2026 Minutes Date of meeting: 4 November 2025 Item 1: Welcome and introductions The Chair welcomed members to the meeting and noted minutes."
+      ],
+      "supportingSources": [
+        {
+          "title": "Minutes of the Standards Advisory Panel - November 2026",
+          "sourceName": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+          "publishedAt": "2026-12-29T09:52:26.000Z",
+          "role": "primary"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": true,
+        "pdfAttempted": false,
+        "pdfExtracted": false,
+        "supportingCount": 1,
+        "primaryFactCount": 44,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-boe-london",
+      "image": "/images/photos/boe-london.jpg",
+      "imageType": "photograph",
+      "imageFallback": "/images/category-banking.svg",
+      "imageAlt": "Bank of England headquarters facade on Threadneedle Street in London, United Kingdom — Minutes of the Standards Advisory Panel - November 2026",
+      "imageCredit": "Photo: Steve Daniels / Geograph / Wikimedia Commons (CC BY-SA 2.0)",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:The_Bank_of_England_on_Threadneedle_Street_-_geograph.org.uk_-_3898549.jpg",
+      "imageBatchId": "batch-2026-12-29T124016-8f619e"
+    },
     {
       "id": "bb269dba8c5f",
       "slug": "2026-12-28-conversion-switch-of-state-government-securities-bb269d",
@@ -1620,6 +1718,208 @@
       "imageLicense": "CC BY 4.0",
       "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Us-treasury-building.jpg",
       "imageBatchId": "batch-2026-12-24T185003-1b9fd3"
+    },
+    {
+      "id": "5fb5fa233fd9",
+      "slug": "2026-12-22-settlement-order-in-respect-of-summary-settlement-applicatio-5fb5fa",
+      "title": "Settlement order in respect of Summary Settlement Applications in the matter of Altacura AI Absolute Return Fund LLP",
+      "summary": "",
+      "detailedSummary": [
+        "SEBI issued this official announcement published on 23 December 2026 covering Indian financial markets and regulation. Because the source RSS feed supplies only the headline and link without a detailed abstract, readers should refer to the original document below for complete details."
+      ],
+      "summaryQuality": "metadata_only",
+      "summaryFingerprint": "a14818c61005",
+      "category": "indian-stock-market",
+      "tags": [
+        "SEBI",
+        "Corporate Governance"
+      ],
+      "sourceId": "sebi-updates",
+      "sourceName": "SEBI",
+      "sourceUrl": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-summary-settlement-applications-in-the-matter-of-altacura-ai-absolute-return-fund-llp_106516.html",
+      "region": "India",
+      "officialSource": true,
+      "publishedAt": "2026-12-22T18:30:00.000Z",
+      "fetchedAt": "2026-12-29T12:40:16.596Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "indian-stock-market"
+      ],
+      "firstSeenAt": "2026-12-29T12:40:16.596Z",
+      "lastProcessedAt": "2026-12-29T12:40:16.596Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 792,
+      "primaryWordCount": 848,
+      "primaryFactCount": 17,
+      "readingTimeMinutes": 4,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "SEBI issued this official announcement on 23 December 2026: \"Settlement order in respect of Summary Settlement Applications in the matter of Altacura AI Absolute Return Fund LLP.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to SEBI, dec 23, 2026 | Orders : Settlement Orders passed by the Board. The official record specifies that SO/2026-27/PSD/1020 SECURITIES AND EXCHANGE BOARD OF INDIA SETTLEMENT ORDER In respect of Summary Settlement Applications Summary Settlement Application Number Name of the Applicant PAN SumSettlement/2026- 27/1020 Altacura AI Absolute Return Fund LLP [REDACTED] Lautus Technologies Private Limited [REDACTED] Jitender Kumar [REDACTED] Jatin Bansal [REDACTED] Raman Nagpal [REDACTED] Bhavey Khatter [REDACTED] Dipika Nagpal [REDACTED] Sanjiv Syal [REDACTED] in the matter of Altacura AI Absolute Return Fund LLP.",
+            "Reporting on the measure shows that upon examination of the quarterly filings by Altacura AI Absolute Return Fund LLP (hereinafter referred to as “Fund”), a Category III Alternative Investment Fund (hereinafter referred to as “AIF”) registered with the Securities and Exchange Board of India (hereinafter referred to as “SEBI”), for its scheme Altacura AI Absolute Return Fund (hereinafter referred to as the “Scheme”) and the subsequent replies of the AIF, it was prima facie observed by SEBI that the Fund’s Manager Lautus Technologies Private Limited (hereinafter referred to as “Manager”) had failed to maintain the continuing interest in the Scheme at not less than 5% of the corpus or 10 crore rupees, whichever is lower, for the period August 31, 2023 to March 31, 2025."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "Supervisory guidance notes that the Manager was prima facie found to be in violation of Regulation 10(d) and Regulation 20(1) read with clause 2(a) of the Code of Conduct for the Managers of Alternative Investment Funds and Key Management Personnel of Managers and Alternative Investment Funds under the Fourth Schedule of the AIF Regulations (hereinafter referred to as “Code of Conduct”). According to SEBI, further, Jitender Kumar, Jatin Bansal, Raman Nagpal, Bhavey Khatter, Dipika Nagpal and Sanjiv Syal (hereinafter collectively referred to as “Key Managerial Personnel”) were also prima facie found to be in violation of Regulation 10(d) of the AIF Regulations and Regulation 20(1) read with clause 2(a) of the Code of Conduct. Reporting on the measure shows that vide the said Notice and addendum, the Applicants were intimated of the violations referred above.",
+            "As detailed in the filing, it was further stated that, if they so desired, the enforcement proceedings to be initiated for the same may be settled and disposed of, upon filing of an application under the Settlement Regulations, 2018 along with remittance of the settlement amount of ₹ 12,75,000/- (Rupees Twelve Lakh Seventy-Five Thousand only), to be paid jointly and severally by the Applicants, within 30 calendar days from the date of receipt of the Notice in terms of Chapter VII of the Settlement Regulations, 2018. Supervisory guidance notes that in response to the same, the Applicants filed settlement applications proposing to settle the enforcement proceedings that may be initiated against them for the violations as mentioned above and remitted the settlement amount of ₹ 12,75,000/- (Rupees Twelve Lakh Seventy-Five Thousand only). According to SEBI, SEBI has confirmed credit of the said settlement amount.",
+            "Reporting on the measure shows that on the basis of the facts stated above, in exercise of the powers conferred under Section 15JB read with Section 19 of the Securities and Exchange Board of India Act, 1992 and in terms of Regulation 34 read with Regulation 45(2)(a) of the Settlement Regulations, 2026 and Regulation 23 of the Settlement Regulations,2018, it is hereby ordered that any proceedings that may be initiated for the violations mentioned at paragraphs 1 and 2 above, are settled in respect of the Applicants on the following terms: i. As detailed in the filing, SEBI shall not initiate any enforcement action against the Applicants for the said violations, and ii. passing of this Settlement Order is without prejudice to the right of SEBI under Regulations 39 and 43 of the Settlement Regulations, 2026 read with Regulations 28 and 31 of the Settlement Regulations, 2018 to initiate appropriate action against the Applicants, if SEBI finds that: (a) any representation made by the Applicants in the present settlement proceedings is subsequently found to be untrue; (b) the Applicants have breached any of the clauses/ conditions of undertakings/ waivers filed during the present settlement proceedings; or (c) the Applicants have failed to pay the difference due to any discrepancy while arriving at the settlement terms. Supervisory guidance notes that this Settlement Order shall come into force taking effect immediately.",
+            "According to SEBI, in terms of Regulation 36 of the Settlement Regulations, 2026 a copy of this Order shall be sent to the Applicants and shall also be published on the website of SEBI. The official record specifies that MURTY WHOLE TIME MEMBER WHOLE TIME MEMBER."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Dec 23, 2026 | Orders : Settlement Orders passed by the Board.",
+        "Upon examination of the quarterly filings by Altacura AI Absolute Return Fund LLP (hereinafter referred to as “Fund”), a Category III Alternative Investment Fund (hereinafter referred to as “AIF”) registered with the Securities and Exchange Board of India (hereinafter referred to as “SEBI”).",
+        "SO/2026-27/PSD/1020 SECURITIES AND EXCHANGE BOARD OF INDIA SETTLEMENT ORDER In respect of Summary Settlement Applications Summary Settlement Application Number Name of the Applicant PAN SumSettlement/2026- 27/1020 Altacura AI Absolute Return Fund LLP [REDACTED] Lautus Technologies Private Limited [REDACTED] Jitender Kumar [REDACTED] Jatin Bansal [REDACTED] Raman.",
+        "It was, therefore, prima facie observed that the Fund is in violation of Regulation 10(d) of the Securities and Exchange Board of India (Alternative Investment Funds) Regulations, 2012 (hereinafter referred to as “AIF Regulations”)."
+      ],
+      "supportingSources": [
+        {
+          "title": "Settlement order in respect of Summary Settlement Applications in the matter of Altacura AI Absolute Return Fund LLP",
+          "sourceName": "SEBI",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-summary-settlement-applications-in-the-matter-of-altacura-ai-absolute-return-fund-llp_106516.html",
+          "publishedAt": "2026-12-22T18:30:00.000Z",
+          "role": "primary"
+        },
+        {
+          "title": "Settlement order in respect of Summary Settlement Applications in the matter of Altacura AI Absolute Return Fund LLP (Official PDF Attachment)",
+          "sourceName": "SEBI",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798541110496_1.pdf",
+          "publishedAt": "2026-12-22T18:30:00.000Z",
+          "role": "primary_document"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": true,
+        "pdfAttempted": true,
+        "pdfExtracted": true,
+        "pdfDocumentUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798541110496_1.pdf",
+        "supportingCount": 2,
+        "primaryFactCount": 17,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-sebi-bhavan",
+      "image": "/images/photos/sebi-bhavan.jpg",
+      "imageType": "photograph",
+      "imageFallback": "/images/category-indian-markets.svg",
+      "imageAlt": "SEBI Bhavan, headquarters of the Securities and Exchange Board of India at Bandra-Kurla Complex, Mumbai",
+      "imageCredit": "Photo: Jimmy vikas / Wikimedia Commons (CC BY-SA 3.0)",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:SEBI_Bhavan.jpg",
+      "imageBatchId": "batch-2026-12-29T124016-8f619e"
+    },
+    {
+      "id": "20ca3f45fb4b",
+      "slug": "2026-12-22-settlement-order-in-respect-of-in-the-matter-of-kotak-india-20ca3f",
+      "title": "SETTLEMENT ORDER IN RESPECT OF IN THE MATTER OF KOTAK INDIA VENTURE FUND II",
+      "summary": "",
+      "detailedSummary": [
+        "SEBI issued this official announcement published on 23 December 2026 covering Indian financial markets and regulation. Because the source RSS feed supplies only the headline and link without a detailed abstract, readers should refer to the original document below for complete details."
+      ],
+      "summaryQuality": "metadata_only",
+      "summaryFingerprint": "9c7b515cbeea",
+      "category": "indian-stock-market",
+      "tags": [
+        "SEBI",
+        "Corporate Governance"
+      ],
+      "sourceId": "sebi-updates",
+      "sourceName": "SEBI",
+      "sourceUrl": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-in-the-matter-of-kotak-india-venture-fund-ii_106520.html",
+      "region": "India",
+      "officialSource": true,
+      "publishedAt": "2026-12-22T18:30:00.000Z",
+      "fetchedAt": "2026-12-29T12:40:16.596Z",
+      "publishedAutomatically": true,
+      "categories": [
+        "indian-stock-market"
+      ],
+      "firstSeenAt": "2026-12-29T12:40:16.596Z",
+      "lastProcessedAt": "2026-12-29T12:40:16.596Z",
+      "editorialVersion": 8,
+      "editorialStatus": "enriched",
+      "wordCount": 868,
+      "primaryWordCount": 989,
+      "primaryFactCount": 29,
+      "readingTimeMinutes": 5,
+      "articleSections": [
+        {
+          "heading": null,
+          "paragraphs": [
+            "SEBI issued this official announcement on 23 December 2026: \"SETTLEMENT ORDER IN RESPECT OF IN THE MATTER OF KOTAK INDIA VENTURE FUND II.\""
+          ]
+        },
+        {
+          "heading": "What Happened?",
+          "paragraphs": [
+            "According to SEBI, dec 23, 2026 | Orders : Settlement Orders passed by the Board. The official record specifies that 1 SO/PSD/2026-27/9140 SECURITIES AND EXCHANGE BOARD OF INDIA SETTLEMENT ORDER IN RESPECT OF Settlement Application Number Name of the Applicant PAN 9140/2026 Kotak Performing RE Credit Strategy Fund- I [REDACTED] 9269/2026 Kotak Alternate Asset Managers Limited [REDACTED] 9266/2026 S.",
+            "Reporting on the measure shows that sriniwasan [REDACTED] 9268/2026 Vikas Chimakurthy [REDACTED] 9267/2026 Sonu Jalan [REDACTED] 9265/2026 Gaurav Sarayan [REDACTED] (hereinafter collectively referred to as the “Applicants”) IN THE MATTER OF KOTAK INDIA VENTURE FUND II."
+          ]
+        },
+        {
+          "heading": "Key Details and Provisions",
+          "paragraphs": [
+            "As detailed in the filing, kotak Performing RE Credit Strategy Fund- I, Kotak Alternate Asset Managers Limited (hereinafter referred to as the “Manager”), S. According to SEBI, brief facts of the case are as follows: 2.1. The official record specifies that kotak India Venture Fund II is a Category II AIF (hereinafter referred to as the “Fund”).",
+            "Reporting on the measure shows that kotak Performing RE Credit Strategy Fund- I (hereinafter referred to as the “Scheme”) is a Scheme under the Fund. As detailed in the filing, in terms of regulation 17(a) of the AIF Regulations, schemes of Category II AIFs shall invest primarily, that is, not less than 50%, of its investments in unlisted securities. Supervisory guidance notes that however, during its two-year commitment period which ended on June 10, 2024, the Scheme had made only a single investment in a listed security.",
+            "According to SEBI, further, the Scheme had not made any investment in unlisted securities. The official record specifies that the aforesaid non-compliance resulted in violation of provisions of the AIF Regulations and the Master Circular, as detailed below: Applicant Provisions violated Scheme Regulation 17(a) of the AIF Regulations read with clause 11.1.5. of the Master Circular; Manager i. Reporting on the measure shows that regulations 20(1) and 17(a) read with clause 11.1.5 of the Master Circular and clauses 2(a) and 2(c) of the code of conduct given in Fourth Schedule of the AIF Regulations; and ii.",
+            "As detailed in the filing, the Applicants filed the settlement applications for the purpose of settling the proceedings that may be initiated against them for the aforesaid violations. Supervisory guidance notes that vide letter dated May 21, 2026, the Trustee i.e. Kotak Mahindra Trusteeship Services Limited, submitted that the aforesaid violations had already been rectified by the Manager and the Scheme had exited the investment in the listed security. According to SEBI, pursuant to the receipt of the said settlement applications, the Internal Committee of SEBI (hereinafter referred to as the “IC”) held a meeting with the authorized 3 representatives of the Applicants on August 25, 2026, wherein the details of the matter were deliberated along with the terms of settlement.",
+            "The official record specifies that the IC recommended an amount of ₹17,55,000/- (Rupees Seventeen lakhs fifty- five thousand only) jointly and severally as the settlement amount computed in terms of Schedule II read with regulation 10 of the Settlement Regulations, 2018. Reporting on the measure shows that the Applicants vide email dated August 25, 2026 filed revised settlement terms proposing to pay an amount of ₹17,55,000/- (Rupees Seventeen lakhs fifty-five thousand only) jointly and severally as the settlement amount. As detailed in the filing, pursuant thereto, the High-Powered Advisory Committee (hereinafter referred to as the “HPAC”) in its meeting held on September 25, 2026 considered the proposed settlement terms and recommended that the case may be settled on the aforesaid terms.",
+            "Supervisory guidance notes that the recommendations of the HPAC were placed before the Panel of Whole Time Members and the same were approved by the Panel of Whole Time Members on October 19, 2026 in terms of regulation 15 of the Settlement Regulations, 2018. According to SEBI, subsequently, a Notice of Demand was issued to the Applicants. The official record specifies that the Applicants remitted the settlement amount on October 23, 2026.",
+            "Reporting on the measure shows that SEBI has confirmed credit of the said settlement amount. According to SEBI, SEBI shall not initiate any enforcement action against the Applicants for the said violations; and ii. passing of this Settlement Order is without prejudice to the right of SEBI under regulations 39 and 43 of the Settlement Regulations, 2026 read with regulations 28 and 31 of the Settlement Regulations, 2018 to initiate appropriate action against the Applicants, if SEBI finds that: a. any representation made by the Applicants in the present settlement proceedings is subsequently found to be untrue; b. the Applicants have breached any of the clauses/conditions of undertakings/waivers filed during the present settlement proceedings; or c. the Applicants have failed to pay the difference due to any discrepancy while arriving at the settlement terms. The official record specifies that this Settlement Order shall come into force taking effect immediately.",
+            "Reporting on the measure shows that in terms of regulation 36 of the Settlement Regulations, 2026 a copy of this Order shall be sent to the Applicants and shall also be published on the website of SEBI. As detailed in the filing, VARSHNEY WHOLE TIME MEMBER K.V.R."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Dec 23, 2026 | Orders : Settlement Orders passed by the Board.",
+        "In terms of regulation 17(a) of the AIF Regulations, schemes of Category II AIFs shall invest primarily, that is, not less than 50%, of its investments in unlisted securities.",
+        "1 SO/PSD/2026-27/9140 SECURITIES AND EXCHANGE BOARD OF INDIA SETTLEMENT ORDER IN RESPECT OF Settlement Application Number Name of the Applicant PAN 9140/2026 Kotak Performing RE Credit Strategy Fund- I [REDACTED] 9269/2026 Kotak Alternate Asset Managers Limited [REDACTED] 9266/2026 S.",
+        "Sriniwasan [REDACTED] 9268/2026 Vikas Chimakurthy [REDACTED] 9267/2026 Sonu Jalan [REDACTED] 9265/2026 Gaurav Sarayan [REDACTED] (hereinafter collectively referred to as the “Applicants”) IN THE MATTER OF KOTAK INDIA VENTURE FUND II."
+      ],
+      "supportingSources": [
+        {
+          "title": "SETTLEMENT ORDER IN RESPECT OF IN THE MATTER OF KOTAK INDIA VENTURE FUND II",
+          "sourceName": "SEBI",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-in-the-matter-of-kotak-india-venture-fund-ii_106520.html",
+          "publishedAt": "2026-12-22T18:30:00.000Z",
+          "role": "primary"
+        },
+        {
+          "title": "SETTLEMENT ORDER IN RESPECT OF IN THE MATTER OF KOTAK INDIA VENTURE FUND II (Official PDF Attachment)",
+          "sourceName": "SEBI",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798542912155_2.pdf",
+          "publishedAt": "2026-12-22T18:30:00.000Z",
+          "role": "primary_document"
+        }
+      ],
+      "researchProvenance": {
+        "primaryPageFetched": true,
+        "pdfAttempted": true,
+        "pdfExtracted": true,
+        "pdfDocumentUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798542912155_2.pdf",
+        "supportingCount": 2,
+        "primaryFactCount": 29,
+        "hasBackgroundContext": false
+      },
+      "imageId": "img-business-bkc",
+      "image": "/images/photos/business-bkc.webp",
+      "imageType": "photograph",
+      "imageFallback": "/images/category-business.svg",
+      "imageAlt": "Corporate towers in the Bandra Kurla Complex business district, Mumbai — SETTLEMENT ORDER IN RESPECT OF IN THE MATTER OF KOTAK INDIA VENTU",
+      "imageCredit": "Rakesh from Bangalore (Wikimedia Commons)",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bandra_Kurla_Complex_2006.jpg",
+      "imageBatchId": "batch-2026-12-29T124016-8f619e"
     },
     {
       "id": "bc499bd4a7c0",
@@ -25414,322 +25714,6 @@
         "Under one alternative, a firm’s qualifying non-U.S. transactions are subject to relief so long as they remain below a threshold of $5 billion.",
         "1 Nearly four years ago to this day, I took my first international trip as a Commissioner at the U.S. Securities and Exchange Commission, and it was to Singapore.",
         "Implementation of the Treasury Clearing Rules In December 2023, the Commission adopted rules to facilitate increased central clearing of U.S. Treasury securities transactions."
-      ],
-      "categories": [
-        "global-stock-market"
-      ],
-      "imageType": "illustration"
-    },
-    {
-      "id": "69563037013b",
-      "slug": "2026-12-02-india-s-debt-markets-shaping-the-next-chapter-address-by-shr-695630",
-      "title": "India’s Debt Markets: Shaping the Next Chapter - Address by Shri Rohit Jain, Deputy Governor, Reserve Bank of India, at the FIMMDA Connect Event in Mumbai on December 1, 2026 -",
-      "summary": "Shri Shamsher Singh, Chairperson, FIMMDA; Shri Ravindranath, CEO, FIMMDA; distinguished guests; my colleagues from Reserve Bank of India; ladies and gentlemen. It is a pleasure to be amongst you today. 2. Let me begin...",
-      "detailedSummary": [
-        "Shri Shamsher Singh, Chairperson, FIMMDA; Shri Ravindranath, CEO, FIMMDA; distinguished guests; my colleagues from Reserve Bank of India; ladies and gentlemen. It is a pleasure to be amongst you today.",
-        "Let me begin by congratulating FIMMDA on completing its first year as a recognised Self-Regulatory Organisation (SRO). Since its establishment in 1998, FIMMDA has contributed significantly to standardising market practices, facilitating product development and fostering market discipline."
-      ],
-      "summaryQuality": "detailed",
-      "summaryFingerprint": "79346fe8dff0",
-      "category": "indian-stock-market",
-      "tags": [
-        "RBI",
-        "Economy",
-        "GDP",
-        "Technology"
-      ],
-      "sourceId": "rbi-speeches",
-      "sourceName": "Reserve Bank of India (Speeches)",
-      "sourceUrl": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1594",
-      "region": "India",
-      "officialSource": true,
-      "publishedAt": "2026-12-02T11:05:00.000Z",
-      "fetchedAt": "2026-12-08T18:14:21.736Z",
-      "publishedAutomatically": true,
-      "firstSeenAt": "2026-12-08T18:14:21.736Z",
-      "lastProcessedAt": "2026-12-08T18:47:38.319Z",
-      "editorialVersion": 8,
-      "editorialStatus": "enriched",
-      "wordCount": 874,
-      "primaryWordCount": 1755,
-      "primaryFactCount": 108,
-      "readingTimeMinutes": 5,
-      "articleSections": [
-        {
-          "heading": null,
-          "paragraphs": [
-            "Reserve Bank of India (Speeches) issued this official announcement on 02 December 2026: \"India’s Debt Markets: Shaping the Next Chapter - Address by Shri Rohit Jain, Deputy Governor, Reserve Bank of India, at the FIMMDA Connect Event in Mumbai on December 1, 2026 -.\""
-          ]
-        },
-        {
-          "heading": "What Happened?",
-          "paragraphs": [
-            "According to Reserve Bank of India (Speeches), shri Shamsher Singh, Chairperson, FIMMDA; Shri Ravindranath, CEO, FIMMDA; distinguished guests; my colleagues from Reserve Bank of India; ladies and gentlemen. The official record specifies that it is a pleasure to be amongst you today.",
-            "Reporting on the measure shows that let me begin by congratulating FIMMDA on completing its first year as a recognised Self-Regulatory Organisation (SRO)."
-          ]
-        },
-        {
-          "heading": "Key Details and Provisions",
-          "paragraphs": [
-            "As detailed in the filing, since its establishment in 1998, FIMMDA has contributed significantly to standardising market practices, facilitating product development and fostering market discipline. Supervisory guidance notes that the aspiration to function as an SRO dates back to its inception. According to Reserve Bank of India (Speeches), its formal recognition in May last year marked the culmination of a long journey and the beginning of a new one, with greater opportunities and responsibilities in shaping our financial markets.",
-            "The official record specifies that FIMMDA's journey has, in many ways, mirrored the evolution of India's debt markets. Reporting on the measure shows that over the past three decades, we have built markets of considerable scale and sophistication. As detailed in the filing, in the years ahead, however, these markets will be called upon to do much more.",
-            "According to Reserve Bank of India (Speeches), against this backdrop, I would like to explore three questions with you today. The official record specifies that (i) How are global debt markets changing, and what does this mean for India? Reporting on the measure shows that (ii) What kind of debt markets will we need to support our economic aspirations?",
-            "As detailed in the filing, (iii) How do we go about building those markets together? Supervisory guidance notes that the changing global debt landscape. According to Reserve Bank of India (Speeches), the world is asking more of its bond markets at a time when these markets may be becoming more susceptible to shocks.",
-            "The official record specifies that to understand why, let us look at what is happening on both sides of the market. Reporting on the measure shows that on the supply side, successive economic shocks have left governments with elevated levels of debt. As detailed in the filing, ageing populations, healthcare and pension commitments, climate-related expenditure and rising defence spending are likely to keep borrowing requirements high.",
-            "According to the IMF, global public debt stood at nearly 94 per cent of GDP in 2025 and is projected to reach 100 per cent by 2029, a level last seen in the aftermath of the Second World War 1 . According to Reserve Bank of India (Speeches), Governments are not alone in their demand for resources. Reporting on the measure shows that these are increasingly being met through debt issuance at a time when sovereign borrowing requirements are already elevated.",
-            "As detailed in the filing, what is equally interesting is the changing nature of demand. According to Reserve Bank of India (Speeches), the gradual shift from defined benefit to defined contribution pension arrangements is altering institutional investment preferences. The official record specifies that as a result, some traditional sources of relatively price-insensitive bond demand are receding.",
-            "Reporting on the measure shows that alongside these developments, more price-sensitive investors, including hedge funds, are assuming a larger role in some major sovereign bond markets. Supervisory guidance notes that falling bond prices could trigger margin calls, forcing investors to sell bonds and thereby accentuating the very price movements that prompted the selling. According to Reserve Bank of India (Speeches), thus, even as borrowing requirements increase, the composition of investors and the nature of market intermediation are changing.",
-            "The official record specifies that for India, these developments underscore the importance of building domestic debt markets that are deep enough to finance our growth and resilient enough to navigate external shocks. Reporting on the measure shows that India's debt markets: from scale to depth. As detailed in the filing, India approaches these challenges from a position of considerable strength.",
-            "Supervisory guidance notes that successive reforms, fiscal discipline and prudent debt management have contributed to the development of our debt markets. According to Reserve Bank of India (Speeches), since 2011, the outstanding stock of central government securities has increased more than sixfold, state government securities more than twelvefold and corporate bonds nearly sevenfold. The official record specifies that our trading, clearing and settlement infrastructure compares favourably with that of several developed markets."
-          ]
-        },
-        {
-          "heading": "Who Is Affected?",
-          "paragraphs": [
-            "Supervisory guidance notes that our economy's financing needs are evolving, investor preferences are changing, and the global financial environment is becoming more complex. The official record specifies that the technological transformation underway, particularly investments in artificial intelligence and its associated infrastructure, is generating enormous financing requirements 2 .",
-            "Supervisory guidance notes that major central banks have been reducing their bond holdings."
-          ]
-        },
-        {
-          "heading": "Related Official Disclosures",
-          "paragraphs": [
-            "Related primary disclosures tracked across official portals include \"MSMEs as Catalysts for Building a Resilient and Inclusive Economy – Address by Shri Sanjay Malhotra, Governor at the SME Finance & Investment Summit on November 27, 2026 -\" (Reserve Bank of India (Speeches))."
-          ]
-        }
-      ],
-      "keyTakeaways": [
-        "Shri Shamsher Singh, Chairperson, FIMMDA; Shri Ravindranath, CEO, FIMMDA; distinguished guests; my colleagues from Reserve Bank of India; ladies and gentlemen.",
-        "Our economy's financing needs are evolving, investor preferences are changing, and the global financial environment is becoming more complex.",
-        "It is a pleasure to be amongst you today.",
-        "Let me begin by congratulating FIMMDA on completing its first year as a recognised Self-Regulatory Organisation (SRO)."
-      ],
-      "supportingSources": [
-        {
-          "title": "India’s Debt Markets: Shaping the Next Chapter - Address by Shri Rohit Jain, Deputy Governor, Reserve Bank of India, at the FIMMDA Connect Event in Mumbai on December 1, 2026 -",
-          "sourceName": "Reserve Bank of India (Speeches)",
-          "url": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1594",
-          "publishedAt": "2026-12-02T11:05:00.000Z",
-          "role": "primary"
-        },
-        {
-          "title": "MSMEs as Catalysts for Building a Resilient and Inclusive Economy – Address by Shri Sanjay Malhotra, Governor at the SME Finance & Investment Summit on November 27, 2026 -",
-          "sourceName": "Reserve Bank of India (Speeches)",
-          "url": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1593",
-          "publishedAt": "2026-11-27T12:20:00.000Z",
-          "role": "related_official"
-        }
-      ],
-      "researchProvenance": {
-        "primaryPageFetched": false,
-        "pdfAttempted": false,
-        "pdfExtracted": false,
-        "supportingCount": 2,
-        "primaryFactCount": 108,
-        "hasBackgroundContext": false
-      },
-      "imageId": "img-indian-rupee",
-      "image": "/images/photos/indian-rupee.jpg",
-      "imageFallback": "/images/category-indian-markets.svg",
-      "imageAlt": "Indian Rupee currency banknotes representing domestic currency, liquidity, and monetary policy — India’s Debt Markets: Shaping the Next Chapter - Address by Shri",
-      "imageCredit": "Photo: Monito - Money Transfer Comparison / Wikimedia Commons (CC BY 2.0)",
-      "imageLicense": "CC BY 2.0",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_100_and_2000_rupee_notes_(32190943222).jpg",
-      "imageBatchId": "batch-2026-12-08T181421-27e447",
-      "categories": [
-        "indian-stock-market",
-        "banking-and-finance"
-      ],
-      "imageType": "photograph"
-    },
-    {
-      "id": "d45a4ce84f47",
-      "slug": "2026-12-02-ecb-publishes-new-digital-euro-progress-report-d45a4c",
-      "title": "ECB publishes new digital euro progress report",
-      "summary": "",
-      "detailedSummary": [
-        "European Central Bank issued this official announcement published on 02 December 2026 covering global business and central bank developments. Key topics referenced in the notice include ECB. Because the source RSS feed supplies only the headline and link without a detailed abstract, readers should refer to the original document below for complete details."
-      ],
-      "summaryQuality": "metadata_only",
-      "summaryFingerprint": "87dd72eb172c",
-      "category": "global-stock-market",
-      "tags": [
-        "Corporate Governance",
-        "ECB"
-      ],
-      "sourceId": "ecb-press",
-      "sourceName": "European Central Bank",
-      "sourceUrl": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-      "region": "Global",
-      "officialSource": true,
-      "publishedAt": "2026-12-02T09:00:00.000Z",
-      "fetchedAt": "2026-12-08T17:57:51.830Z",
-      "publishedAutomatically": true,
-      "firstSeenAt": "2026-12-08T17:57:51.830Z",
-      "lastProcessedAt": "2026-12-08T18:47:38.319Z",
-      "editorialVersion": 8,
-      "editorialStatus": "enriched",
-      "wordCount": 738,
-      "primaryWordCount": 699,
-      "readingTimeMinutes": 4,
-      "articleSections": [
-        {
-          "heading": null,
-          "paragraphs": [
-            "European Central Bank issued this official announcement on 02 December 2026: \"ECB publishes new digital euro progress report.\""
-          ]
-        },
-        {
-          "heading": "What Happened?",
-          "paragraphs": [
-            "According to European Central Bank, PRESS RELEASE ECB publishes new digital euro progress report 2 December 2026 Significant progress made on preparations for a potential digital euro, including building the technical foundations and laying the groundwork for the pilot due to start in the second half of 2027 Updated digital euro Interim Rulebook following extensive market consultation advances readiness for a potential issuance Agreements on open technical standards and an accessible app design to enable seamless and inclusive digital euro payments The European Central Bank (ECB) has published the first progress report on the current phase of the digital euro project , which was launched in November 2025. The official record specifies that during the reporting period from 1 November 2025 to 31 October 2026, the ECB made significant progress on the project’s priority areas: Preparing for the upcoming digital euro pilot : starting in the second half of 2027, the pilot will involve Eurosystem staff as end users and will take place at the ECB and 19 national central banks.",
-            "Reporting on the measure shows that in collaboration with 36 payment service providers , as well as in-store, online and mobile merchants, the Eurosystem will use a beta version to test how the digital euro would work in practice."
-          ]
-        },
-        {
-          "heading": "Key Details and Provisions",
-          "paragraphs": [
-            "As detailed in the filing, this “beta digital euro” will be functionally and technically close to the digital euro envisaged in the draft legislation, but without legal tender status. Supervisory guidance notes that to prepare for the pilot, the ECB also continued building the necessary technical foundations. According to European Central Bank, supporting the co-legislators and the finalisation of the legislative framework : the Council of the European Union and the European Parliament adopted their respective positions and started trilogue negotiations.",
-            "Reporting on the measure shows that advancing readiness for a potential issuance : the ECB completed an updated version of the digital euro Interim Rulebook following extensive consultation with market participants in the Rulebook Development Group. As detailed in the filing, more than 4,000 comments were carefully assessed, reflecting the breadth and thoroughness of this collaborative process. Supervisory guidance notes that the rulebook will help ensure that people can use the digital euro in the same simple and consistent way wherever they are in the euro area.",
-            "According to European Central Bank, at the same time, the Eurosystem made progress on building the technical foundations of the digital euro . The official record specifies that the ECB continued developing the digital euro service platform, the common infrastructure that would support the issuance, distribution and operation of the digital euro. As detailed in the filing, thanks to the contribution of payment service providers, merchants, consumers and public authorities, the project is becoming increasingly tangible,” said ECB Executive Board Member Piero Cipollone, who chairs the Digital Euro High-Level Task Force. “The timely conclusion of the legislative process would give us and all stakeholders the legal certainty needed to complete preparations for the digital euro.” The digital euro can provide a common foundation for innovation in European payments.",
-            "Supervisory guidance notes that building on the findings of the first wave of digital euro innovation platform activities in 2025, the ECB launched a new call for expressions of interest , inviting companies and organisations to further develop and test promising use cases. According to European Central Bank, the next wave of activities aims to foster innovation and collaboration and help ensure that a future digital euro meets the evolving needs of the market. The official record specifies that stakeholder engagement remained a cornerstone of the project.",
-            "Reporting on the measure shows that regular dialogue with consumers, merchants, payment and technical service providers, academics, civil society organisations and policymakers continued to inform the digital euro project. As detailed in the filing, the ECB intensified these efforts, increasing its stakeholder engagements from around 13 per month in 2025 to around 20 per month in 2026. Supervisory guidance notes that CONTACT European Central Bank Directorate General Communications Sonnemannstrasse 20 60314 Frankfurt am Main, Germany +49 69 1344 7455 media@ecb.europa.eu Reproduction is permitted provided that the source is acknowledged.",
-            "According to European Central Bank, yes No What made you unhappy? The official record specifies that page not working Information not useful Design not attractive Something else Thank you for letting us know!"
-          ]
-        },
-        {
-          "heading": "Why This Matters",
-          "paragraphs": [
-            "The official record specifies that the ECB supported the legislative process with technical input and practical evidence from its research, development, market engagement and financial stability analyses. Reporting on the measure shows that it also concluded the selection of connectivity network service providers to support the platform, signed agreements with European standard‑setting organisations to use existing open technical standards for processing digital euro payments, and proposed a digital euro app design with high accessibility standards . “This year, we took important steps to strengthen our readiness towards the possible issuance of a digital euro."
-          ]
-        }
-      ],
-      "supportingSources": [
-        {
-          "title": "ECB publishes new digital euro progress report",
-          "sourceName": "European Central Bank",
-          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-          "publishedAt": "2026-12-02T09:00:00.000Z",
-          "role": "primary"
-        }
-      ],
-      "researchProvenance": {
-        "primaryPageFetched": true,
-        "pdfAttempted": false,
-        "pdfExtracted": false,
-        "supportingCount": 1,
-        "primaryFactCount": 22,
-        "hasBackgroundContext": false
-      },
-      "imageId": "img-tech-datacenter",
-      "image": "/images/photos/tech-datacenter.webp",
-      "imageFallback": "/images/category-tech.svg",
-      "imageAlt": "Enterprise data center server racks representing cloud and technology infrastructure — ECB publishes new digital euro progress report",
-      "imageCredit": "BalticServers.com (Wikimedia Commons)",
-      "imageLicense": "CC BY-SA 3.0",
-      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
-      "imageBatchId": "batch-2026-12-08T175751-2f47d0",
-      "primaryFactCount": 22,
-      "keyTakeaways": [
-        "PRESS RELEASE ECB publishes new digital euro progress report 2 December 2026 Significant progress made on preparations for a potential digital euro, including building the technical foundations and laying the groundwork for the pilot due to start in the second half of 2027 Updated digital.",
-        "More than 4,000 comments were carefully assessed, reflecting the breadth and thoroughness of this collaborative process.",
-        "During the reporting period from 1 November 2025 to 31 October 2026, the ECB made significant progress on the project’s priority areas: Preparing for the upcoming digital euro pilot : starting in the second half of 2027, the pilot will involve Eurosystem staff as end.",
-        "In collaboration with 36 payment service providers , as well as in-store, online and mobile merchants, the Eurosystem will use a beta version to test how the digital euro would work in practice."
-      ],
-      "categories": [
-        "global-stock-market"
-      ],
-      "imageType": "photograph"
-    },
-    {
-      "id": "eb6e6c266c8f",
-      "slug": "2026-12-02-christine-lagarde-why-financial-literacy-matters-for-europe-eb6e6c",
-      "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
-      "summary": "",
-      "detailedSummary": [
-        "European Central Bank issued this official announcement published on 02 December 2026 covering global business and central bank developments. Because the source RSS feed supplies only the headline and link without a detailed abstract, readers should refer to the original document below for complete details."
-      ],
-      "summaryQuality": "metadata_only",
-      "summaryFingerprint": "aeb7a71fcfac",
-      "category": "global-stock-market",
-      "tags": [
-        "Economy",
-        "ETF",
-        "ECB"
-      ],
-      "sourceId": "ecb-press",
-      "sourceName": "European Central Bank",
-      "sourceUrl": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-      "region": "Global",
-      "officialSource": true,
-      "publishedAt": "2026-12-02T08:40:00.000Z",
-      "fetchedAt": "2026-12-08T17:57:51.830Z",
-      "publishedAutomatically": true,
-      "firstSeenAt": "2026-12-08T17:57:51.830Z",
-      "lastProcessedAt": "2026-12-08T18:47:38.319Z",
-      "editorialVersion": 8,
-      "editorialStatus": "enriched",
-      "wordCount": 844,
-      "primaryWordCount": 2914,
-      "readingTimeMinutes": 5,
-      "articleSections": [
-        {
-          "heading": null,
-          "paragraphs": [
-            "European Central Bank issued this official announcement on 02 December 2026: \"Christine Lagarde: Why financial literacy matters for Europe’s future.\""
-          ]
-        },
-        {
-          "heading": "What Happened?",
-          "paragraphs": [
-            "According to European Central Bank, SPEECH Why financial literacy matters for Europe’s future Keynote speech by Christine Lagarde, President of the ECB, at EMERGE Europe 2026 Amsterdam, 2 December 2026 It is a pleasure to be here at EMERGE Europe to discuss why households’ financial health matters for Europe’s economy. The official record specifies that amsterdam is a fitting place for this discussion.",
-            "Reporting on the measure shows that the city’s history offers a reminder of the opportunities finance can open up."
-          ]
-        },
-        {
-          "heading": "Key Details and Provisions",
-          "paragraphs": [
-            "Supervisory guidance notes that that task remains central to Europe’s economy. According to European Central Bank, and it is at the heart of two challenges Europe faces. The official record specifies that first, our economy needs investment on a massive scale.",
-            "As detailed in the filing, by one estimate, these strategic financing needs could approach an additional €1.2 trillion a year until 2031. [ 3 ] Second, households need better long-term returns on their savings as people live longer. Supervisory guidance notes that europeans tend to be keen savers rather than keen investors. According to European Central Bank, only around one-third of euro area consumers invest in equities, compared with nearly two-thirds in the United States. [ 4 ] Instead, EU households hold around €10 trillion in low-yield bank deposits. [ 5 ] Yet those savings will need to stretch over more years.",
-            "The official record specifies that a child born in the EU today has a life expectancy more than 12 years longer than one born in 1960. [ 6 ] Even a small difference in returns, sustained over decades, can make a big difference to retirement income. Reporting on the measure shows that consider the example of someone retiring today at 65 who invested a lump sum for their pension at. As detailed in the filing, if that sum had earned an annual return just one percentage point higher, it would now be roughly 50% larger. [ 7 ] Taken together, these two challenges point to a natural synergy: addressing one can help address the other.",
-            "According to European Central Bank, from access to understanding Today we are better placed than ever to make the most of this opportunity. The official record specifies that technology has broadened access to financial products and lowered the costs of investing. Reporting on the measure shows that participation no longer depends to the same extent on expensive fund managers and traditional intermediaries. [ 8 ] With a few taps on their smartphones, for instance, households can buy a single, low-cost exchange-traded fund (ETF) that holds shares in hundreds of companies.",
-            "As detailed in the filing, the number of ETF savings plans has recently taken off: across continental Europe there are now more than 15 million, a jump of around 40% from a year earlier. [ 9 ] But technology can also expose households to new risks. Supervisory guidance notes that gamified investment apps can nudge households into trading more often and taking undue risks, potentially undermining their long-term plans. [ 10 ] And the same few taps can lead to complex, leveraged products. According to European Central Bank, in Germany, for example, more than half a million retail investors traded so-called turbo certificates, leveraged bets on short-term price movements, between 2019 and 2023.",
-            "The official record specifies that almost three-quarters of them lost money. Reporting on the measure shows that and across all investors, net losses ran to more than €3.4 billion in total. [ 11 ] Social media, meanwhile, is full of self-styled experts offering investment tips. As detailed in the filing, often they have little regard for whether the products suit the people following them. [ 12 ] Yet some risks go beyond poor advice.",
-            "Supervisory guidance notes that europol’s latest assessment identifies online fraud as the fastest-growing area of organised crime. [ 13 ] And AI is making these scams more convincing, including by allowing scammers to clone a trusted voice and steal savings built up over years. [ 14 ] Access without understanding can therefore leave households open to exploitation. According to European Central Bank, this is where financial literacy comes in. The official record specifies that it gives people the possibility to exploit the opportunity without being exploited themselves.",
-            "Reporting on the measure shows that financial education has been shown to help people budget, save and invest more effectively. [ 15 ] It can also teach them the value of spreading their savings, rather than betting on a single investment. [ 16 ] In practice, that knowledge can help households distinguish investment from speculation and match their investments to their circumstances and time horizons. As detailed in the filing, the benefits extend to protection against fraud: people with greater financial knowledge are less likely to fall victim to online scams. [ 17 ] There is still considerable room for improvement in Europe. Supervisory guidance notes that less than one-fifth of EU citizens have a high level of financial literacy."
-          ]
-        }
-      ],
-      "supportingSources": [
-        {
-          "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
-          "sourceName": "European Central Bank",
-          "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-          "publishedAt": "2026-12-02T08:40:00.000Z",
-          "role": "primary"
-        }
-      ],
-      "researchProvenance": {
-        "primaryPageFetched": true,
-        "pdfAttempted": false,
-        "pdfExtracted": false,
-        "supportingCount": 1,
-        "primaryFactCount": 127,
-        "hasBackgroundContext": false
-      },
-      "imageId": "img-gen-banking-377de35a",
-      "image": "/images/articles/banking/banking-editorial-v2-23-377de35a.svg",
-      "imageFallback": "/images/category-banking.svg",
-      "imageAlt": "Original MarketLens editorial illustration for European Central Bank: Christine Lagarde: Why financial literacy matters for Europe’s future",
-      "imageCredit": "MarketLens Editorial Illustration (Original SVG)",
-      "imageLicense": "Original MarketLens Asset",
-      "imageSourceUrl": "",
-      "imageBatchId": "batch-2026-12-08T175751-2f47d0",
-      "primaryFactCount": 127,
-      "keyTakeaways": [
-        "SPEECH Why financial literacy matters for Europe’s future Keynote speech by Christine Lagarde, President of the ECB, at EMERGE Europe 2026 Amsterdam, 2 December 2026 It is a pleasure to be here at EMERGE Europe to discuss why households’ financial health matters for Europe’s economy.",
-        "By one estimate, these strategic financing needs could approach an additional €1.2 trillion a year until 2031. [ 3 ] Second, households need better long-term returns on their savings as people live longer.",
-        "It was home to the world’s first stock exchange, helping channel savings into investment. [ 1 ] And just over 200 years ago, the city also saw the creation of one of the Netherlands’ earliest savings banks, founded expressly to help the poor put money.",
-        "Amsterdam is a fitting place for this discussion."
       ],
       "categories": [
         "global-stock-market"

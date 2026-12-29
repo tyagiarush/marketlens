@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-28T19:08:59.811Z",
+  "updatedAt": "2026-12-29T12:40:16.596Z",
   "totalImages": 86,
   "images": [
     {
@@ -638,9 +638,15 @@
       "attribution": "Rakesh from Bangalore (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bandra_Kurla_Complex_2006.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-24T18:50:03.288Z",
-      "usageCount": 14,
+      "lastUsedAt": "2026-12-29T12:40:16.596Z",
+      "usageCount": 15,
       "usedInArticles": [
+        {
+          "articleId": "20ca3f45fb4b",
+          "slug": "2026-12-22-settlement-order-in-respect-of-in-the-matter-of-kotak-india-20ca3f",
+          "batchId": "batch-2026-12-29T124016-8f619e",
+          "assignedAt": "2026-12-29T12:40:16.596Z"
+        },
         {
           "articleId": "b7499fed718e",
           "slug": "2026-12-22-order-in-the-matter-of-certain-investment-advisers-and-resea-b7499f",
@@ -694,12 +700,6 @@
           "slug": "2026-12-03-appeal-no-7173-of-2026-filed-by-amit-jain-845e46",
           "batchId": "batch-2026-12-08T184738-bdd39b",
           "assignedAt": "2026-12-10T16:24:02.408Z"
-        },
-        {
-          "articleId": "4f107b4ea453",
-          "slug": "2026-12-03-appeal-no-7174-of-2026-filed-by-jyoti-purbey-4f107b",
-          "batchId": "batch-2026-12-08T181421-27e447",
-          "assignedAt": "2026-12-10T16:24:02.392Z"
         }
       ],
       "region": "India",
@@ -2194,9 +2194,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-24T18:50:03.288Z",
-      "usageCount": 8,
+      "lastUsedAt": "2026-12-29T12:40:16.596Z",
+      "usageCount": 9,
       "usedInArticles": [
+        {
+          "articleId": "5f2090f6c0a4",
+          "slug": "2026-12-29-minutes-of-the-standards-advisory-panel-november-2026-5f2090",
+          "batchId": "batch-2026-12-29T124016-8f619e",
+          "assignedAt": "2026-12-29T12:40:16.596Z"
+        },
         {
           "articleId": "a5646b80592f",
           "slug": "2026-12-23-minutes-of-the-meeting-of-the-court-of-directors-held-on-22-a5646b",
@@ -2771,9 +2777,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-25T00:19:13.919Z",
-      "usageCount": 15,
+      "lastUsedAt": "2026-12-29T12:40:16.596Z",
+      "usageCount": 16,
       "usedInArticles": [
+        {
+          "articleId": "5fb5fa233fd9",
+          "slug": "2026-12-22-settlement-order-in-respect-of-summary-settlement-applicatio-5fb5fa",
+          "batchId": "batch-2026-12-29T124016-8f619e",
+          "assignedAt": "2026-12-29T12:40:16.596Z"
+        },
         {
           "articleId": "3939641f28f6",
           "slug": "2026-12-23-final-order-in-respect-of-mr-jyotiranjan-panda-in-the-matter-393964",
@@ -2827,12 +2839,6 @@
           "slug": "2026-12-08-settlement-order-in-the-matter-of-pl-capital-markets-private-16fde3",
           "batchId": "batch-2026-12-12T202733-79d8d4",
           "assignedAt": "2026-12-12T20:27:33.649Z"
-        },
-        {
-          "articleId": "6212ad9c4827",
-          "slug": "2026-12-02-settlement-order-in-the-matter-of-irregularities-in-the-ipo-6212ad",
-          "batchId": "batch-2026-12-08T191223-790038",
-          "assignedAt": "2026-12-10T16:24:02.415Z"
         }
       ]
     },
