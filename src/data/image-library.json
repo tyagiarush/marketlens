@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-29T22:15:04.166Z",
+  "updatedAt": "2026-12-30T06:39:13.422Z",
   "totalImages": 86,
   "images": [
     {
@@ -337,9 +337,15 @@
       "attribution": "Dietmar Rabich (Wikimedia Commons)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Wall_Street_--_2012_--_6614.jpg",
       "createdAt": "2026-12-07T08:44:21.465Z",
-      "lastUsedAt": "2026-12-17T15:08:46.287Z",
-      "usageCount": 11,
+      "lastUsedAt": "2026-12-30T06:39:13.422Z",
+      "usageCount": 12,
       "usedInArticles": [
+        {
+          "articleId": "769a62559341",
+          "slug": "2026-12-29-agency-information-collection-activities-proposed-collection-769a62",
+          "batchId": "batch-2026-12-30T063913-8aa2c5",
+          "assignedAt": "2026-12-30T06:39:13.422Z"
+        },
         {
           "articleId": "ad17888eecc1",
           "slug": "2026-12-17-wisdomtree-private-markets-innovation-fund-i-et-al-ad1788",
@@ -393,12 +399,6 @@
           "slug": "2026-12-08-self-regulatory-organizations-the-nasdaq-stock-market-llc-no-dee895",
           "batchId": "batch-2026-12-08T175751-2f47d0",
           "assignedAt": "2026-12-08T17:57:51.830Z"
-        },
-        {
-          "articleId": "573554601f28",
-          "slug": "2026-12-07-us-stocks-begin-23-hour-trading-in-new-era-for-wall-street-573554",
-          "batchId": "2026-12-07T08:35",
-          "assignedAt": "2026-12-07T08:44:21.468Z"
         }
       ],
       "region": "Global",
@@ -2393,9 +2393,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-28T06:46:56.686Z",
-      "usageCount": 13,
+      "lastUsedAt": "2026-12-30T06:39:13.422Z",
+      "usageCount": 14,
       "usedInArticles": [
+        {
+          "articleId": "f5c9ed4a2bfa",
+          "slug": "2026-12-29-request-for-information-regarding-information-technology-exa-f5c9ed",
+          "batchId": "batch-2026-12-30T063913-8aa2c5",
+          "assignedAt": "2026-12-30T06:39:13.422Z"
+        },
         {
           "articleId": "df240009563d",
           "slug": "2026-12-28-agency-information-collection-activities-proposed-collection-df2400",
@@ -2449,12 +2455,6 @@
           "slug": "2026-12-11-a-corp-fin-story-e73620",
           "batchId": "batch-2026-12-12T202733-79d8d4",
           "assignedAt": "2026-12-12T20:27:33.649Z"
-        },
-        {
-          "articleId": "30202a09a719",
-          "slug": "2026-12-01-notice-of-attachment-of-bank-account-dated-december-02-2026-30202a",
-          "batchId": "batch-2026-12-08T191223-790038",
-          "assignedAt": "2026-12-08T19:12:23.092Z"
         }
       ]
     },
@@ -2496,9 +2496,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-28T06:46:56.686Z",
-      "usageCount": 13,
+      "lastUsedAt": "2026-12-30T06:39:13.422Z",
+      "usageCount": 14,
       "usedInArticles": [
+        {
+          "articleId": "1fd8b4649fe2",
+          "slug": "2026-12-29-application-of-section-250-b-3-a-i-vii-to-sales-or-other-dis-1fd8b4",
+          "batchId": "batch-2026-12-30T063913-8aa2c5",
+          "assignedAt": "2026-12-30T06:39:13.422Z"
+        },
         {
           "articleId": "b104e8cdc71a",
           "slug": "2026-12-28-self-regulatory-organizations-cboe-c2-exchange-inc-notice-of-b104e8",
@@ -2552,12 +2558,6 @@
           "slug": "2026-12-09-clear-eyes-full-hearts-ambitious-agenda-868643",
           "batchId": "batch-2026-12-12T202733-79d8d4",
           "assignedAt": "2026-12-12T20:27:33.649Z"
-        },
-        {
-          "articleId": "5ecf740f6771",
-          "slug": "2026-12-02-review-of-framework-related-to-exit-offer-in-case-of-change-5ecf74",
-          "batchId": "batch-2026-12-08T191223-790038",
-          "assignedAt": "2026-12-08T19:12:23.092Z"
         }
       ]
     },
@@ -2599,9 +2599,15 @@
       "verificationStatus": "verified",
       "retrievedAt": "2026-12-08T18:30:00.000Z",
       "createdAt": "2026-12-08T19:12:23.092Z",
-      "lastUsedAt": "2026-12-28T06:46:56.686Z",
-      "usageCount": 13,
+      "lastUsedAt": "2026-12-30T06:39:13.422Z",
+      "usageCount": 14,
       "usedInArticles": [
+        {
+          "articleId": "91aff9aed992",
+          "slug": "2026-12-29-self-regulatory-organizations-texas-stock-exchange-llc-notic-91aff9",
+          "batchId": "batch-2026-12-30T063913-8aa2c5",
+          "assignedAt": "2026-12-30T06:39:13.422Z"
+        },
         {
           "articleId": "fa998e29906a",
           "slug": "2026-12-28-self-regulatory-organizations-cboe-edgx-exchange-inc-notice-fa998e",
@@ -2655,12 +2661,6 @@
           "slug": "2026-12-14-self-regulatory-organizations-24x-national-exchange-llc-noti-b3cc93",
           "batchId": "batch-2026-12-14T035001-e64d69",
           "assignedAt": "2026-12-14T03:50:01.937Z"
-        },
-        {
-          "articleId": "3a4dbb68ec52",
-          "slug": "2026-12-11-agency-information-collection-activities-submission-for-omb-3a4dbb",
-          "batchId": "batch-2026-12-12T202733-79d8d4",
-          "assignedAt": "2026-12-12T20:27:33.649Z"
         }
       ]
     },
@@ -5078,9 +5078,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-21T17:57:35.712Z",
-      "lastUsedAt": "2026-12-21T17:57:35.712Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-30T06:39:13.422Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "244bd208a476",
+          "slug": "2026-12-29-agency-information-collection-activities-submission-for-omb-244bd2",
+          "batchId": "batch-2026-12-30T063913-8aa2c5",
+          "assignedAt": "2026-12-30T06:39:13.422Z"
+        },
         {
           "articleId": "381f67d635bf",
           "slug": "2026-12-21-self-regulatory-organizations-memx-llc-notice-of-filing-and-381f67",
@@ -5115,9 +5121,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-21T17:57:35.712Z",
-      "lastUsedAt": "2026-12-21T17:57:35.712Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-30T06:39:13.422Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "3ac6b1cf1f74",
+          "slug": "2026-12-29-transition-rule-for-applying-section-951-a-2-b-3ac6b1",
+          "batchId": "batch-2026-12-30T063913-8aa2c5",
+          "assignedAt": "2026-12-30T06:39:13.422Z"
+        },
         {
           "articleId": "42e25b354ec8",
           "slug": "2026-12-21-dodge-cox-funds-and-dodge-cox-42e25b",
@@ -5151,9 +5163,15 @@
       "sourceUrl": "",
       "verificationStatus": "verified",
       "createdAt": "2026-12-21T17:57:35.712Z",
-      "lastUsedAt": "2026-12-21T17:57:35.712Z",
-      "usageCount": 1,
+      "lastUsedAt": "2026-12-30T06:39:13.422Z",
+      "usageCount": 2,
       "usedInArticles": [
+        {
+          "articleId": "533d0be7d51b",
+          "slug": "2026-12-29-section-898-c-transition-rule-for-allocating-foreign-taxes-a-533d0b",
+          "batchId": "batch-2026-12-30T063913-8aa2c5",
+          "assignedAt": "2026-12-30T06:39:13.422Z"
+        },
         {
           "articleId": "6fc96a908144",
           "slug": "2026-12-21-tengrove-etf-trust-and-tengrove-llc-6fc96a",
